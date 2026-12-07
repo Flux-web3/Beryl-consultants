@@ -1,69 +1,54 @@
 /**
- * Shared marketing copy: industries, approach, values and FAQs.
- * TODO(confirm) — professional starting copy; adjust to Beryl's actual focus.
+ * Shared copy: pillars, approach, sectors, FAQs.
+ * Derived from the previous beryl-consults.com website.
  */
 
-export const industries = [
-  { title: 'Financial services', icon: 'landmark', text: 'Banks, insurers, fintechs and investment firms navigating regulation, competition and digital change.' },
-  { title: 'Public sector & development', icon: 'globe', text: 'Government bodies, NGOs and development partners delivering programmes with accountability and impact.' },
-  { title: 'Healthcare & life sciences', icon: 'heart', text: 'Providers and health organisations improving access, quality and operational efficiency.' },
-  { title: 'Energy & infrastructure', icon: 'zap', text: 'Utilities, energy and infrastructure organisations managing complex assets and long-term investment.' },
-  { title: 'Technology & high growth', icon: 'rocket', text: 'Founders and scale-ups building the structures, systems and teams to grow sustainably.' },
-  { title: 'Consumer & retail', icon: 'bag', text: 'Brands and retailers responding to shifting customer behaviour and margin pressure.' },
+/** “We Train. We Write. We Coach. We Transform.” */
+export const pillars = [
+  { title: 'We Train', icon: 'graduation', text: 'Corporate academies, workshops and team training that build lasting capability.' },
+  { title: 'We Write', icon: 'pen', text: 'Speeches, thought leadership, legacy books and content with clarity and flair.' },
+  { title: 'We Coach', icon: 'compass', text: 'Guidance for leaders, entrepreneurs and scholars at critical moments.' },
+  { title: 'We Transform', icon: 'sparkles', text: 'Communication cultures where people align, engage and thrive.' },
 ];
 
+/** Dr. Beryl’s signature approach: storytelling, strategy and systems. */
 export const approach = [
-  {
-    step: '01',
-    title: 'Discover',
-    text: 'We listen first — to leadership, teams and customers — and gather the facts to understand your context and ambition.',
-  },
-  {
-    step: '02',
-    title: 'Diagnose',
-    text: 'Rigorous analysis separates symptoms from root causes, so effort goes where it creates the most value.',
-  },
-  {
-    step: '03',
-    title: 'Design',
-    text: 'We co-create practical solutions with your people, tested against real constraints and clear success measures.',
-  },
-  {
-    step: '04',
-    title: 'Deliver',
-    text: 'We stay through implementation, track benefits and build your capability so results are sustained.',
-  },
+  { step: '01', title: 'Storytelling', text: 'Every organisation and leader has a story worth telling. We find it, shape it and give it a voice people remember.' },
+  { step: '02', title: 'Strategy', text: 'Communication with a purpose — tied to your goals, your audiences and the results you need.' },
+  { step: '03', title: 'Systems', text: 'Structures, academies and processes that keep good communication going long after we leave.' },
 ];
 
-export const principles = [
-  { title: 'Independent', icon: 'compass', text: 'Objective advice with no vendor ties or hidden agendas.' },
-  { title: 'Evidence-led', icon: 'search', text: 'Recommendations grounded in data, not assumptions.' },
-  { title: 'Senior attention', icon: 'users', text: 'Experienced consultants lead your work end to end.' },
-  { title: 'Built to last', icon: 'check-circle', text: 'We transfer knowledge so your team owns the results.' },
-];
-
-export const values = [
-  { title: 'Integrity', text: 'We tell clients what they need to hear, act with discretion and honour our commitments.' },
-  { title: 'Clarity', text: 'We make the complex simple, and turn analysis into decisions people can act on.' },
-  { title: 'Partnership', text: 'We work alongside our clients, sharing ownership of outcomes, not just recommendations.' },
-  { title: 'Excellence', text: 'We hold our work to a high standard of rigour, quality and practical usefulness.' },
+export const sectors = [
+  { title: 'Real estate', icon: 'building' },
+  { title: 'Technology', icon: 'cpu' },
+  { title: 'Hospitality', icon: 'coffee' },
+  { title: 'Media & creative', icon: 'film' },
+  { title: 'Government & public sector', icon: 'landmark' },
+  { title: 'NGOs & social impact', icon: 'heart' },
+  { title: 'Law firms', icon: 'scale' },
+  { title: 'Academia & research', icon: 'graduation' },
+  { title: 'Entrepreneurs & MSMEs', icon: 'rocket' },
 ];
 
 export const faqs = [
   {
-    q: 'How does an engagement start?',
-    a: 'With a free, no-obligation conversation to understand your goals. If there is a fit, we send a short proposal setting out scope, approach, timeline and fees.',
+    q: 'How do we get started?',
+    a: 'Book a discovery call by WhatsApp or email. We will learn about your goals, timeline and audience, then recommend the right approach and package.',
   },
   {
-    q: 'Do you work with small and medium-sized organisations?',
-    a: 'Yes. We tailor the scope and team to the size of the challenge, from focused advisory sessions to multi-month programmes.',
+    q: 'What is the difference between your basic and premium packages?',
+    a: 'Packages depend on your needs and delivery timeline. Basic packages cover focused, well-defined work; premium packages provide end-to-end, executive-level support. We will recommend the best fit after our first conversation.',
   },
   {
-    q: 'How are your fees structured?',
-    a: 'Depending on the work, we offer fixed-fee projects, monthly advisory retainers or day-rate support. You always know the cost before work begins.',
+    q: 'Do you work with clients outside Nigeria?',
+    a: 'Yes. We have worked with leaders and institutions from Nigeria to the UK, China, Ghana, Canada and more, and we work comfortably online.',
   },
   {
-    q: 'Is our information kept confidential?',
-    a: 'Always. We routinely sign non-disclosure agreements and handle client information under strict confidentiality.',
+    q: 'How long does a legacy book take?',
+    a: 'It depends on the scope of the story and how much material already exists. We agree a clear timeline at the start and guide you through every stage, from brainstorming to the final manuscript.',
+  },
+  {
+    q: 'Will my information be kept confidential?',
+    a: 'Always. Many of our clients are private individuals and senior executives, and we handle every story and document with discretion.',
   },
 ];

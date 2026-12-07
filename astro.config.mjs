@@ -6,5 +6,12 @@ export default defineConfig({
   site: 'https://beryl-consults.com',
   trailingSlash: 'ignore',
   build: { format: 'directory' },
+  // Old WordPress URLs → new structure (preserves links and search rankings).
+  redirects: {
+    '/basic-premium-services': '/services/',
+    '/meet-our-dynamic-team': '/team/',
+    '/feed': '/rss.xml',
+    '/comments/feed': '/rss.xml',
+  },
   prefetch: { prefetchAll: true, defaultStrategy: 'hover' },
 });

@@ -3,58 +3,60 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Icon from '../components/Icon.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import Process from '../components/Process.astro';
+import TestimonialCard from '../components/TestimonialCard.astro';
+import PostCard from '../components/PostCard.astro';
 import CtaBand from '../components/CtaBand.astro';
-import { site, stats, testimonials, clients } from '../data/site';
+import { site, stats, testimonials, clients, team, whatsappUrl } from '../data/site';
 import { services } from '../data/services';
-import { industries, principles, approach } from '../data/content';
+import { pillars } from '../data/content';
+import { getPosts } from '../lib/posts';
+
+const latest = (await getPosts()).slice(0, 3);
+const founder = team[0];
+const featured = [testimonials[0], testimonials[2], testimonials[1]];
 ---
 <BaseLayout>
   <!-- Hero -->
   <section class="hero">
     <div class="container hero__grid">
       <div class="hero__copy">
-        <span class="eyebrow">Independent management consultancy</span>
-        <h1 class="h1">Clear strategy. <span class="accent-text">Confident</span> execution.</h1>
+        <span class="eyebrow">Strategic communications firm · Lagos, Nigeria</span>
+        <h1 class="h1">Elevate your business with <span class="grad-text">strategic communication</span> & bespoke training.</h1>
         <p class="lead">
-          {site.name} helps leaders make better decisions, strengthen how their organisations work and
-          deliver change that lasts — with senior expertise, rigorous evidence and practical delivery.
+          We help business leaders and organisations communicate clearly, lead confidently and build internal cultures
+          that thrive. Whether you’re transforming your workforce or telling your story — we partner with you to make it count.
         </p>
         <div class="hero__actions">
-          <a href="/contact/" class="btn btn--primary">Book a free consultation <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
-          <a href="/services/" class="btn">Explore our services</a>
+          <a href={whatsappUrl()} class="btn btn--primary" target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={18} /> Book a discovery call</a>
+          <a href="/services/" class="btn">Explore our services <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
         </div>
         <ul class="hero__trust" role="list">
-          <li><Icon name="check-circle" size={18} /> No-obligation first conversation</li>
-          <li><Icon name="check-circle" size={18} /> Senior consultants on every project</li>
+          {site.credentials.map((c) => <li><Icon name="award" size={18} /> {c}</li>)}
+          <li><Icon name="globe" size={18} /> Clients across 5+ countries</li>
         </ul>
       </div>
 
-      <div class="hero-panel" aria-hidden="true">
-        <div class="hero-panel__card">
-          <p class="hero-panel__title">How we work with you</p>
-          <ol class="hero-steps" role="list" style="list-style:none;margin:0;padding:0">
-            {approach.map((a) => (
-              <li>
-                <span class="hero-steps__num">{a.step}</span>
-                <div><strong>{a.title}</strong><span>{a.text.split(/[—,.]/)[0]}</span></div>
-              </li>
-            ))}
-          </ol>
+      <div class="hero-media">
+        <figure class="hero-media__frame">
+          <img src="/images/team/beryl-ehondor.webp" alt="Dr. Beryl Ehondor speaking at a corporate training session" width="712" height="712" fetchpriority="high" />
+        </figure>
+        <div class="hero-media__chip hero-media__chip--stat" aria-hidden="true">
+          <strong>150+</strong><span>clients served</span>
         </div>
-        <div class="hero-panel__badge">
-          <Icon name="sparkles" size={22} />
-          <div><strong>Results that last</strong><span>We build your capability, not dependency.</span></div>
+        <div class="hero-media__chip hero-media__chip--quote" aria-hidden="true">
+          <Icon name="sparkles" size={18} />
+          <span>Strategic Communication.<br />Purposeful Leadership.<br />Enduring Legacy.</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Principles -->
-  <section class="section--tight" aria-labelledby="why-title">
+  <!-- We Train. We Write. We Coach. We Transform. -->
+  <section class="section--tight" aria-labelledby="pillars-title">
     <div class="container">
-      <h2 id="why-title" class="sr-only">Why Beryl</h2>
+      <h2 id="pillars-title" class="sr-only">{site.motto}</h2>
       <div class="principles" data-reveal>
-        {principles.map((p) => (
+        {pillars.map((p) => (
           <div class="principle">
             <Icon name={p.icon} size={22} />
             <h3>{p.title}</h3>
@@ -65,112 +67,107 @@ import { industries, principles, approach } from '../data/content';
     </div>
   </section>
 
-  {stats.length > 0 && (
-    <section class="section--tight">
-      <div class="container stats">
-        {stats.map((s) => (
-          <div><div class="stat__value">{s.value}</div><div class="stat__label">{s.label}</div></div>
-        ))}
-      </div>
-    </section>
-  )}
-
   <!-- Services -->
   <section class="section" aria-labelledby="services-title">
     <div class="container">
       <div class="section-head section-head--split">
-        <div style="display:grid;gap:.9rem;max-width:680px">
+        <div class="stack">
           <span class="eyebrow">What we do</span>
-          <h2 id="services-title" class="h2">Expertise across the full journey — from strategy to delivery</h2>
+          <h2 id="services-title" class="h2">Communication that builds culture, confidence and legacy</h2>
         </div>
         <a href="/services/" class="btn btn--ghost">All services <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
       </div>
-      <div class="grid grid--3">
-        {services.map((s) => <ServiceCard service={s} />)}
+      <div class="grid grid--services">
+        {services.map((s, i) => <ServiceCard service={s} index={i} />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="section--tight">
+    <div class="container">
+      <div class="stats-band" data-reveal>
+        {stats.map((s) => (
+          <div class="stat"><div class="stat__value">{s.value}</div><div class="stat__label">{s.label}</div></div>
+        ))}
       </div>
     </div>
   </section>
 
   <!-- Approach -->
-  <section class="section section--alt" aria-labelledby="approach-title">
+  <section class="section" aria-labelledby="approach-title">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Our approach</span>
-        <h2 id="approach-title" class="h2">A proven path from question to measurable results</h2>
-        <p class="lead">Every engagement follows a clear, collaborative structure — so you always know where we are, what comes next and what it will deliver.</p>
+        <h2 id="approach-title" class="h2">Storytelling, strategy and systems</h2>
+        <p class="lead">Our signature approach blends three disciplines — so your communication is memorable, purposeful and built to last. It speaks boardroom, spotlight and street, seamlessly.</p>
       </div>
       <Process />
     </div>
   </section>
 
-  <!-- Industries -->
-  <section class="section" aria-labelledby="industries-title">
-    <div class="container split split--top">
-      <div class="section-head" style="margin-bottom:0">
-        <span class="eyebrow">Who we work with</span>
-        <h2 id="industries-title" class="h2">Sector insight that speaks your language</h2>
-        <p class="lead">We bring cross-sector perspective and deep familiarity with the pressures, regulation and opportunities in the industries we serve.</p>
-        <div><a href="/industries/" class="btn">View industries <Icon name="arrow-right" size={18} class="icon-arrow" /></a></div>
-      </div>
-      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))">
-        {industries.map((i) => (
-          <div class="card industry" data-reveal style="padding:1.2rem">
-            <div class="card__icon"><Icon name={i.icon} size={22} /></div>
-            <div><h3>{i.title}</h3></div>
-          </div>
-        ))}
-      </div>
+  <!-- Clients -->
+  <section class="section--tight" aria-labelledby="clients-title">
+    <div class="container">
+      <p id="clients-title" class="logos__title">Trusted by leaders and institutions including</p>
+      <ul class="logos" role="list">
+        {clients.map((c) => <li>{c.name}</li>)}
+      </ul>
     </div>
   </section>
 
-  <!-- Why choose us -->
-  <section class="section section--alt" aria-labelledby="diff-title">
-    <div class="container split">
-      <div class="feature-panel" data-reveal>
-        <div class="quote-mark" aria-hidden="true">“</div>
-        <p style="font-family:var(--font-display);font-size:clamp(1.35rem,2.4vw,1.75rem);line-height:1.35;color:var(--text);margin-top:.5rem">
-          Good advice is specific, evidence-based and usable on Monday morning. That is the standard we hold ourselves to.
-        </p>
-        <p class="muted" style="margin-top:1.25rem;font-weight:600">— The {site.name} team</p>
-      </div>
-      <div class="section-head" style="margin-bottom:0">
-        <span class="eyebrow">Why {site.shortName}</span>
-        <h2 id="diff-title" class="h2">A partner invested in your outcomes</h2>
-        <ul class="checklist" role="list" style="margin-top:.5rem">
-          <li><span class="tick"><Icon name="check" size={15} /></span><span><strong>Tailored, not templated.</strong> Every recommendation is built around your context, constraints and goals.</span></li>
-          <li><span class="tick"><Icon name="check" size={15} /></span><span><strong>Practical from day one.</strong> We focus on actions you can take — and help you take them.</span></li>
-          <li><span class="tick"><Icon name="check" size={15} /></span><span><strong>Transparent engagement.</strong> Clear scope, fees and milestones agreed before work begins.</span></li>
-          <li><span class="tick"><Icon name="check" size={15} /></span><span><strong>Confidential by default.</strong> Your information is handled with discretion at every stage.</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  {testimonials.length > 0 && (
-    <section class="section" aria-labelledby="t-title">
-      <div class="container">
-        <div class="section-head section-head--center">
-          <span class="eyebrow">Client voices</span>
+  <!-- Testimonials -->
+  <section class="section section--alt" aria-labelledby="t-title">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div class="stack">
+          <span class="eyebrow">Success stories</span>
           <h2 id="t-title" class="h2">What our clients say</h2>
         </div>
-        <div class="grid grid--3">
-          {testimonials.map((t) => (
-            <figure class="card testimonial" style="margin:0" data-reveal>
-              <div class="quote-mark" aria-hidden="true">“</div>
-              <blockquote>{t.quote}</blockquote>
-              <figcaption><strong>{t.name}</strong><span>{t.role}</span></figcaption>
-            </figure>
-          ))}
+        <a href="/about/#testimonials" class="btn btn--ghost">More stories <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
+      </div>
+      <div class="grid grid--3">
+        {featured.map((t) => <TestimonialCard t={t} />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- Founder -->
+  <section class="section" aria-labelledby="founder-title">
+    <div class="container split">
+      <div class="founder-photo" data-reveal>
+        <img src="/images/team/beryl-ehondor-portrait.webp" alt={`Portrait of ${founder.name}`} loading="lazy" />
+      </div>
+      <div class="stack stack--lg">
+        <span class="eyebrow">Meet the founder</span>
+        <h2 id="founder-title" class="h2">{founder.name}</h2>
+        <p class="lead">Strategic communications expert, educator and legacy book curator with 16+ years of experience across real estate, tech, hospitality, academia and consulting.</p>
+        <ul class="credential-list" role="list">
+          {founder.credentials?.map((c) => <li><Icon name="check" size={15} />{c}</li>)}
+        </ul>
+        <blockquote class="pull-quote">“{founder.quote}”</blockquote>
+        <div class="row">
+          <a href="/team/" class="btn btn--primary">Meet our team <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
+          {founder.linkedin && <a href={founder.linkedin} class="btn" target="_blank" rel="noopener noreferrer"><Icon name="linkedin" size={17} /> LinkedIn</a>}
         </div>
       </div>
-    </section>
-  )}
+    </div>
+  </section>
 
-  {clients.length > 0 && (
-    <section class="section--tight">
+  <!-- Latest insights -->
+  {latest.length > 0 && (
+    <section class="section section--alt" aria-labelledby="blog-title">
       <div class="container">
-        <p class="eyebrow" style="margin:0 auto 1.5rem">Trusted by</p>
-        <ul class="logos" role="list">{clients.map((c) => <li>{c}</li>)}</ul>
+        <div class="section-head section-head--split">
+          <div class="stack">
+            <span class="eyebrow">Insights</span>
+            <h2 id="blog-title" class="h2">Great content lives here</h2>
+          </div>
+          <a href="/blog/" class="btn btn--ghost">All articles <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
+        </div>
+        <div class="grid grid--3">
+          {latest.map((p) => <PostCard post={p} />)}
+        </div>
       </div>
     </section>
   )}

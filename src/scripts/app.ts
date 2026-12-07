@@ -178,6 +178,31 @@ if (form) {
     status.hidden = false;
   };
 
+  const buildLines = (data: FormData) =>
+    [
+      `Name: ${data.get('name')}`,
+      `Email: ${data.get('email')}`,
+      data.get('organisation') ? `Organisation: ${data.get('organisation')}` : '',
+      data.get('phone') ? `Phone: ${data.get('phone')}` : '',
+      data.get('service') ? `Interested in: ${data.get('service')}` : '',
+      '',
+      String(data.get('message') ?? ''),
+    ].filter((l, i) => l !== '' || i === 5);
+
+  form.querySelector<HTMLButtonElement>('[data-send-whatsapp]')?.addEventListener('click', () => {
+    form.classList.add('was-validated');
+    if (!form.checkValidity()) {
+      form.querySelector<HTMLElement>(':invalid')?.focus();
+      setStatus('Please complete the highlighted fields.', 'error');
+      return;
+    }
+    const data = new FormData(form);
+    if (data.get('company_website')) return;
+    const text = `Hello Beryl Consults,\n\n${buildLines(data).join('\n')}`;
+    window.open(`https://wa.me/${form.dataset.whatsapp}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    setStatus('WhatsApp should now open with your message ready to send.', 'info');
+  });
+
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     form.classList.add('was-validated');
@@ -190,15 +215,7 @@ if (form) {
     if (data.get('company_website')) return; // honeypot: silently drop bots
 
     if (!endpoint) {
-      const lines = [
-        `Name: ${data.get('name')}`,
-        `Email: ${data.get('email')}`,
-        data.get('organisation') ? `Organisation: ${data.get('organisation')}` : '',
-        data.get('phone') ? `Phone: ${data.get('phone')}` : '',
-        data.get('service') ? `Interested in: ${data.get('service')}` : '',
-        '',
-        String(data.get('message') ?? ''),
-      ].filter((l, i) => l !== '' || i === 5);
+      const lines = buildLines(data);
       const subject = `Website enquiry from ${data.get('name')}`;
       window.location.href = `mailto:${fallbackEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
       setStatus('Your email app should now open with your message ready to send.', 'info');

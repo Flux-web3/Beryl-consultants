@@ -2,22 +2,27 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import Icon from '../components/Icon.astro';
-import { site } from '../data/site';
+import { site, whatsappUrl } from '../data/site';
 import { services } from '../data/services';
 import { faqs } from '../data/content';
 const c = site.contact;
 ---
-<BaseLayout title="Contact" description={`Get in touch with ${site.name}. Book a free, no-obligation consultation.`}>
+<BaseLayout title="Contact" description="Contact Beryl Consults in Lagos — WhatsApp +234 803 350 6767 or email berylconsultng@gmail.com. Book a discovery call today.">
   <PageHeader
     eyebrow="Contact"
-    title="Let’s talk about what you want to achieve"
-    lead={`Share a little about your organisation and the challenge you are facing. ${c.responseTime}`}
+    title="Let’s talk. Let’s do magic together."
+    lead="Reach out so we can work together on excellent content for research, team engagement and driving more customers to your products and services. WhatsApp or email — your choice."
     crumbs={[{ label: 'Contact' }]}
-  />
+  >
+    <div class="row">
+      <a href={whatsappUrl()} class="btn btn--primary" target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={18} /> Chat on WhatsApp</a>
+      <a href={`mailto:${c.email}`} class="btn"><Icon name="mail" size={18} /> {c.email}</a>
+    </div>
+  </PageHeader>
 
   <section class="section">
     <div class="container contact-grid">
-      <form class="form" data-contact-form data-endpoint={site.formEndpoint} data-email={c.email}
+      <form class="form" data-contact-form data-endpoint={site.formEndpoint} data-email={c.email} data-whatsapp={c.whatsapp}
         action={site.formEndpoint || `mailto:${c.email}`} method="post" novalidate>
         <div>
           <h2 class="h3" style="font-family:var(--font-sans);font-size:1.3rem">Send us a message</h2>
@@ -29,7 +34,7 @@ const c = site.contact;
             <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Your name" />
           </div>
           <div class="field">
-            <label for="f-email">Work email *</label>
+            <label for="f-email">Email *</label>
             <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@company.com" />
           </div>
         </div>
@@ -40,7 +45,7 @@ const c = site.contact;
           </div>
           <div class="field">
             <label for="f-phone">Phone <span class="opt">(optional)</span></label>
-            <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+00 000 000 000" />
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+234 …" />
           </div>
         </div>
         <div class="field">
@@ -53,7 +58,7 @@ const c = site.contact;
         </div>
         <div class="field">
           <label for="f-msg">Your message *</label>
-          <textarea id="f-msg" name="message" required minlength="10" placeholder="Tell us about your goals, timeline and any context that would help."></textarea>
+          <textarea id="f-msg" name="message" required minlength="10" placeholder="Tell us about your goals, audience and timeline."></textarea>
         </div>
         <div class="hp" aria-hidden="true">
           <label for="f-web">Leave this field empty</label>
@@ -62,7 +67,10 @@ const c = site.contact;
         <p class="form-status" data-form-status role="status" aria-live="polite" hidden></p>
         <div class="form__foot">
           <p>By sending this form you agree to our <a href="/privacy/">privacy policy</a>. We never share your details.</p>
-          <button type="submit" class="btn btn--primary"><Icon name="send" size={17} /> Send message</button>
+          <div class="row">
+            <button type="button" class="btn" data-send-whatsapp><Icon name="whatsapp" size={17} /> Send via WhatsApp</button>
+            <button type="submit" class="btn btn--primary"><Icon name="send" size={17} /> Send by email</button>
+          </div>
         </div>
       </form>
 
@@ -77,13 +85,13 @@ const c = site.contact;
             {c.phone && (
               <div class="contact-item">
                 <div class="card__icon"><Icon name="phone" size={20} /></div>
-                <div><strong>Phone</strong><a href={`tel:${c.phone.replace(/[^\d+]/g, '')}`}>{c.phone}</a></div>
+                <div><strong>Phone / WhatsApp</strong><a href={`tel:${c.phone.replace(/[^\d+]/g, '')}`}>{c.phone}</a></div>
               </div>
             )}
-            {c.whatsapp && (
+            {site.social.instagram && (
               <div class="contact-item">
-                <div class="card__icon"><Icon name="whatsapp" size={20} /></div>
-                <div><strong>WhatsApp</strong><a href={`https://wa.me/${c.whatsapp}`} rel="noopener noreferrer" target="_blank">Chat with us</a></div>
+                <div class="card__icon"><Icon name="instagram" size={20} /></div>
+                <div><strong>Instagram</strong><a href={site.social.instagram} rel="noopener noreferrer" target="_blank">@berylconsultsng</a></div>
               </div>
             )}
             {c.address.length > 0 && (
@@ -95,7 +103,7 @@ const c = site.contact;
             {c.hours && (
               <div class="contact-item">
                 <div class="card__icon"><Icon name="clock" size={20} /></div>
-                <div><strong>Hours</strong><span>{c.hours}</span></div>
+                <div><strong>Opening hours</strong><span>{c.hours}<br />{c.hoursNote}</span></div>
               </div>
             )}
           </div>
@@ -103,9 +111,9 @@ const c = site.contact;
         <div class="aside-card aside-card--brand">
           <h2>What happens next?</h2>
           <ol style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem;color:var(--text-2);font-size:.93rem">
-            <li>We review your message and reply within one business day.</li>
-            <li>We arrange a short call to understand your goals.</li>
-            <li>If there is a fit, we send a clear proposal with scope and fees.</li>
+            <li>We reply within one business day.</li>
+            <li>We book a discovery call to understand your goals.</li>
+            <li>We recommend the right package — basic or premium — for your needs and timeline.</li>
           </ol>
         </div>
       </aside>

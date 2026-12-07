@@ -1,165 +1,129 @@
 /**
  * Service lines. Each entry generates a page at /services/<slug>/ and a card
- * on the home and services pages. Edit, reorder, add or remove freely.
- * TODO(confirm) — wording is a professional starting point, not copied from
- * the previous site; align it with the services Beryl actually offers.
+ * on the home and services pages. Based on the “What We Do” and “Our
+ * Services” content of the previous website.
  */
 
 export type Service = {
   slug: string;
   title: string;
+  shortTitle: string;
   icon: string;
+  headline: string;
   summary: string;
   intro: string;
   capabilities: { title: string; text: string }[];
   outcomes: string[];
-  deliverables: string[];
-  idealFor: string;
+  forWhom: string[];
 };
 
 export const services: Service[] = [
   {
-    slug: 'strategy-advisory',
-    title: 'Strategy & Advisory',
-    icon: 'target',
-    summary: 'Set a clear direction, make better decisions and align leadership around what matters most.',
+    slug: 'strategic-communication',
+    title: 'Strategic Communication Advisory',
+    shortTitle: 'Strategic Communication',
+    icon: 'megaphone',
+    headline: 'Strategic messaging that builds trust and drives results',
+    summary:
+      'We help organisations and executives communicate with clarity — internally and externally — through strategy, executive messaging, branding and reputation.',
     intro:
-      'Strategy only creates value when it is specific enough to act on. We help leadership teams test assumptions, choose where to play and translate ambition into a focused, funded plan.',
+      'Clear communication is a leadership advantage. We help organisations align their people around a shared story and help executives speak with clarity, credibility and confidence — to staff, stakeholders and the public.',
     capabilities: [
-      { title: 'Corporate & business strategy', text: 'Market assessment, portfolio choices and a prioritised roadmap with clear owners.' },
-      { title: 'Growth & market entry', text: 'Opportunity sizing, go-to-market options and entry plans grounded in evidence.' },
-      { title: 'Board & executive advisory', text: 'Independent counsel on critical decisions, investments and governance.' },
-      { title: 'Strategic planning facilitation', text: 'Structured workshops that turn debate into decisions and commitments.' },
+      { title: 'Internal communications strategy', text: 'Staff alignment and culture building, so everyone understands where the organisation is going and why.' },
+      { title: 'External stakeholder engagement', text: 'Messaging and engagement that strengthen brand clarity and public trust.' },
+      { title: 'Executive messaging & speechwriting', text: 'Speeches, keynotes and executive communications that sound like you — at your best.' },
+      { title: 'Thought leadership & reputation', text: 'Visibility strategies that position leaders as credible voices in their industry.' },
+      { title: 'Personal brand strategy', text: 'Profile development and personal branding for senior executives and founders.' },
+      { title: 'Business communications audit', text: 'An independent review of how your organisation communicates — and where it can improve.' },
     ],
-    outcomes: [
-      'A shared, written strategy leadership can act on',
-      'Prioritised initiatives with budgets, owners and milestones',
-      'Decision criteria that keep the organisation focused',
-    ],
-    deliverables: ['Strategic assessment', 'Options appraisal', 'Strategy document & roadmap', 'KPI framework'],
-    idealFor: 'Leadership teams facing a pivotal decision, a new planning cycle or stalled growth.',
+    outcomes: ['Teams aligned around a clear, shared narrative', 'Leaders who communicate with confidence and credibility', 'A stronger brand and reputation with every audience'],
+    forWhom: ['Executives & business leaders', 'Corporate communications & HR teams', 'Brands going through change or rebranding'],
   },
   {
-    slug: 'business-transformation',
-    title: 'Business Transformation',
-    icon: 'refresh',
-    summary: 'Redesign how work gets done to reduce cost, raise quality and deliver change that sticks.',
+    slug: 'academy-training',
+    title: 'Academy Design, Facilitation & Team Training',
+    shortTitle: 'Academy & Team Training',
+    icon: 'graduation',
+    headline: 'Building stronger teams, smarter systems and sustainable growth',
+    summary:
+      'End-to-end design and facilitation of corporate training academies, plus workshops and team training that strengthen communication, writing and service delivery.',
     intro:
-      'Most transformation programmes fail in execution, not design. We combine rigorous diagnosis with hands-on delivery support so improvements are embedded, measured and sustained.',
+      'We design and run learning that changes how people work. From full corporate academies to focused workshops, our programmes build the communication, writing and service skills that teams use every day.',
     capabilities: [
-      { title: 'Operating model design', text: 'Structures, roles, governance and decision rights fit for your strategy.' },
-      { title: 'Process improvement', text: 'Lean process mapping and redesign to remove waste and delay.' },
-      { title: 'Programme & change management', text: 'PMO set-up, delivery governance and stakeholder engagement.' },
-      { title: 'Cost & performance optimisation', text: 'Spend analysis and efficiency levers without eroding capability.' },
+      { title: 'Corporate training academies', text: 'End-to-end development and facilitation of in-house academies — from curriculum design to delivery.' },
+      { title: 'Team training', text: 'Programmes that strengthen team bonding, communication, business writing and service delivery.' },
+      { title: 'Workshop facilitation', text: 'Engaging workshops on branding, leadership, communication and more.' },
+      { title: 'Engagement coaching', text: 'Support for goal-setting, mindset shifts and professional growth.' },
+      { title: 'Mentoring programmes', text: 'Structured mentoring for emerging talent, women in leadership and youth initiatives.' },
     ],
-    outcomes: [
-      'Faster, simpler processes with measurable efficiency gains',
-      'Clear accountability and governance for delivery',
-      'Teams equipped to sustain improvements after we leave',
-    ],
-    deliverables: ['Current-state diagnostic', 'Target operating model', 'Implementation plan', 'Benefits tracking'],
-    idealFor: 'Organisations scaling, restructuring or under pressure to do more with less.',
+    outcomes: ['A repeatable training system your organisation owns', 'Teams that communicate and serve customers better', 'Higher engagement, confidence and productivity'],
+    forWhom: ['HR and learning & development leaders', 'Growing organisations building internal capability', 'Public institutions, NGOs and associations'],
   },
   {
-    slug: 'digital-technology',
-    title: 'Digital & Technology',
-    icon: 'cpu',
-    summary: 'Choose and implement technology that serves the business — not the other way round.',
+    slug: 'legacy-writing',
+    title: 'Legacy Projects & Executive Writing',
+    shortTitle: 'Legacy & Executive Writing',
+    icon: 'book',
+    headline: 'Your story, strategically told',
+    summary:
+      'We help leaders turn their stories into lasting assets — legacy books, biographies, ghostwritten memoirs and thought-leadership content.',
     intro:
-      'We help organisations cut through vendor noise, modernise systems pragmatically and adopt data and AI where they create genuine value.',
+      'Your experience is an asset. We help leaders capture their journey, leadership and vision in work that informs successors, inspires teams and stands the test of time. From brainstorming to final manuscript, we guide the entire writing journey with strategy and care.',
     capabilities: [
-      { title: 'Digital strategy & roadmaps', text: 'Technology priorities linked directly to business outcomes.' },
-      { title: 'Systems selection & implementation', text: 'Requirements, vendor evaluation and delivery assurance.' },
-      { title: 'Data & AI enablement', text: 'Data foundations, reporting and practical AI use cases with clear ROI.' },
-      { title: 'Technology due diligence', text: 'Independent assessment of platforms, teams and technical risk.' },
+      { title: 'Legacy books', text: 'Books that document your journey, leadership philosophy and vision for those who come after you.' },
+      { title: 'Biographies & memoirs', text: 'Carefully researched and beautifully written life stories.' },
+      { title: 'Ghostwriting', text: 'Memoirs, articles, opinion pieces and impact reports — written in your voice.' },
+      { title: 'Thought-leadership content', text: 'Articles and long-form content that share your expertise with the world.' },
     ],
-    outcomes: [
-      'A technology roadmap the board can fund with confidence',
-      'Lower delivery risk on critical system changes',
-      'Better decisions from trusted, accessible data',
-    ],
-    deliverables: ['Digital maturity assessment', 'Technology roadmap', 'Vendor shortlist & scoring', 'Delivery assurance reviews'],
-    idealFor: 'Teams modernising legacy systems or seeking real value from data and AI.',
+    outcomes: ['A finished, professional manuscript you are proud of', 'A leadership tool for successors and teams', 'An enduring record of your contribution'],
+    forWhom: ['Founders, CEOs and senior executives', 'Family businesses and institutions marking milestones', 'Leaders preparing for succession or retirement'],
   },
   {
-    slug: 'finance-risk',
-    title: 'Finance, Risk & Compliance',
-    icon: 'shield',
-    summary: 'Strengthen financial control, manage risk proactively and stay ahead of regulation.',
+    slug: 'coaching-advisory',
+    title: 'Coaching, Advisory & Events',
+    shortTitle: 'Coaching & Advisory',
+    icon: 'compass',
+    headline: 'Clarity for leaders navigating growth or transition',
+    summary:
+      'Coaching for business leaders and entrepreneurs, general consulting, research guidance and conference planning — practical support at critical moments.',
     intro:
-      'Sound financial management and risk discipline protect value and build stakeholder trust. We help you design controls that are robust without slowing the business down.',
+      'Sometimes what a leader needs most is a trusted, experienced thinking partner. We coach business leaders, entrepreneurs and researchers through growth, transition and tough decisions — and help organisations plan conferences and events that leave a mark.',
     capabilities: [
-      { title: 'Financial planning & analysis', text: 'Budgeting, forecasting and performance reporting that drive decisions.' },
-      { title: 'Risk management frameworks', text: 'Risk appetite, registers and controls proportionate to your organisation.' },
-      { title: 'Regulatory compliance', text: 'Gap assessments and remediation plans against applicable requirements.' },
-      { title: 'Internal controls & governance', text: 'Control design, testing and governance structures.' },
+      { title: 'Leadership & entrepreneur coaching', text: 'One-to-one coaching for leaders navigating growth, transition, strategy and negotiation.' },
+      { title: 'General consulting', text: 'Strategic direction for businesses, NGOs and MSMEs — focused on what matters most.' },
+      { title: 'Research & academic guidance', text: 'Clarity on research, communication and academic writing for postgraduate scholars.' },
+      { title: 'Conference planning & resources', text: 'Planning, content and resources for conferences and memorable events.' },
     ],
-    outcomes: [
-      'Reliable forecasts and clearer financial visibility',
-      'Risks identified, owned and actively managed',
-      'Confidence in front of regulators, auditors and funders',
-    ],
-    deliverables: ['Risk & control assessment', 'Financial model', 'Compliance gap analysis', 'Governance framework'],
-    idealFor: 'Organisations preparing for growth, investment, audit or regulatory change.',
-  },
-  {
-    slug: 'people-organisation',
-    title: 'People & Organisation',
-    icon: 'users',
-    summary: 'Build the leadership, culture and capabilities your strategy depends on.',
-    intro:
-      'Strategy is delivered by people. We help organisations design effective structures, develop leaders and create cultures where high performance is the norm.',
-    capabilities: [
-      { title: 'Organisation design', text: 'Structures and role design that support how value is created.' },
-      { title: 'Leadership development', text: 'Programmes and coaching for current and emerging leaders.' },
-      { title: 'Culture & engagement', text: 'Diagnostics and interventions that shift behaviour, not just slogans.' },
-      { title: 'Workforce planning', text: 'Capability mapping and talent plans aligned to future needs.' },
-    ],
-    outcomes: [
-      'Clear roles, spans and accountabilities',
-      'Stronger leadership bench and succession pipeline',
-      'Higher engagement and retention of key talent',
-    ],
-    deliverables: ['Organisation diagnostic', 'Structure & role design', 'Leadership programme', 'Capability framework'],
-    idealFor: 'Growing or merging organisations, and teams navigating cultural change.',
-  },
-  {
-    slug: 'research-insights',
-    title: 'Research & Insights',
-    icon: 'chart',
-    summary: 'Evidence you can trust — market, customer and policy research that sharpens every decision.',
-    intro:
-      'Good decisions start with good evidence. We design and deliver research that is methodologically sound, clearly communicated and directly linked to the decisions you face.',
-    capabilities: [
-      { title: 'Market & competitor research', text: 'Market sizing, competitive landscapes and trend analysis.' },
-      { title: 'Customer & stakeholder insight', text: 'Surveys, interviews and journey mapping that reveal real needs.' },
-      { title: 'Feasibility studies', text: 'Commercial, operational and financial viability assessments.' },
-      { title: 'Monitoring & evaluation', text: 'Frameworks and impact evaluations for programmes and policies.' },
-    ],
-    outcomes: [
-      'Decisions grounded in robust, current evidence',
-      'Clear insight into customers, markets and stakeholders',
-      'Credible reporting for boards, funders and partners',
-    ],
-    deliverables: ['Research design', 'Data collection & analysis', 'Insight report', 'Executive briefing'],
-    idealFor: 'Organisations entering new markets, launching offerings or demonstrating impact.',
+    outcomes: ['Clear strategic direction and priorities', 'Greater confidence to lead, pitch and negotiate', 'Momentum on goals that had stalled'],
+    forWhom: ['Entrepreneurs and MSME owners', 'NGO and social-impact leaders', 'Postgraduate researchers and academics'],
   },
 ];
 
-export const engagementModels = [
+/** “What Sets Us Apart” — from the previous website’s services page. */
+export const differentiators = [
+  'Several multi-sector publications and a research-driven approach',
+  'Proven record of designing corporate academy models for leading firms',
+  'Experience across real estate, technology, hospitality and media',
+  'Deep commitment to purpose-driven storytelling and impact communication',
+  'Personalised, executive-level service backed by systems thinking',
+];
+
+/** “What You’ll Benefit” — from the previous website. */
+export const benefits = [
+  { title: 'Quality service & content', icon: 'sparkles', text: 'Thoughtful, polished work delivered by experienced professionals.' },
+  { title: 'Value for time & money', icon: 'clock', text: 'Focused engagements scoped to your needs and timeline.' },
+  { title: 'Fulfilled goals & objectives', icon: 'target', text: 'Work measured by the outcomes you set out to achieve.' },
+];
+
+export const packages = [
   {
-    title: 'Project engagements',
+    title: 'Basic',
     icon: 'file',
-    text: 'A defined scope, timeline and set of deliverables — ideal for strategy reviews, diagnostics and studies.',
+    text: 'Focused support for a defined need — a workshop, a communications audit, a coaching series or a single writing project.',
   },
   {
-    title: 'Advisory retainers',
-    icon: 'handshake',
-    text: 'Ongoing access to senior advisers for leadership teams who want a trusted sounding board.',
-  },
-  {
-    title: 'Embedded support',
-    icon: 'rocket',
-    text: 'Experienced consultants working alongside your team to lead or accelerate delivery.',
+    title: 'Premium',
+    icon: 'crown',
+    text: 'End-to-end, executive-level partnership — academy design, legacy book projects or ongoing advisory with senior attention throughout.',
   },
 ];

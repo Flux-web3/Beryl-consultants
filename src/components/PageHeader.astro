@@ -12,10 +12,10 @@ const { eyebrow, title, lead, crumbs = [] } = Astro.props;
   <div class="container">
     {crumbs.length > 0 && (
       <nav aria-label="Breadcrumb">
-        <ol class="breadcrumb" role="list" style="list-style:none;margin:0;padding:0">
+        <ol class="breadcrumb" role="list">
           <li><a href="/">Home</a></li>
           {crumbs.map((c) => (
-            <li style="display:inline-flex;align-items:center;gap:.35rem">
+            <li>
               <Icon name="chevron-right" size={14} />
               {c.href ? <a href={c.href}>{c.label}</a> : <span aria-current="page">{c.label}</span>}
             </li>

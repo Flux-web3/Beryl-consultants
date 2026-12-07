@@ -1,9 +1,10 @@
 ---
 import Icon from './Icon.astro';
+import { site, whatsappUrl } from '../data/site';
 interface Props { title?: string; text?: string }
 const {
-  title = 'Ready to move from insight to impact?',
-  text = 'Tell us about the challenge you are facing. We will respond within one business day with practical next steps — no obligation.',
+  title = site.closingLine,
+  text = 'Whether you’re launching an internal training academy, aligning your team with strategic messaging, or capturing your leadership journey in a legacy project — Beryl Consults is your trusted partner.',
 } = Astro.props;
 ---
 <section class="section--tight">
@@ -14,8 +15,8 @@ const {
         <p>{text}</p>
       </div>
       <div class="cta-band__actions">
-        <a href="/contact/" class="btn">Book a consultation <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
-        <a href="/services/" class="btn btn--outline-light">Explore services</a>
+        <a href={whatsappUrl()} class="btn" target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={18} /> Book a discovery call</a>
+        <a href={`mailto:${site.contact.email}`} class="btn btn--outline-light"><Icon name="mail" size={18} /> Send an email</a>
       </div>
     </div>
   </div>

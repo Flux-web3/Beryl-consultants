@@ -12,9 +12,12 @@ import { site } from '../data/site';
 interface Props {
   title?: string;
   description?: string;
+  image?: string;
+  type?: 'website' | 'article';
 }
-const { title, description = site.description } = Astro.props;
-const fullTitle = title ? `${title} | ${site.name}` : `${site.name} — ${site.tagline}`;
+const { title, description = site.description, image = '/images/brand/og-image.jpg', type = 'website' } = Astro.props;
+const ogImage = new URL(image, Astro.site ?? site.url).href;
+const fullTitle = title ? `${title} | ${site.name}` : `${site.name} — Strategic Communication, Training & Legacy Writing`;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? site.url).href;
 ---
 <!doctype html>
@@ -27,14 +30,16 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? site.url).href;
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap.xml" />
-    <meta name="theme-color" content="#f6f8f7" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0a1110" media="(prefers-color-scheme: dark)" />
-    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#090c16" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content={type} />
+    <meta property="og:image" content={ogImage} />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="alternate" type="application/rss+xml" title={`${site.name} — Insights`} href="/rss.xml" />
     <!-- Apply saved theme + sidebar state before first paint (prevents flash). -->
     <script is:inline>
       (function () {
@@ -52,9 +57,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? site.url).href;
       '@type': 'ProfessionalService',
       name: site.name,
       url: site.url,
+      logo: new URL('/images/brand/og-image.jpg', site.url).href,
       description: site.description,
-      email: site.contact.email || undefined,
-      telephone: site.contact.phone || undefined,
+      email: site.contact.email,
+      telephone: site.contact.phone,
+      address: { '@type': 'PostalAddress', addressLocality: 'Lagos', postalCode: '105151', addressCountry: 'NG' },
+      openingHours: 'Mo-Fr 09:00-17:00',
+      sameAs: [site.social.instagram, site.social.linkedin].filter(Boolean),
+      founder: { '@type': 'Person', name: 'Dr. Beryl A. Ehondor' },
     })} />
   </head>
   <body id="top">
@@ -64,7 +74,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? site.url).href;
       <button type="button" class="icon-btn" data-drawer-open aria-label="Open menu" aria-controls="sidebar" aria-expanded="false">
         <Icon name="menu" size={22} />
       </button>
-      <Logo />
+      <Logo size="sm" />
       <ThemeToggle variant="compact" />
     </header>
 

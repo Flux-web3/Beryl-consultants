@@ -1,8 +1,11 @@
-# Beryl Consultants — website
+# Beryl Consults — website
 
-A from-scratch rebuild of [beryl-consults.com](https://beryl-consults.com): a fast, accessible, static marketing site with a
-side menu and light/dark mode. Built with [Astro](https://astro.build); the output is plain HTML/CSS with ~4 KB of JavaScript,
-so it can be hosted anywhere (Netlify, Vercel, Cloudflare Pages, GitHub Pages, cPanel/shared hosting).
+A from-scratch rebuild of [beryl-consults.com](https://beryl-consults.com) (previously WordPress.com): a fast, accessible static
+site with a side menu and light/dark mode, built with [Astro](https://astro.build). The output is plain HTML/CSS with a few KB of
+JavaScript and can be hosted anywhere (Netlify, Vercel, Cloudflare Pages, GitHub Pages or shared hosting).
+
+All content — copy, services, team, testimonials, clients, contact details, 30 blog posts and 30 gallery images — was migrated
+from the previous site in December 2026.
 
 ## Quick start
 
@@ -17,59 +20,75 @@ Requires Node 20+.
 
 ## Site structure
 
-| Page | Path | Purpose |
-|------|------|---------|
-| Home | `/` | Hero, principles, services, approach, industries, why us, CTA |
-| About | `/about/` | Who we are, mission & vision, values, team (when provided) |
-| Services | `/services/` | All service lines + engagement models |
-| Service detail ×6 | `/services/<slug>/` | Overview, capabilities, outcomes, deliverables, related services |
-| Industries | `/industries/` | Sectors served |
-| Our approach | `/approach/` | 4-stage method, ways of working, engagement models |
-| Contact | `/contact/` | Enquiry form, contact details, FAQ |
+| Page | Path | Notes |
+|------|------|-------|
+| Home | `/` | Hero, We Train/Write/Coach/Transform, services, stats, approach, clients, testimonials, founder, latest insights |
+| About | `/about/` | Who we are, stats, what sets us apart, approach, sectors, clients, all testimonials |
+| Services | `/services/` | 4 service lines, basic/premium packages, benefits |
+| Service detail ×4 | `/services/<slug>/` | Overview, offerings, outcomes, related testimonials |
+| Our team | `/team/` | Founder profile + team |
+| Insights | `/blog/` | All articles |
+| Article ×30 | `/YYYY/MM/DD/<slug>/` | **Same URLs as the old WordPress posts** |
+| Gallery | `/gallery/` | Filterable gallery with lightbox |
+| Contact | `/contact/` | WhatsApp / email form, details, FAQ |
 | Privacy | `/privacy/` | Privacy policy |
-| 404 | — | Friendly not-found page |
 
-Also generated: `sitemap.xml`, `robots.txt`, canonical + Open Graph tags, and `ProfessionalService` structured data.
+Also generated: `/sitemap.xml`, `/rss.xml`, `robots.txt`, canonical and Open Graph tags, and structured data
+(`ProfessionalService`, `BlogPosting`). Old URLs `/basic-premium-services/`, `/meet-our-dynamic-team/` and `/feed/` redirect
+to their new equivalents.
 
 ## Features
 
-- **Side menu** — sticky sidebar on desktop that collapses to an icon rail (state is remembered); off-canvas drawer on
-  mobile and tablet with overlay, Esc-to-close and focus trapping. Services have an expandable sub-menu.
-- **Light / dark / auto theme** — segmented switch in the sidebar plus a quick toggle in the mobile top bar. Follows the OS
-  setting by default, remembers the choice, and is applied before first paint (no flash).
-- **Accessibility** — skip link, semantic landmarks, `aria-current`, visible focus states, keyboard-operable controls,
-  reduced-motion support, AA-contrast colour tokens.
-- **Performance and privacy** — fonts are self-hosted (no Google Fonts calls), no trackers, no runtime framework.
+- **Side menu**: sticky sidebar on desktop that collapses to an icon rail (remembered); off-canvas drawer on mobile with
+  Esc-to-close and focus trapping; expandable Services sub-menu.
+- **Light / dark / auto theme**: switch in the sidebar plus a quick toggle in the mobile top bar. Follows the device setting
+  by default, remembers the choice, and is applied before first paint (no flash).
+- **WhatsApp-first contact**: “Book a discovery call” buttons open WhatsApp with a pre-filled message; the contact form can
+  send via WhatsApp or email.
+- **Brand**: colours sampled from the Beryl Consults logo (blue → green); the logo is rendered as a gradient mask so it works
+  in both themes.
+- **Accessibility**: WCAG 2 AA checks (axe) pass in both themes; skip link, keyboard-operable controls, reduced-motion support.
+- **Performance and privacy**: images converted to WebP (blog 30 MB → 5 MB), self-hosted fonts, no trackers.
 
 ## Editing content
 
-All content lives in `src/data/`. No page code changes are needed for routine updates.
+| What | Where |
+|------|-------|
+| Company details, contact, socials, stats, testimonials, team, clients, navigation | `src/data/site.ts` |
+| Services, packages, benefits, “what sets us apart” | `src/data/services.ts` |
+| Pillars, approach, sectors, FAQs | `src/data/content.ts` |
+| Gallery images (files in `public/images/gallery/`) | `src/data/gallery.ts` |
+| Blog posts (images in `public/blog/<slug>/`) | `src/content/blog/*.md` |
+| Colours, fonts, spacing | top of `src/styles/global.css` |
 
-| File | What it controls |
-|------|------------------|
-| `src/data/site.ts` | Company name, tagline, contact details, social links, form endpoint, stats, testimonials, team, clients, nav |
-| `src/data/services.ts` | Service lines (each generates its own page) and engagement models |
-| `src/data/content.ts` | Industries, approach steps, principles, values, FAQs |
+### Adding a blog post
 
-Optional sections (stats, testimonials, team, client logos, phone, address, social icons) **stay hidden until you add
-data**, so no placeholder or invented content ever appears on the live site.
+Create `src/content/blog/my-post.md`:
 
-Design tokens (colours, radii, fonts) are at the top of `src/styles/global.css`.
+```md
+---
+title: "Post title"
+description: "One or two sentences used in listings and search results."
+date: 2027-01-15
+permalink: "/2027/01/15/my-post/"
+image: "/blog/my-post/cover.webp"   # optional
+categories: ["Professional Updates"]
+---
 
-## Before going live — checklist
+Write the article in Markdown here.
+```
 
-The previous site could not be reached from the build environment, so the copy here is a professional starting point,
-**not** migrated from the old site. Search the code for `TODO(confirm)`:
+## Before going live
 
-- [ ] Confirm company name, tagline and description (`site.ts`)
-- [ ] Confirm the contact email (currently `info@beryl-consults.com`, guessed from the domain) and add phone, address, hours
-- [ ] Add social profile URLs
-- [ ] Review the six service lines and industries against what Beryl actually offers (`services.ts`, `content.ts`)
-- [ ] Add verified stats, approved testimonials and team bios/photos (photos go in `public/team/`)
-- [ ] Set `formEndpoint` (e.g. Formspree, Basin, Netlify Forms) to receive form submissions directly. Without it, the
-      form opens the visitor's email client with the message pre-filled.
-- [ ] Have the privacy policy reviewed for the jurisdiction the business operates in
-- [ ] Set up redirects from old URLs to the new structure to preserve search rankings
+- [ ] **Contact form delivery**: set `formEndpoint` in `site.ts` (Formspree, Basin, Netlify Forms…) to receive submissions
+      directly. Without it, the form hands off to WhatsApp or the visitor's email app, which already works.
+- [ ] **Review claims**: “98% success rate” and the other stats are carried over from the old About page; keep only figures
+      you can stand behind.
+- [ ] **Gallery**: two outreach flyers (2022/2023) show donation bank details; remove them if those appeals have ended.
+- [ ] **Privacy policy**: have it reviewed (e.g. against the Nigeria Data Protection Act 2023).
+- [ ] **Hosting and DNS**: deploy `dist/` to the new host, then point the `beryl-consults.com` domain at it (currently served
+      by WordPress.com). Keep the old site until the new one is verified live.
+- [ ] **Search Console**: after launch, submit `https://beryl-consults.com/sitemap.xml`.
 
 ## Deployment
 

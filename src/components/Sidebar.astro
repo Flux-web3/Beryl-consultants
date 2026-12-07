@@ -2,7 +2,7 @@
 import Icon from './Icon.astro';
 import Logo from './Logo.astro';
 import ThemeToggle from './ThemeToggle.astro';
-import { primaryNav, site } from '../data/site';
+import { primaryNav, site, whatsappUrl } from '../data/site';
 import { services } from '../data/services';
 
 const path = Astro.url.pathname.replace(/\/?$/, '/');
@@ -54,7 +54,7 @@ const inServices = path.startsWith('/services/');
                     class:list={['nav-sublink', { 'is-active': path === `/services/${s.slug}/` }]}
                     aria-current={path === `/services/${s.slug}/` ? 'page' : undefined}
                   >
-                    {s.title}
+                    {s.shortTitle}
                   </a>
                 </li>
               ))}
@@ -79,15 +79,23 @@ const inServices = path.startsWith('/services/');
 
   <div class="sidebar__foot">
     <div class="sidebar__cta">
-      <p class="sidebar__cta-title">Let’s talk about your goals</p>
-      <p class="sidebar__cta-text">Book a free, no-obligation consultation.</p>
-      <a href="/contact/" class="btn btn--primary btn--sm btn--block">
-        <Icon name="calendar" size={16} /> Book a consultation
+      <p class="sidebar__cta-title">Let’s build something together</p>
+      <p class="sidebar__cta-text">Book a discovery call — WhatsApp or email, your choice.</p>
+      <a href={whatsappUrl()} class="btn btn--primary btn--sm btn--block" target="_blank" rel="noopener noreferrer">
+        <Icon name="whatsapp" size={16} /> Book a discovery call
       </a>
     </div>
-    <a href={`/contact/`} class="nav-link sidebar__cta-mini" data-tip="Book a consultation" aria-label="Book a consultation">
-      <Icon name="calendar" size={19} />
+    <a href={whatsappUrl()} class="nav-link sidebar__cta-mini" data-tip="Book a discovery call" aria-label="Book a discovery call on WhatsApp" target="_blank" rel="noopener noreferrer">
+      <Icon name="whatsapp" size={19} />
     </a>
+    <div class="sidebar__links">
+      {site.social.instagram && (
+        <a href={site.social.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><Icon name="instagram" size={15} /><span>Instagram</span></a>
+      )}
+      {site.shopUrl && (
+        <a href={site.shopUrl} target="_blank" rel="noopener noreferrer" aria-label="Shop Beryl Tees" title="Shop Beryl Tees"><Icon name="shirt" size={15} /><span>Shop tees</span></a>
+      )}
+    </div>
     <ThemeToggle />
     <a class="sidebar__email" href={`mailto:${site.contact.email}`}>
       <Icon name="mail" size={15} /> <span>{site.contact.email}</span>

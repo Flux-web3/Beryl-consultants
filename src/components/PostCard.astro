@@ -1,0 +1,23 @@
+---
+import Icon from './Icon.astro';
+import { formatDate, readingTime, type Post } from '../lib/posts';
+interface Props { post: Post; featured?: boolean }
+const { post, featured = false } = Astro.props;
+const { title, description, date, image, categories } = post.data;
+---
+<article class:list={['post-card', { 'post-card--featured': featured }]} data-reveal>
+  <div class="post-card__media">
+    {image ? <img src={image} alt="" loading="lazy" decoding="async" /> : <div class="post-card__placeholder" aria-hidden="true"><Icon name="pen" size={32} /></div>}
+  </div>
+  <div class="post-card__body">
+    <p class="post-card__meta">
+      {categories[0] && <span class="tag">{categories[0]}</span>}
+      <time datetime={date.toISOString()}>{formatDate(date)}</time>
+      <span aria-hidden="true">·</span>
+      <span>{readingTime(post.body)} min read</span>
+    </p>
+    <h3 class="post-card__title"><a href={post.data.permalink}>{title}</a></h3>
+    {featured && <p class="post-card__excerpt">{description}</p>}
+    <span class="card__more" aria-hidden="true">Read article <Icon name="arrow-right" size={16} /></span>
+  </div>
+</article>
