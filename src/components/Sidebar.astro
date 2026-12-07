@@ -1,0 +1,104 @@
+---
+import Icon from './Icon.astro';
+import Logo from './Logo.astro';
+import ThemeToggle from './ThemeToggle.astro';
+import { primaryNav, site, whatsappUrl } from '../data/site';
+import { services } from '../data/services';
+
+const path = Astro.url.pathname.replace(/\/?$/, '/');
+const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+const inServices = path.startsWith('/services/');
+---
+<aside id="sidebar" class="sidebar" aria-label="Site navigation">
+  <div class="sidebar__head">
+    <Logo />
+    <button type="button" class="icon-btn sidebar__collapse" data-sidebar-collapse aria-label="Collapse sidebar" title="Collapse sidebar">
+      <Icon name="panel-left" size={18} />
+    </button>
+    <button type="button" class="icon-btn sidebar__close" data-drawer-close aria-label="Close menu">
+      <Icon name="x" size={20} />
+    </button>
+  </div>
+
+  <nav class="sidebar__nav" aria-label="Main">
+    <p class="sidebar__label">Menu</p>
+    <ul role="list">
+      {primaryNav.map((item) =>
+        item.href === '/services/' ? (
+          <li class="nav-group" data-open={inServices ? 'true' : 'false'}>
+            <div class="nav-group__row">
+              <a
+                href={item.href}
+                class:list={['nav-link', { 'is-active': isActive(item.href) }]}
+                aria-current={path === item.href ? 'page' : undefined}
+                data-tip={item.label}
+              >
+                <Icon name={item.icon} size={19} />
+                <span class="nav-link__text">{item.label}</span>
+              </a>
+              <button
+                type="button"
+                class="nav-group__toggle"
+                aria-expanded={inServices ? 'true' : 'false'}
+                aria-controls="nav-services"
+                aria-label="Show service pages"
+              >
+                <Icon name="chevron-down" size={16} />
+              </button>
+            </div>
+            <ul id="nav-services" class="nav-sub" role="list">
+              {services.map((s) => (
+                <li>
+                  <a
+                    href={`/services/${s.slug}/`}
+                    class:list={['nav-sublink', { 'is-active': path === `/services/${s.slug}/` }]}
+                    aria-current={path === `/services/${s.slug}/` ? 'page' : undefined}
+                  >
+                    {s.shortTitle}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </li>
+        ) : (
+          <li>
+            <a
+              href={item.href}
+              class:list={['nav-link', { 'is-active': isActive(item.href) }]}
+              aria-current={path === item.href ? 'page' : undefined}
+              data-tip={item.label}
+            >
+              <Icon name={item.icon} size={19} />
+              <span class="nav-link__text">{item.label}</span>
+            </a>
+          </li>
+        )
+      )}
+    </ul>
+  </nav>
+
+  <div class="sidebar__foot">
+    <div class="sidebar__cta">
+      <p class="sidebar__cta-title">Let’s build something together</p>
+      <p class="sidebar__cta-text">Book a discovery call — WhatsApp or email, your choice.</p>
+      <a href={whatsappUrl()} class="btn btn--primary btn--sm btn--block" target="_blank" rel="noopener noreferrer">
+        <Icon name="whatsapp" size={16} /> Book a discovery call
+      </a>
+    </div>
+    <a href={whatsappUrl()} class="nav-link sidebar__cta-mini" data-tip="Book a discovery call" aria-label="Book a discovery call on WhatsApp" target="_blank" rel="noopener noreferrer">
+      <Icon name="whatsapp" size={19} />
+    </a>
+    <div class="sidebar__links">
+      {site.social.instagram && (
+        <a href={site.social.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><Icon name="instagram" size={15} /><span>Instagram</span></a>
+      )}
+      {site.shopUrl && (
+        <a href={site.shopUrl} target="_blank" rel="noopener noreferrer" aria-label="Shop Beryl Tees" title="Shop Beryl Tees"><Icon name="shirt" size={15} /><span>Shop tees</span></a>
+      )}
+    </div>
+    <ThemeToggle />
+    <a class="sidebar__email" href={`mailto:${site.contact.email}`}>
+      <Icon name="mail" size={15} /> <span>{site.contact.email}</span>
+    </a>
+  </div>
+</aside>

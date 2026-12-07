@@ -1,0 +1,113 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import Icon from '../../../../components/Icon.astro';
+import PostCard from '../../../../components/PostCard.astro';
+import CtaBand from '../../../../components/CtaBand.astro';
+import { getPosts, formatDate, readingTime, type Post } from '../../../../lib/posts';
+import { site, team } from '../../../../data/site';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => {
+    const [, year, month, day, slug] = post.data.permalink.split('/');
+    return { params: { year, month, day, slug }, props: { post, posts } };
+  });
+}
+
+const { post, posts } = Astro.props as { post: Post; posts: Post[] };
+const { Content } = await render(post);
+const { title, description, date, updated, image, categories } = post.data;
+const idx = posts.findIndex((p) => p.id === post.id);
+const newer = posts[idx - 1];
+const older = posts[idx + 1];
+const more = posts.filter((p) => p.id !== post.id).slice(0, 3);
+const author = team[0];
+const shareUrl = new URL(post.data.permalink, site.url).href;
+---
+<BaseLayout title={title} description={description} image={image} type="article">
+  <article>
+    <header class="article-head">
+      <div class="container container--narrow stack stack--lg">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb" role="list">
+            <li><a href="/">Home</a></li>
+            <li><Icon name="chevron-right" size={14} /><a href="/blog/">Insights</a></li>
+          </ol>
+        </nav>
+        {categories.length > 0 && <p class="row">{categories.map((c) => <span class="tag">{c}</span>)}</p>}
+        <h1 class="h1 h1--article">{title}</h1>
+        <div class="article-meta">
+          <img src={author.photo} alt="" class="article-meta__avatar" />
+          <div>
+            <strong>{author.name}</strong>
+            <span>
+              <time datetime={date.toISOString()}>{formatDate(date)}</time> · {readingTime(post.body)} min read
+              {updated && updated.getTime() - date.getTime() > 86400000 && <> · Updated {formatDate(updated)}</>}
+            </span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    {image && (
+      <div class="container container--wide">
+        <img class="article-hero" src={image} alt="" />
+      </div>
+    )}
+
+    <div class="container container--narrow">
+      <div class="prose article-body">
+        <Content />
+      </div>
+
+      <div class="article-share">
+        <span>Share this article</span>
+        <a class="icon-btn" href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(shareUrl)}`} target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn"><Icon name="linkedin" size={18} /></a>
+        <a class="icon-btn" href={`https://wa.me/?text=${encodeURIComponent(`${title} ${shareUrl}`)}`} target="_blank" rel="noopener noreferrer" aria-label="Share on WhatsApp"><Icon name="whatsapp" size={18} /></a>
+        <a class="icon-btn" href={`https://x.com/intent/post?url=${encodeURIComponent(shareUrl)}&text=${encodeURIComponent(title)}`} target="_blank" rel="noopener noreferrer" aria-label="Share on X"><Icon name="x_social" size={18} /></a>
+        <a class="icon-btn" href={`mailto:?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(shareUrl)}`} aria-label="Share by email"><Icon name="mail" size={18} /></a>
+      </div>
+
+      <aside class="author-box" aria-label="About the author">
+        <img src={author.photo} alt="" />
+        <div>
+          <p class="eyebrow">About the author</p>
+          <h2>{author.name}</h2>
+          <p>Founder of Beryl Consults — a strategic communications expert, educator and legacy book curator with 16+ years of experience helping leaders and organisations communicate with clarity and purpose.</p>
+          <a href="/team/" class="btn btn--ghost" style="padding-inline:0">Meet the team <Icon name="arrow-right" size={16} /></a>
+        </div>
+      </aside>
+
+      <nav class="article-nav" aria-label="More articles">
+        {older ? <a href={older.data.permalink} class="article-nav__link"><span><Icon name="arrow-left" size={14} /> Previous</span><strong>{older.data.title}</strong></a> : <span></span>}
+        {newer && <a href={newer.data.permalink} class="article-nav__link article-nav__link--next"><span>Next <Icon name="arrow-right" size={14} /></span><strong>{newer.data.title}</strong></a>}
+      </nav>
+    </div>
+  </article>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <h2 class="h2 h2--sm">Keep reading</h2>
+        <a href="/blog/" class="btn btn--ghost">All articles <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
+      </div>
+      <div class="grid grid--3">{more.map((p) => <PostCard post={p} />)}</div>
+    </div>
+  </section>
+
+  <CtaBand />
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: title,
+    description,
+    datePublished: date.toISOString(),
+    dateModified: (updated ?? date).toISOString(),
+    image: image ? new URL(image, site.url).href : undefined,
+    author: { '@type': 'Person', name: author.name },
+    publisher: { '@type': 'Organization', name: site.name },
+    mainEntityOfPage: shareUrl,
+  })} />
+</BaseLayout>

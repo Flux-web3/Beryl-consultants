@@ -1,0 +1,108 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Icon from '../components/Icon.astro';
+import Process from '../components/Process.astro';
+import TestimonialCard from '../components/TestimonialCard.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { site, stats, testimonials, clients } from '../data/site';
+import { differentiators } from '../data/services';
+import { sectors } from '../data/content';
+---
+<BaseLayout title="About us" description="Beryl Consults is a strategic communications firm in Lagos, registered with CAC and IABC — helping organisations communicate clearly, lead confidently and build cultures that thrive.">
+  <PageHeader
+    eyebrow="About Beryl Consults"
+    title="We find the words that matter"
+    lead="Beryl Consults is a media and strategic communications firm registered with CAC and IABC. Our premium services are delivered by a team of experienced professionals with cumulative years of industry consultancy, content writing and training."
+    crumbs={[{ label: 'About' }]}
+  />
+
+  <section class="section">
+    <div class="container split split--top">
+      <div class="stack stack--lg">
+        <span class="eyebrow">Who we are</span>
+        <h2 class="h2">A decade of helping leaders and organisations grow</h2>
+        <ul class="credential-list" role="list">
+          {site.credentials.map((c) => <li><Icon name="award" size={15} />{c}</li>)}
+        </ul>
+      </div>
+      <div class="stack muted prose-lg">
+        <p>
+          With over a decade of experience in business consulting, we help organisations navigate complex challenges and
+          achieve sustainable growth. Our team combines strategic thinking with practical implementation, ensuring that every
+          solution we provide delivers measurable results and long-term value.
+        </p>
+        <p>
+          We believe in building lasting partnerships with our clients, working collaboratively to understand their unique needs
+          and develop customised solutions that drive success.
+        </p>
+        <p>
+          We’ve worked with leaders and institutions from Nigeria to the UK, China, Ghana, Canada and more. Whether you’re shaping
+          a legacy book or need help turning complex ideas into clear, compelling content, we help you find the words that matter.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container">
+      <div class="stats-band" data-reveal>
+        {stats.map((s) => <div class="stat"><div class="stat__value">{s.value}</div><div class="stat__label">{s.label}</div></div>)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split split--top">
+      <div class="stack stack--lg">
+        <span class="eyebrow">Why Beryl Consults?</span>
+        <h2 class="h2">“{site.motto}”</h2>
+        <p class="lead">What sets us apart:</p>
+      </div>
+      <ul class="checklist checklist--lg" role="list">
+        {differentiators.map((d) => <li><span class="tick"><Icon name="check" size={15} /></span><span>{d}</span></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our approach</span>
+        <h2 class="h2">Storytelling. Strategy. Systems.</h2>
+      </div>
+      <Process />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Who we work with</span>
+        <h2 class="h2">Experience across sectors</h2>
+        <p class="lead">We have trained and consulted for top executives, government bodies, NGOs, law firms and multi-sector entrepreneurs.</p>
+      </div>
+      <ul class="chips" role="list">
+        {sectors.map((s) => <li class="chip" data-reveal><Icon name={s.icon} size={18} />{s.title}</li>)}
+      </ul>
+      <p class="logos__title" style="margin-top:3rem">Clients and partners include</p>
+      <ul class="logos" role="list">
+        {clients.map((c) => <li>{c.url ? <a href={c.url} target="_blank" rel="noopener noreferrer">{c.name}</a> : c.name}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="testimonials">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Success stories</span>
+        <h2 class="h2">In our clients’ words</h2>
+      </div>
+      <div class="masonry">
+        {testimonials.map((t) => <TestimonialCard t={t} />)}
+      </div>
+    </div>
+  </section>
+
+  <CtaBand title="Let’s build something together." />
+</BaseLayout>

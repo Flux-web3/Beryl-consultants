@@ -1,0 +1,14 @@
+---
+import type { Testimonial } from '../data/site';
+interface Props { t: Testimonial }
+const { t } = Astro.props;
+const initials = t.name.replace(/[^A-Za-z\s.-]/g, '').split(/\s+/).filter(Boolean).map((p) => p[0]).slice(0, 2).join('');
+---
+<figure class="card testimonial" data-reveal>
+  <div class="quote-mark" aria-hidden="true">“</div>
+  <blockquote>{t.quote}</blockquote>
+  <figcaption>
+    {t.image ? <img src={t.image} alt="" class="testimonial__avatar" loading="lazy" /> : <span class="testimonial__avatar testimonial__avatar--initials" aria-hidden="true">{initials}</span>}
+    <span><strong>{t.name}</strong><span>{t.role}</span></span>
+  </figcaption>
+</figure>

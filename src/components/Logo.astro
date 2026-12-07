@@ -1,0 +1,8 @@
+---
+import { site } from '../data/site';
+interface Props { size?: 'sm' | 'md' | 'lg' }
+const { size = 'md' } = Astro.props;
+---
+<a href="/" class:list={['logo', `logo--${size}`]} aria-label={`${site.name} — home`}>
+  <span class="logo__img" role="img" aria-label={site.name}></span>
+</a>

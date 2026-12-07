@@ -1,0 +1,176 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+import Process from '../components/Process.astro';
+import TestimonialCard from '../components/TestimonialCard.astro';
+import PostCard from '../components/PostCard.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { site, stats, testimonials, clients, team, whatsappUrl } from '../data/site';
+import { services } from '../data/services';
+import { pillars } from '../data/content';
+import { getPosts } from '../lib/posts';
+
+const latest = (await getPosts()).slice(0, 3);
+const founder = team[0];
+const featured = [testimonials[0], testimonials[2], testimonials[1]];
+---
+<BaseLayout>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__copy">
+        <span class="eyebrow">Strategic communications firm · Lagos, Nigeria</span>
+        <h1 class="h1">Elevate your business with <span class="grad-text">strategic communication</span> & bespoke training.</h1>
+        <p class="lead">
+          We help business leaders and organisations communicate clearly, lead confidently and build internal cultures
+          that thrive. Whether you’re transforming your workforce or telling your story — we partner with you to make it count.
+        </p>
+        <div class="hero__actions">
+          <a href={whatsappUrl()} class="btn btn--primary" target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={18} /> Book a discovery call</a>
+          <a href="/services/" class="btn">Explore our services <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
+        </div>
+        <ul class="hero__trust" role="list">
+          {site.credentials.map((c) => <li><Icon name="award" size={18} /> {c}</li>)}
+          <li><Icon name="globe" size={18} /> Clients across 5+ countries</li>
+        </ul>
+      </div>
+
+      <div class="hero-media">
+        <figure class="hero-media__frame">
+          <img src="/images/team/beryl-ehondor.webp" alt="Dr. Beryl Ehondor speaking at a corporate training session" width="712" height="712" fetchpriority="high" />
+        </figure>
+        <div class="hero-media__chip hero-media__chip--stat" aria-hidden="true">
+          <strong>150+</strong><span>clients served</span>
+        </div>
+        <div class="hero-media__chip hero-media__chip--quote" aria-hidden="true">
+          <Icon name="sparkles" size={18} />
+          <span>Strategic Communication.<br />Purposeful Leadership.<br />Enduring Legacy.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- We Train. We Write. We Coach. We Transform. -->
+  <section class="section--tight" aria-labelledby="pillars-title">
+    <div class="container">
+      <h2 id="pillars-title" class="sr-only">{site.motto}</h2>
+      <div class="principles" data-reveal>
+        {pillars.map((p) => (
+          <div class="principle">
+            <Icon name={p.icon} size={22} />
+            <h3>{p.title}</h3>
+            <p>{p.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div class="stack">
+          <span class="eyebrow">What we do</span>
+          <h2 id="services-title" class="h2">Communication that builds culture, confidence and legacy</h2>
+        </div>
+        <a href="/services/" class="btn btn--ghost">All services <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
+      </div>
+      <div class="grid grid--services">
+        {services.map((s, i) => <ServiceCard service={s} index={i} />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="section--tight">
+    <div class="container">
+      <div class="stats-band" data-reveal>
+        {stats.map((s) => (
+          <div class="stat"><div class="stat__value">{s.value}</div><div class="stat__label">{s.label}</div></div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Approach -->
+  <section class="section" aria-labelledby="approach-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our approach</span>
+        <h2 id="approach-title" class="h2">Storytelling, strategy and systems</h2>
+        <p class="lead">Our signature approach blends three disciplines — so your communication is memorable, purposeful and built to last. It speaks boardroom, spotlight and street, seamlessly.</p>
+      </div>
+      <Process />
+    </div>
+  </section>
+
+  <!-- Clients -->
+  <section class="section--tight" aria-labelledby="clients-title">
+    <div class="container">
+      <p id="clients-title" class="logos__title">Trusted by leaders and institutions including</p>
+      <ul class="logos" role="list">
+        {clients.map((c) => <li>{c.name}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section section--alt" aria-labelledby="t-title">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div class="stack">
+          <span class="eyebrow">Success stories</span>
+          <h2 id="t-title" class="h2">What our clients say</h2>
+        </div>
+        <a href="/about/#testimonials" class="btn btn--ghost">More stories <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
+      </div>
+      <div class="grid grid--3">
+        {featured.map((t) => <TestimonialCard t={t} />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- Founder -->
+  <section class="section" aria-labelledby="founder-title">
+    <div class="container split">
+      <div class="founder-photo" data-reveal>
+        <img src="/images/team/beryl-ehondor-portrait.webp" alt={`Portrait of ${founder.name}`} loading="lazy" />
+      </div>
+      <div class="stack stack--lg">
+        <span class="eyebrow">Meet the founder</span>
+        <h2 id="founder-title" class="h2">{founder.name}</h2>
+        <p class="lead">Strategic communications expert, educator and legacy book curator with 16+ years of experience across real estate, tech, hospitality, academia and consulting.</p>
+        <ul class="credential-list" role="list">
+          {founder.credentials?.map((c) => <li><Icon name="check" size={15} />{c}</li>)}
+        </ul>
+        <blockquote class="pull-quote">“{founder.quote}”</blockquote>
+        <div class="row">
+          <a href="/team/" class="btn btn--primary">Meet our team <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
+          {founder.linkedin && <a href={founder.linkedin} class="btn" target="_blank" rel="noopener noreferrer"><Icon name="linkedin" size={17} /> LinkedIn</a>}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest insights -->
+  {latest.length > 0 && (
+    <section class="section section--alt" aria-labelledby="blog-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div class="stack">
+            <span class="eyebrow">Insights</span>
+            <h2 id="blog-title" class="h2">Great content lives here</h2>
+          </div>
+          <a href="/blog/" class="btn btn--ghost">All articles <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
+        </div>
+        <div class="grid grid--3">
+          {latest.map((p) => <PostCard post={p} />)}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <CtaBand />
+</BaseLayout>

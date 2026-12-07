@@ -1,0 +1,95 @@
+# Beryl Consults — website
+
+A from-scratch rebuild of [beryl-consults.com](https://beryl-consults.com) (previously WordPress.com): a fast, accessible static
+site with a side menu and light/dark mode, built with [Astro](https://astro.build). The output is plain HTML/CSS with a few KB of
+JavaScript and can be hosted anywhere (Netlify, Vercel, Cloudflare Pages, GitHub Pages or shared hosting).
+
+All content — copy, services, team, testimonials, clients, contact details, 30 blog posts and 30 gallery images — was migrated
+from the previous site in December 2026.
+
+## Quick start
+
+```bash
+npm install
+npm run dev      # http://localhost:4321
+npm run build    # static site → dist/
+npm run preview  # serve the built site locally
+```
+
+Requires Node 20+.
+
+## Site structure
+
+| Page | Path | Notes |
+|------|------|-------|
+| Home | `/` | Hero, We Train/Write/Coach/Transform, services, stats, approach, clients, testimonials, founder, latest insights |
+| About | `/about/` | Who we are, stats, what sets us apart, approach, sectors, clients, all testimonials |
+| Services | `/services/` | 4 service lines, basic/premium packages, benefits |
+| Service detail ×4 | `/services/<slug>/` | Overview, offerings, outcomes, related testimonials |
+| Our team | `/team/` | Founder profile + team |
+| Insights | `/blog/` | All articles |
+| Article ×30 | `/YYYY/MM/DD/<slug>/` | **Same URLs as the old WordPress posts** |
+| Gallery | `/gallery/` | Filterable gallery with lightbox |
+| Contact | `/contact/` | WhatsApp / email form, details, FAQ |
+| Privacy | `/privacy/` | Privacy policy |
+
+Also generated: `/sitemap.xml`, `/rss.xml`, `robots.txt`, canonical and Open Graph tags, and structured data
+(`ProfessionalService`, `BlogPosting`). Old URLs `/basic-premium-services/`, `/meet-our-dynamic-team/` and `/feed/` redirect
+to their new equivalents.
+
+## Features
+
+- **Side menu**: sticky sidebar on desktop that collapses to an icon rail (remembered); off-canvas drawer on mobile with
+  Esc-to-close and focus trapping; expandable Services sub-menu.
+- **Light / dark / auto theme**: switch in the sidebar plus a quick toggle in the mobile top bar. Follows the device setting
+  by default, remembers the choice, and is applied before first paint (no flash).
+- **WhatsApp-first contact**: “Book a discovery call” buttons open WhatsApp with a pre-filled message; the contact form can
+  send via WhatsApp or email.
+- **Brand**: colours sampled from the Beryl Consults logo (blue → green); the logo is rendered as a gradient mask so it works
+  in both themes.
+- **Accessibility**: WCAG 2 AA checks (axe) pass in both themes; skip link, keyboard-operable controls, reduced-motion support.
+- **Performance and privacy**: images converted to WebP (blog 30 MB → 5 MB), self-hosted fonts, no trackers.
+
+## Editing content
+
+| What | Where |
+|------|-------|
+| Company details, contact, socials, stats, testimonials, team, clients, navigation | `src/data/site.ts` |
+| Services, packages, benefits, “what sets us apart” | `src/data/services.ts` |
+| Pillars, approach, sectors, FAQs | `src/data/content.ts` |
+| Gallery images (files in `public/images/gallery/`) | `src/data/gallery.ts` |
+| Blog posts (images in `public/blog/<slug>/`) | `src/content/blog/*.md` |
+| Colours, fonts, spacing | top of `src/styles/global.css` |
+
+### Adding a blog post
+
+Create `src/content/blog/my-post.md`:
+
+```md
+---
+title: "Post title"
+description: "One or two sentences used in listings and search results."
+date: 2027-01-15
+permalink: "/2027/01/15/my-post/"
+image: "/blog/my-post/cover.webp"   # optional
+categories: ["Professional Updates"]
+---
+
+Write the article in Markdown here.
+```
+
+## Before going live
+
+- [ ] **Contact form delivery**: set `formEndpoint` in `site.ts` (Formspree, Basin, Netlify Forms…) to receive submissions
+      directly. Without it, the form hands off to WhatsApp or the visitor's email app, which already works.
+- [ ] **Review claims**: “98% success rate” and the other stats are carried over from the old About page; keep only figures
+      you can stand behind.
+- [ ] **Gallery**: two outreach flyers (2022/2023) show donation bank details; remove them if those appeals have ended.
+- [ ] **Privacy policy**: have it reviewed (e.g. against the Nigeria Data Protection Act 2023).
+- [ ] **Hosting and DNS**: deploy `dist/` to the new host, then point the `beryl-consults.com` domain at it (currently served
+      by WordPress.com). Keep the old site until the new one is verified live.
+- [ ] **Search Console**: after launch, submit `https://beryl-consults.com/sitemap.xml`.
+
+## Deployment
+
+Build command `npm run build`, output directory `dist/`. For shared hosting, upload the contents of `dist/`.

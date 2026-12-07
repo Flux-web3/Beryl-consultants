@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Icon from '../components/Icon.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { gallery, galleryCategories } from '../data/gallery';
+---
+<BaseLayout title="Gallery" description="Training sessions, conferences, webinars and community outreach — moments from the work of Beryl Consults.">
+  <PageHeader
+    eyebrow="Gallery"
+    title="Every picture tells a story — ours spells trust."
+    lead="Moments from our training academies, conferences, webinars and community outreach."
+    crumbs={[{ label: 'Gallery' }]}
+  />
+
+  <section class="section">
+    <div class="container">
+      <div class="filters" role="toolbar" aria-label="Filter gallery" data-filters>
+        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All <span>{gallery.length}</span></button>
+        {Object.entries(galleryCategories).map(([key, label]) => (
+          <button type="button" class="filter" data-filter={key} aria-pressed="false">
+            {label} <span>{gallery.filter((g) => g.category === key).length}</span>
+          </button>
+        ))}
+      </div>
+
+      <ul class="gallery" role="list" data-gallery>
+        {gallery.map((g, i) => (
+          <li class="gallery__item" data-category={g.category}>
+            <button type="button" class="gallery__btn" data-index={i} aria-label={`View larger: ${g.alt}`}>
+              <img src={g.src} alt={g.alt} width={g.width} height={g.height} loading={i < 6 ? 'eager' : 'lazy'} decoding="async" />
+              <span class="gallery__cap">{g.alt}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <dialog class="lightbox" data-lightbox aria-label="Image viewer">
+    <figure class="lightbox__figure">
+      <img data-lightbox-img alt="" />
+      <figcaption data-lightbox-cap></figcaption>
+    </figure>
+    <button type="button" class="lightbox__btn lightbox__close" data-lightbox-close aria-label="Close"><Icon name="x" size={22} /></button>
+    <button type="button" class="lightbox__btn lightbox__prev" data-lightbox-prev aria-label="Previous image"><Icon name="chevron-left" size={26} /></button>
+    <button type="button" class="lightbox__btn lightbox__next" data-lightbox-next aria-label="Next image"><Icon name="chevron-right" size={26} /></button>
+  </dialog>
+
+  <CtaBand />
+
+  <script>
+    const items = [...document.querySelectorAll<HTMLLIElement>('.gallery__item')];
+    const filterBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
+    filterBtns.forEach((btn) =>
+      btn.addEventListener('click', () => {
+        const f = btn.dataset.filter;
+        filterBtns.forEach((b) => { b.classList.toggle('is-active', b === btn); b.setAttribute('aria-pressed', String(b === btn)); });
+        items.forEach((it) => { it.hidden = f !== 'all' && it.dataset.category !== f; });
+      }),
+    );
+
+    const dlg = document.querySelector<HTMLDialogElement>('[data-lightbox]')!;
+    const img = dlg.querySelector<HTMLImageElement>('[data-lightbox-img]')!;
+    const cap = dlg.querySelector<HTMLElement>('[data-lightbox-cap]')!;
+    let current = 0;
+    const visible = () => items.filter((it) => !it.hidden);
+    const show = (i: number) => {
+      const vis = visible();
+      current = (i + vis.length) % vis.length;
+      const source = vis[current].querySelector('img')!;
+      img.src = source.src;
+      img.alt = source.alt;
+      cap.textContent = `${source.alt} (${current + 1} / ${vis.length})`;
+    };
+    items.forEach((it) =>
+      it.querySelector('button')!.addEventListener('click', () => {
+        show(visible().indexOf(it));
+        dlg.showModal();
+      }),
+    );
+    dlg.querySelector('[data-lightbox-close]')!.addEventListener('click', () => dlg.close());
+    dlg.querySelector('[data-lightbox-prev]')!.addEventListener('click', () => show(current - 1));
+    dlg.querySelector('[data-lightbox-next]')!.addEventListener('click', () => show(current + 1));
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') show(current - 1);
+      if (e.key === 'ArrowRight') show(current + 1);
+    });
+  </script>
+</BaseLayout>

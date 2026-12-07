@@ -1,0 +1,59 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Icon from '../components/Icon.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { team } from '../data/site';
+const [founder, ...rest] = team;
+---
+<BaseLayout title="Our team" description="Meet the Beryl Consults team — strategic communication, finance, project management and operations professionals led by Dr. Beryl A. Ehondor.">
+  <PageHeader
+    eyebrow="Meet our dynamic team"
+    title="Experienced professionals. One shared purpose."
+    lead="Our team brings together strategic communication, finance, project management and operations expertise — so every engagement gets the right people."
+    crumbs={[{ label: 'Our team' }]}
+  />
+
+  <section class="section">
+    <div class="container">
+      <article class="founder-card" data-reveal>
+        <div class="founder-card__photo">
+          <img src={founder.photo} alt={`Portrait of ${founder.name}`} loading="eager" />
+        </div>
+        <div class="stack stack--lg">
+          <span class="eyebrow">Founder & Principal Consultant</span>
+          <h2 class="h2">{founder.name}</h2>
+          <p class="member__role">{founder.role}</p>
+          <ul class="credential-list" role="list">
+            {founder.credentials?.map((c) => <li><Icon name="award" size={15} />{c}</li>)}
+          </ul>
+          <div class="stack muted">{founder.bio.map((p) => <p>{p}</p>)}</div>
+          {founder.quote && <blockquote class="pull-quote">“{founder.quote}”</blockquote>}
+          {founder.linkedin && <div><a href={founder.linkedin} class="btn" target="_blank" rel="noopener noreferrer"><Icon name="linkedin" size={17} /> Connect on LinkedIn</a></div>}
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="grid grid--3">
+        {rest.map((m) => (
+          <article class="card member" data-reveal>
+            <img class="member__photo" src={m.photo} alt={`Portrait of ${m.name}`} loading="lazy" />
+            <div class="stack">
+              <h2 class="card__title">{m.name}</h2>
+              <p class="member__role">{m.role}</p>
+              <ul class="credential-list credential-list--sm" role="list">
+                {m.credentials?.map((c) => <li><Icon name="check" size={13} />{c}</li>)}
+              </ul>
+              {m.bio.map((p) => <p class="card__text">{p}</p>)}
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CtaBand title="Work with our team" />
+</BaseLayout>

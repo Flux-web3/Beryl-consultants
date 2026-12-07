@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import ServiceCard from '../../components/ServiceCard.astro';
+import TestimonialCard from '../../components/TestimonialCard.astro';
+import Icon from '../../components/Icon.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { services, type Service } from '../../data/services';
+import { testimonials, whatsappUrl } from '../../data/site';
+
+export function getStaticPaths() {
+  return services.map((service) => ({ params: { slug: service.slug }, props: { service } }));
+}
+const { service } = Astro.props as { service: Service };
+const related = services.filter((s) => s.slug !== service.slug);
+const proof = testimonials.filter((t) => t.services?.includes(service.slug)).slice(0, 2);
+---
+<BaseLayout title={service.title} description={service.summary}>
+  <PageHeader
+    eyebrow={service.headline}
+    title={service.title}
+    lead={service.summary}
+    crumbs={[{ label: 'Services', href: '/services/' }, { label: service.shortTitle }]}
+  />
+
+  <section class="section">
+    <div class="container detail">
+      <div>
+        <div class="prose-block">
+          <h2 class="h2 h2--sm">Overview</h2>
+          <p class="lead">{service.intro}</p>
+        </div>
+
+        <div class="prose-block">
+          <h2 class="h2 h2--sm">What we offer</h2>
+          <div class="cap-grid">
+            {service.capabilities.map((c) => (
+              <div class="cap" data-reveal><h3>{c.title}</h3><p>{c.text}</p></div>
+            ))}
+          </div>
+        </div>
+
+        <div class="prose-block">
+          <h2 class="h2 h2--sm">What you can expect</h2>
+          <ul class="checklist" role="list">
+            {service.outcomes.map((o) => <li><span class="tick"><Icon name="check" size={15} /></span><span>{o}</span></li>)}
+          </ul>
+        </div>
+
+        {proof.length > 0 && (
+          <div class="prose-block">
+            <h2 class="h2 h2--sm">Client stories</h2>
+            <div class="grid grid--2">{proof.map((t) => <TestimonialCard t={t} />)}</div>
+          </div>
+        )}
+      </div>
+
+      <aside class="detail__aside" aria-label="Service summary">
+        <div class="aside-card">
+          <h2>Ideal for</h2>
+          <ul role="list">
+            {service.forWhom.map((d) => <li><Icon name="check-circle" size={16} />{d}</li>)}
+          </ul>
+        </div>
+        <div class="aside-card aside-card--brand">
+          <h2>Discuss your project</h2>
+          <p class="muted" style="font-size:.92rem">A short discovery call is the fastest way to see how we can help.</p>
+          <a href={whatsappUrl(`Hello Beryl Consults, I would like to discuss ${service.title}.`)} class="btn btn--primary btn--block" target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={17} /> Chat on WhatsApp</a>
+          <a href={`/contact/?service=${service.slug}`} class="btn btn--block">Send an enquiry</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <h2 class="h2 h2--sm">Other services</h2>
+        <a href="/services/" class="btn btn--ghost">All services <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
+      </div>
+      <div class="grid grid--3">
+        {related.map((s) => <ServiceCard service={s} />)}
+      </div>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>

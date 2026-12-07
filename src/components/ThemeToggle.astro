@@ -1,0 +1,25 @@
+---
+import Icon from './Icon.astro';
+interface Props {
+  variant?: 'segmented' | 'compact';
+}
+const { variant = 'segmented' } = Astro.props;
+---
+{variant === 'segmented' ? (
+  <div class="theme-seg" role="radiogroup" aria-label="Colour theme" data-theme-control>
+    <button type="button" role="radio" data-theme-value="light" aria-checked="false" title="Light mode">
+      <Icon name="sun" size={16} /><span>Light</span>
+    </button>
+    <button type="button" role="radio" data-theme-value="dark" aria-checked="false" title="Dark mode">
+      <Icon name="moon" size={16} /><span>Dark</span>
+    </button>
+    <button type="button" role="radio" data-theme-value="system" aria-checked="false" title="Match system">
+      <Icon name="monitor" size={16} /><span>Auto</span>
+    </button>
+  </div>
+) : (
+  <button type="button" class="icon-btn theme-quick" data-theme-quick aria-label="Toggle dark mode">
+    <span class="theme-quick__sun"><Icon name="sun" size={20} /></span>
+    <span class="theme-quick__moon"><Icon name="moon" size={20} /></span>
+  </button>
+)}

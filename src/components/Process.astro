@@ -1,0 +1,12 @@
+---
+import { approach } from '../data/content';
+---
+<ol class="process process--3" role="list">
+  {approach.map((a) => (
+    <li class="process__item" data-reveal>
+      <span class="process__step" aria-hidden="true">{a.step}</span>
+      <h3>{a.title}</h3>
+      <p>{a.text}</p>
+    </li>
+  ))}
+</ol>

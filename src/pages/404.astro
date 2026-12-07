@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+---
+<BaseLayout title="Page not found">
+  <section class="section notfound">
+    <div class="container" style="display:grid;gap:1.25rem;justify-items:center">
+      <div class="notfound__code">404</div>
+      <h1 class="h2">We couldn’t find that page</h1>
+      <p class="lead" style="max-width:520px">The page may have moved as part of our new website. Use the menu or head back to the home page.</p>
+      <div style="display:flex;gap:.75rem;flex-wrap:wrap;justify-content:center">
+        <a href="/" class="btn btn--primary"><Icon name="arrow-left" size={18} /> Back to home</a>
+        <a href="/contact/" class="btn">Contact us</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
