@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import ServiceCard from '../../components/ServiceCard.astro';
+import Icon from '../../components/Icon.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { services, engagementModels } from '../../data/services';
+---
+<BaseLayout title="Services" description="Strategy, transformation, digital, finance and risk, people and research services — delivered by senior consultants.">
+  <PageHeader
+    eyebrow="Services"
+    title="Integrated services for complex challenges"
+    lead="Choose a single service or combine capabilities into one joined-up engagement. Either way, you get senior attention and practical results."
+    crumbs={[{ label: 'Services' }]}
+  />
+  <section class="section">
+    <div class="container grid grid--3">
+      {services.map((s) => <ServiceCard service={s} />)}
+    </div>
+  </section>
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Engagement models</span>
+        <h2 class="h2">Support shaped around how you work</h2>
+      </div>
+      <div class="grid grid--3">
+        {engagementModels.map((m) => (
+          <div class="card" data-reveal>
+            <div class="card__icon"><Icon name={m.icon} size={22} /></div>
+            <h3 class="card__title">{m.title}</h3>
+            <p class="card__text">{m.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+  <CtaBand />
+</BaseLayout>

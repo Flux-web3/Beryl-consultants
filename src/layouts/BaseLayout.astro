@@ -1,0 +1,86 @@
+---
+import '@fontsource-variable/inter';
+import '@fontsource-variable/fraunces';
+import '../styles/global.css';
+import Sidebar from '../components/Sidebar.astro';
+import Footer from '../components/Footer.astro';
+import Logo from '../components/Logo.astro';
+import Icon from '../components/Icon.astro';
+import ThemeToggle from '../components/ThemeToggle.astro';
+import { site } from '../data/site';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+const { title, description = site.description } = Astro.props;
+const fullTitle = title ? `${title} | ${site.name}` : `${site.name} — ${site.tagline}`;
+const canonical = new URL(Astro.url.pathname, Astro.site ?? site.url).href;
+---
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap.xml" />
+    <meta name="theme-color" content="#f6f8f7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a1110" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    <!-- Apply saved theme + sidebar state before first paint (prevents flash). -->
+    <script is:inline>
+      (function () {
+        var d = document.documentElement;
+        var pref = 'system';
+        try { pref = localStorage.getItem('beryl-theme') || 'system'; } catch (e) {}
+        var dark = pref === 'dark' || (pref === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        d.dataset.theme = dark ? 'dark' : 'light';
+        d.dataset.themePref = pref;
+        try { if (localStorage.getItem('beryl-sidebar') === 'collapsed') d.dataset.sidebar = 'collapsed'; } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'ProfessionalService',
+      name: site.name,
+      url: site.url,
+      description: site.description,
+      email: site.contact.email || undefined,
+      telephone: site.contact.phone || undefined,
+    })} />
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="topbar">
+      <button type="button" class="icon-btn" data-drawer-open aria-label="Open menu" aria-controls="sidebar" aria-expanded="false">
+        <Icon name="menu" size={22} />
+      </button>
+      <Logo />
+      <ThemeToggle variant="compact" />
+    </header>
+
+    <div class="shell">
+      <Sidebar />
+      <div class="scrim" data-drawer-close hidden></div>
+      <div class="content">
+        <main id="main" tabindex="-1">
+          <slot />
+        </main>
+        <Footer />
+      </div>
+    </div>
+
+    <script>
+      import '../scripts/app.ts';
+    </script>
+  </body>
+</html>

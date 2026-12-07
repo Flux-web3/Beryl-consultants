@@ -1,0 +1,66 @@
+---
+import Icon from './Icon.astro';
+import Logo from './Logo.astro';
+import { site, primaryNav } from '../data/site';
+import { services } from '../data/services';
+
+const year = new Date().getFullYear();
+const socials = [
+  { key: 'linkedin', label: 'LinkedIn', icon: 'linkedin', url: site.social.linkedin },
+  { key: 'x', label: 'X', icon: 'x_social', url: site.social.x },
+  { key: 'facebook', label: 'Facebook', icon: 'facebook', url: site.social.facebook },
+  { key: 'instagram', label: 'Instagram', icon: 'instagram', url: site.social.instagram },
+].filter((s) => s.url);
+---
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <Logo />
+      <p class="footer__desc">{site.description}</p>
+      {socials.length > 0 && (
+        <ul class="footer__social" role="list">
+          {socials.map((s) => (
+            <li>
+              <a href={s.url} class="icon-btn" rel="noopener noreferrer" target="_blank" aria-label={s.label}>
+                <Icon name={s.icon} size={18} />
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+
+    <div>
+      <h2 class="footer__title">Company</h2>
+      <ul role="list" class="footer__links">
+        {primaryNav.filter((n) => n.href !== '/').map((n) => <li><a href={n.href}>{n.label}</a></li>)}
+        <li><a href="/privacy/">Privacy policy</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h2 class="footer__title">Services</h2>
+      <ul role="list" class="footer__links">
+        {services.map((s) => <li><a href={`/services/${s.slug}/`}>{s.title}</a></li>)}
+      </ul>
+    </div>
+
+    <div>
+      <h2 class="footer__title">Get in touch</h2>
+      <ul role="list" class="footer__contact">
+        <li><Icon name="mail" size={16} /><a href={`mailto:${site.contact.email}`}>{site.contact.email}</a></li>
+        {site.contact.phone && (
+          <li><Icon name="phone" size={16} /><a href={`tel:${site.contact.phone.replace(/[^\d+]/g, '')}`}>{site.contact.phone}</a></li>
+        )}
+        {site.contact.address.length > 0 && (
+          <li><Icon name="pin" size={16} /><span>{site.contact.address.join(', ')}</span></li>
+        )}
+        {site.contact.hours && <li><Icon name="clock" size={16} /><span>{site.contact.hours}</span></li>}
+      </ul>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <p>© {year} {site.name}. All rights reserved.</p>
+    <a href="#top" class="footer__top">Back to top <Icon name="arrow-right" size={14} class="rot-90" /></a>
+  </div>
+</footer>

@@ -1,0 +1,14 @@
+---
+import Icon from './Icon.astro';
+import type { Service } from '../data/services';
+interface Props { service: Service }
+const { service } = Astro.props;
+---
+<article class="card card--link" data-reveal>
+  <div class="card__icon"><Icon name={service.icon} size={24} /></div>
+  <h3 class="card__title">{service.title}</h3>
+  <p class="card__text">{service.summary}</p>
+  <a class="card__more" href={`/services/${service.slug}/`} aria-label={`Learn more about ${service.title}`}>
+    Learn more <Icon name="arrow-right" size={16} />
+  </a>
+</article>

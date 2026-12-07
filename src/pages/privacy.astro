@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import { site } from '../data/site';
+---
+<BaseLayout title="Privacy policy" description={`How ${site.name} collects, uses and protects personal information.`}>
+  <PageHeader title="Privacy policy" crumbs={[{ label: 'Privacy policy' }]} />
+  <section class="section">
+    <div class="container">
+      <!-- TODO(confirm): have this reviewed against the law that applies to the business before launch. -->
+      <div class="prose">
+        <p>This policy explains how {site.name} (“we”, “us”) handles personal information collected through this website.</p>
+        <h2>Information we collect</h2>
+        <p>We only collect information you choose to send us — for example your name, email address, organisation, phone number and message when you contact us.</p>
+        <h2>How we use it</h2>
+        <ul>
+          <li>To respond to your enquiry and discuss how we can help.</li>
+          <li>To prepare and deliver proposals and services you request.</li>
+          <li>To meet our legal and regulatory obligations.</li>
+        </ul>
+        <p>We do not sell your information or use it for unrelated marketing without your consent.</p>
+        <h2>Cookies and tracking</h2>
+        <p>This website does not use advertising or tracking cookies. Your browser’s local storage is used only to remember your light/dark theme and menu preferences on your own device.</p>
+        <h2>Retention and security</h2>
+        <p>We keep enquiry information only as long as needed for the purposes above and protect it with appropriate technical and organisational measures.</p>
+        <h2>Your rights</h2>
+        <p>You may ask to access, correct or delete the personal information we hold about you. Contact us at <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

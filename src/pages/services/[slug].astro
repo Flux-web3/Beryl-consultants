@@ -1,0 +1,83 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import ServiceCard from '../../components/ServiceCard.astro';
+import Icon from '../../components/Icon.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { services, type Service } from '../../data/services';
+
+export function getStaticPaths() {
+  return services.map((service) => ({ params: { slug: service.slug }, props: { service } }));
+}
+const { service } = Astro.props as { service: Service };
+const related = services.filter((s) => s.slug !== service.slug).slice(0, 3);
+---
+<BaseLayout title={service.title} description={service.summary}>
+  <PageHeader
+    eyebrow="Service"
+    title={service.title}
+    lead={service.summary}
+    crumbs={[{ label: 'Services', href: '/services/' }, { label: service.title }]}
+  />
+
+  <section class="section">
+    <div class="container detail">
+      <div>
+        <div class="prose-block">
+          <h2 class="h2" style="font-size:clamp(1.6rem,2.6vw,2.1rem)">Overview</h2>
+          <p class="lead">{service.intro}</p>
+        </div>
+
+        <div class="prose-block">
+          <h2 class="h2" style="font-size:clamp(1.6rem,2.6vw,2.1rem)">How we help</h2>
+          <div class="cap-grid">
+            {service.capabilities.map((c) => (
+              <div class="cap" data-reveal><h3>{c.title}</h3><p>{c.text}</p></div>
+            ))}
+          </div>
+        </div>
+
+        <div class="prose-block">
+          <h2 class="h2" style="font-size:clamp(1.6rem,2.6vw,2.1rem)">Outcomes you can expect</h2>
+          <ul class="checklist" role="list">
+            {service.outcomes.map((o) => (
+              <li><span class="tick"><Icon name="check" size={15} /></span><span>{o}</span></li>
+            ))}
+          </ul>
+        </div>
+      </div>
+
+      <aside class="detail__aside" aria-label="Service summary">
+        <div class="aside-card">
+          <h2>Typical deliverables</h2>
+          <ul role="list">
+            {service.deliverables.map((d) => <li><Icon name="file" size={16} />{d}</li>)}
+          </ul>
+        </div>
+        <div class="aside-card">
+          <h2>Ideal for</h2>
+          <p class="muted" style="font-size:.94rem">{service.idealFor}</p>
+        </div>
+        <div class="aside-card aside-card--brand">
+          <h2>Discuss your needs</h2>
+          <p class="muted" style="font-size:.92rem">A short call is the fastest way to see if we can help.</p>
+          <a href={`/contact/?service=${service.slug}`} class="btn btn--primary btn--block">Book a consultation</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <h2 class="h2" style="font-size:clamp(1.6rem,2.6vw,2.1rem)">Related services</h2>
+        <a href="/services/" class="btn btn--ghost">All services <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
+      </div>
+      <div class="grid grid--3">
+        {related.map((s) => <ServiceCard service={s} />)}
+      </div>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>

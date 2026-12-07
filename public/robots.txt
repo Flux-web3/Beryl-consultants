@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beryl-consults.com/sitemap.xml

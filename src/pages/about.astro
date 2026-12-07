@@ -1,0 +1,117 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Icon from '../components/Icon.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { site, team, stats } from '../data/site';
+import { values, principles } from '../data/content';
+const initials = (n: string) => n.split(/\s+/).map((p) => p[0]).slice(0, 2).join('');
+---
+<BaseLayout title="About us" description={`Who we are and what we stand for — the people, purpose and values behind ${site.name}.`}>
+  <PageHeader
+    eyebrow="About us"
+    title="Trusted advisers for leaders who want results"
+    lead={`${site.name} is an independent consultancy that combines strategic insight with hands-on delivery. We work alongside leadership teams to solve complex problems and build lasting capability.`}
+    crumbs={[{ label: 'About' }]}
+  />
+
+  <section class="section">
+    <div class="container split split--top">
+      <div class="section-head" style="margin-bottom:0">
+        <span class="eyebrow">Who we are</span>
+        <h2 class="h2">Senior expertise, independent perspective</h2>
+      </div>
+      <div style="display:grid;gap:1.1rem" class="muted">
+        <p>
+          We were founded on a simple belief: organisations deserve advice that is objective, evidence-based and genuinely
+          useful. Too often, consulting ends with a report on a shelf. Our work ends with change that is visible in how an
+          organisation performs.
+        </p>
+        <p>
+          Our consultants bring experience across strategy, operations, finance, technology and people. We assemble the right
+          team for each engagement and stay close to the work — from the first diagnostic to the moment results are embedded.
+        </p>
+        {site.foundedYear && <p>Founded in {site.foundedYear}.</p>}
+      </div>
+    </div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container grid grid--2">
+      <article class="feature-panel" data-reveal>
+        <div class="card__icon"><Icon name="target" size={24} /></div>
+        <h2 class="h3" style="font-family:var(--font-sans);font-size:1.3rem;margin:.5rem 0">Our mission</h2>
+        <p class="muted">To help organisations make confident decisions and deliver meaningful, measurable improvement — by pairing rigorous thinking with practical execution.</p>
+      </article>
+      <article class="feature-panel" data-reveal>
+        <div class="card__icon"><Icon name="lightbulb" size={24} /></div>
+        <h2 class="h3" style="font-family:var(--font-sans);font-size:1.3rem;margin:.5rem 0">Our vision</h2>
+        <p class="muted">To be the advisory partner leaders call first when the stakes are high — known for clarity, integrity and results that last.</p>
+      </article>
+    </div>
+  </section>
+
+  {stats.length > 0 && (
+    <section class="section--tight">
+      <div class="container stats">
+        {stats.map((s) => <div><div class="stat__value">{s.value}</div><div class="stat__label">{s.label}</div></div>)}
+      </div>
+    </section>
+  )}
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our values</span>
+        <h2 class="h2">The principles behind every engagement</h2>
+      </div>
+      <div class="grid grid--4">
+        {values.map((v) => (
+          <div class="value" data-reveal><h3>{v.title}</h3><p>{v.text}</p></div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">How we are different</span>
+        <h2 class="h2">What you can expect from us</h2>
+      </div>
+      <div class="grid grid--4">
+        {principles.map((p) => (
+          <div class="card" data-reveal>
+            <div class="card__icon"><Icon name={p.icon} size={22} /></div>
+            <h3 class="card__title">{p.title}</h3>
+            <p class="card__text">{p.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {team.length > 0 && (
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Leadership</span>
+          <h2 class="h2">Meet the team</h2>
+        </div>
+        <div class="grid grid--4">
+          {team.map((m) => (
+            <article class="card" data-reveal>
+              {m.photo ? <img class="member__photo" src={m.photo} alt={`Portrait of ${m.name}`} loading="lazy" /> : <div class="member__initials" aria-hidden="true">{initials(m.name)}</div>}
+              <h3 class="card__title">{m.name}</h3>
+              <p class="member__role">{m.role}</p>
+              <p class="card__text">{m.bio}</p>
+              {m.linkedin && <a href={m.linkedin} class="btn btn--ghost" rel="noopener noreferrer" target="_blank"><Icon name="linkedin" size={16} /> LinkedIn</a>}
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <CtaBand title="Let’s build something that lasts" />
+</BaseLayout>

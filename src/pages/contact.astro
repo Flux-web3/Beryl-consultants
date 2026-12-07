@@ -1,0 +1,140 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../data/site';
+import { services } from '../data/services';
+import { faqs } from '../data/content';
+const c = site.contact;
+---
+<BaseLayout title="Contact" description={`Get in touch with ${site.name}. Book a free, no-obligation consultation.`}>
+  <PageHeader
+    eyebrow="Contact"
+    title="Let’s talk about what you want to achieve"
+    lead={`Share a little about your organisation and the challenge you are facing. ${c.responseTime}`}
+    crumbs={[{ label: 'Contact' }]}
+  />
+
+  <section class="section">
+    <div class="container contact-grid">
+      <form class="form" data-contact-form data-endpoint={site.formEndpoint} data-email={c.email}
+        action={site.formEndpoint || `mailto:${c.email}`} method="post" novalidate>
+        <div>
+          <h2 class="h3" style="font-family:var(--font-sans);font-size:1.3rem">Send us a message</h2>
+          <p class="muted" style="font-size:.92rem;margin-top:.25rem">Fields marked * are required.</p>
+        </div>
+        <div class="form__row">
+          <div class="field">
+            <label for="f-name">Full name *</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Your name" />
+          </div>
+          <div class="field">
+            <label for="f-email">Work email *</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@company.com" />
+          </div>
+        </div>
+        <div class="form__row">
+          <div class="field">
+            <label for="f-org">Organisation <span class="opt">(optional)</span></label>
+            <input id="f-org" name="organisation" type="text" autocomplete="organization" placeholder="Company or institution" />
+          </div>
+          <div class="field">
+            <label for="f-phone">Phone <span class="opt">(optional)</span></label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+00 000 000 000" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-service">How can we help?</label>
+          <select id="f-service" name="service">
+            <option value="">Select a service (optional)</option>
+            {services.map((s) => <option value={s.title} data-slug={s.slug}>{s.title}</option>)}
+            <option value="Not sure yet">Not sure yet</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-msg">Your message *</label>
+          <textarea id="f-msg" name="message" required minlength="10" placeholder="Tell us about your goals, timeline and any context that would help."></textarea>
+        </div>
+        <div class="hp" aria-hidden="true">
+          <label for="f-web">Leave this field empty</label>
+          <input id="f-web" name="company_website" type="text" tabindex="-1" autocomplete="off" />
+        </div>
+        <p class="form-status" data-form-status role="status" aria-live="polite" hidden></p>
+        <div class="form__foot">
+          <p>By sending this form you agree to our <a href="/privacy/">privacy policy</a>. We never share your details.</p>
+          <button type="submit" class="btn btn--primary"><Icon name="send" size={17} /> Send message</button>
+        </div>
+      </form>
+
+      <aside style="display:grid;gap:1.25rem">
+        <div class="aside-card">
+          <h2>Contact details</h2>
+          <div class="contact-list">
+            <div class="contact-item">
+              <div class="card__icon"><Icon name="mail" size={20} /></div>
+              <div><strong>Email</strong><a href={`mailto:${c.email}`}>{c.email}</a></div>
+            </div>
+            {c.phone && (
+              <div class="contact-item">
+                <div class="card__icon"><Icon name="phone" size={20} /></div>
+                <div><strong>Phone</strong><a href={`tel:${c.phone.replace(/[^\d+]/g, '')}`}>{c.phone}</a></div>
+              </div>
+            )}
+            {c.whatsapp && (
+              <div class="contact-item">
+                <div class="card__icon"><Icon name="whatsapp" size={20} /></div>
+                <div><strong>WhatsApp</strong><a href={`https://wa.me/${c.whatsapp}`} rel="noopener noreferrer" target="_blank">Chat with us</a></div>
+              </div>
+            )}
+            {c.address.length > 0 && (
+              <div class="contact-item">
+                <div class="card__icon"><Icon name="pin" size={20} /></div>
+                <div><strong>Office</strong><span>{c.address.join(', ')}</span></div>
+              </div>
+            )}
+            {c.hours && (
+              <div class="contact-item">
+                <div class="card__icon"><Icon name="clock" size={20} /></div>
+                <div><strong>Hours</strong><span>{c.hours}</span></div>
+              </div>
+            )}
+          </div>
+        </div>
+        <div class="aside-card aside-card--brand">
+          <h2>What happens next?</h2>
+          <ol style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem;color:var(--text-2);font-size:.93rem">
+            <li>We review your message and reply within one business day.</li>
+            <li>We arrange a short call to understand your goals.</li>
+            <li>If there is a fit, we send a clear proposal with scope and fees.</li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section--alt" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head section-head--center">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title" class="h2">Common questions</h2>
+      </div>
+      <div class="faq">
+        {faqs.map((f) => (
+          <details>
+            <summary>{f.q}<Icon name="chevron-down" size={18} /></summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Pre-select a service when arriving from a service page (?service=slug).
+    const slug = new URLSearchParams(location.search).get('service');
+    if (slug) {
+      const opt = document.querySelector<HTMLOptionElement>(`#f-service option[data-slug="${CSS.escape(slug)}"]`);
+      if (opt) opt.selected = true;
+    }
+  </script>
+</BaseLayout>

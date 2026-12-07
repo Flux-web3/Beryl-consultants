@@ -1,0 +1,179 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+import Process from '../components/Process.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { site, stats, testimonials, clients } from '../data/site';
+import { services } from '../data/services';
+import { industries, principles, approach } from '../data/content';
+---
+<BaseLayout>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__copy">
+        <span class="eyebrow">Independent management consultancy</span>
+        <h1 class="h1">Clear strategy. <span class="accent-text">Confident</span> execution.</h1>
+        <p class="lead">
+          {site.name} helps leaders make better decisions, strengthen how their organisations work and
+          deliver change that lasts — with senior expertise, rigorous evidence and practical delivery.
+        </p>
+        <div class="hero__actions">
+          <a href="/contact/" class="btn btn--primary">Book a free consultation <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
+          <a href="/services/" class="btn">Explore our services</a>
+        </div>
+        <ul class="hero__trust" role="list">
+          <li><Icon name="check-circle" size={18} /> No-obligation first conversation</li>
+          <li><Icon name="check-circle" size={18} /> Senior consultants on every project</li>
+        </ul>
+      </div>
+
+      <div class="hero-panel" aria-hidden="true">
+        <div class="hero-panel__card">
+          <p class="hero-panel__title">How we work with you</p>
+          <ol class="hero-steps" role="list" style="list-style:none;margin:0;padding:0">
+            {approach.map((a) => (
+              <li>
+                <span class="hero-steps__num">{a.step}</span>
+                <div><strong>{a.title}</strong><span>{a.text.split(/[—,.]/)[0]}</span></div>
+              </li>
+            ))}
+          </ol>
+        </div>
+        <div class="hero-panel__badge">
+          <Icon name="sparkles" size={22} />
+          <div><strong>Results that last</strong><span>We build your capability, not dependency.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Principles -->
+  <section class="section--tight" aria-labelledby="why-title">
+    <div class="container">
+      <h2 id="why-title" class="sr-only">Why Beryl</h2>
+      <div class="principles" data-reveal>
+        {principles.map((p) => (
+          <div class="principle">
+            <Icon name={p.icon} size={22} />
+            <h3>{p.title}</h3>
+            <p>{p.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {stats.length > 0 && (
+    <section class="section--tight">
+      <div class="container stats">
+        {stats.map((s) => (
+          <div><div class="stat__value">{s.value}</div><div class="stat__label">{s.label}</div></div>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <!-- Services -->
+  <section class="section" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div style="display:grid;gap:.9rem;max-width:680px">
+          <span class="eyebrow">What we do</span>
+          <h2 id="services-title" class="h2">Expertise across the full journey — from strategy to delivery</h2>
+        </div>
+        <a href="/services/" class="btn btn--ghost">All services <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
+      </div>
+      <div class="grid grid--3">
+        {services.map((s) => <ServiceCard service={s} />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- Approach -->
+  <section class="section section--alt" aria-labelledby="approach-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our approach</span>
+        <h2 id="approach-title" class="h2">A proven path from question to measurable results</h2>
+        <p class="lead">Every engagement follows a clear, collaborative structure — so you always know where we are, what comes next and what it will deliver.</p>
+      </div>
+      <Process />
+    </div>
+  </section>
+
+  <!-- Industries -->
+  <section class="section" aria-labelledby="industries-title">
+    <div class="container split split--top">
+      <div class="section-head" style="margin-bottom:0">
+        <span class="eyebrow">Who we work with</span>
+        <h2 id="industries-title" class="h2">Sector insight that speaks your language</h2>
+        <p class="lead">We bring cross-sector perspective and deep familiarity with the pressures, regulation and opportunities in the industries we serve.</p>
+        <div><a href="/industries/" class="btn">View industries <Icon name="arrow-right" size={18} class="icon-arrow" /></a></div>
+      </div>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))">
+        {industries.map((i) => (
+          <div class="card industry" data-reveal style="padding:1.2rem">
+            <div class="card__icon"><Icon name={i.icon} size={22} /></div>
+            <div><h3>{i.title}</h3></div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Why choose us -->
+  <section class="section section--alt" aria-labelledby="diff-title">
+    <div class="container split">
+      <div class="feature-panel" data-reveal>
+        <div class="quote-mark" aria-hidden="true">“</div>
+        <p style="font-family:var(--font-display);font-size:clamp(1.35rem,2.4vw,1.75rem);line-height:1.35;color:var(--text);margin-top:.5rem">
+          Good advice is specific, evidence-based and usable on Monday morning. That is the standard we hold ourselves to.
+        </p>
+        <p class="muted" style="margin-top:1.25rem;font-weight:600">— The {site.name} team</p>
+      </div>
+      <div class="section-head" style="margin-bottom:0">
+        <span class="eyebrow">Why {site.shortName}</span>
+        <h2 id="diff-title" class="h2">A partner invested in your outcomes</h2>
+        <ul class="checklist" role="list" style="margin-top:.5rem">
+          <li><span class="tick"><Icon name="check" size={15} /></span><span><strong>Tailored, not templated.</strong> Every recommendation is built around your context, constraints and goals.</span></li>
+          <li><span class="tick"><Icon name="check" size={15} /></span><span><strong>Practical from day one.</strong> We focus on actions you can take — and help you take them.</span></li>
+          <li><span class="tick"><Icon name="check" size={15} /></span><span><strong>Transparent engagement.</strong> Clear scope, fees and milestones agreed before work begins.</span></li>
+          <li><span class="tick"><Icon name="check" size={15} /></span><span><strong>Confidential by default.</strong> Your information is handled with discretion at every stage.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  {testimonials.length > 0 && (
+    <section class="section" aria-labelledby="t-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="eyebrow">Client voices</span>
+          <h2 id="t-title" class="h2">What our clients say</h2>
+        </div>
+        <div class="grid grid--3">
+          {testimonials.map((t) => (
+            <figure class="card testimonial" style="margin:0" data-reveal>
+              <div class="quote-mark" aria-hidden="true">“</div>
+              <blockquote>{t.quote}</blockquote>
+              <figcaption><strong>{t.name}</strong><span>{t.role}</span></figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {clients.length > 0 && (
+    <section class="section--tight">
+      <div class="container">
+        <p class="eyebrow" style="margin:0 auto 1.5rem">Trusted by</p>
+        <ul class="logos" role="list">{clients.map((c) => <li>{c}</li>)}</ul>
+      </div>
+    </section>
+  )}
+
+  <CtaBand />
+</BaseLayout>

@@ -1,0 +1,22 @@
+---
+import Icon from './Icon.astro';
+interface Props { title?: string; text?: string }
+const {
+  title = 'Ready to move from insight to impact?',
+  text = 'Tell us about the challenge you are facing. We will respond within one business day with practical next steps — no obligation.',
+} = Astro.props;
+---
+<section class="section--tight">
+  <div class="container">
+    <div class="cta-band" data-reveal>
+      <div style="position:relative">
+        <h2>{title}</h2>
+        <p>{text}</p>
+      </div>
+      <div class="cta-band__actions">
+        <a href="/contact/" class="btn">Book a consultation <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
+        <a href="/services/" class="btn btn--outline-light">Explore services</a>
+      </div>
+    </div>
+  </div>
+</section>
