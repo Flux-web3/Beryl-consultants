@@ -67,7 +67,7 @@ to their new equivalents.
 The repository includes a `.pages.yml` for [Pages CMS](https://pagescms.org), a free, browser-based editor.
 
 1. Go to <https://app.pagescms.org> and sign in with the GitHub account that has access to this repository.
-2. Open **flux-web3/beryl-consultants** (branch `main`) and choose **Insights (blog)**.
+2. Open **Flux-web3/Beryl-consults** (branch `main`) and choose **Insights (blog)**.
 3. Click **Add an entry**, fill in the title, summary, publish date (YYYY-MM-DD), web address
    (`/YYYY/MM/DD/short-title/`), optional cover image and the article, then **Save**.
 4. Saving commits to `main`; Vercel rebuilds and publishes the site in about a minute.
