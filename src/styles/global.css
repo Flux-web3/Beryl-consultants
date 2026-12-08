@@ -442,6 +442,49 @@ main { flex: 1; }
 .credential-list .icon { color: var(--brand); }
 .credential-list--sm li { font-size: .76rem; padding: .3rem .6rem; }
 
+/* Organisation logo plates: always white so each brand keeps its own colours in dark mode. */
+.org-plate {
+  flex: none; display: flex; align-items: center; justify-content: center; box-sizing: border-box;
+  background: #fff; border: 1px solid var(--border); border-radius: var(--r-md); overflow: hidden;
+}
+.org-plate img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.org-plate--md { width: 156px; height: 88px; padding: .6rem .7rem; }
+.org-plate--md.org-plate--square { padding: .55rem; }
+.org-plate--sm { width: 104px; height: 58px; padding: .4rem .5rem; }
+.org-plate--sm.org-plate--square { padding: .35rem; }
+.org-plate__letters {
+  font-family: var(--font-display); font-weight: 650; color: #0d1530; letter-spacing: .01em; line-height: 1.1;
+  text-align: center; font-size: 1.05rem; white-space: nowrap;
+}
+.org-plate__letters--long { font-size: .86rem; }
+.org-plate--sm .org-plate__letters { font-size: .8rem; }
+.org-plate--sm .org-plate__letters--long { font-size: .66rem; }
+.org-plate--icon { color: #1431b8; }
+
+.cred-group { display: grid; gap: 1rem; }
+.cred-group + .cred-group { padding-top: 1.75rem; border-top: 1px solid var(--border); }
+.cred-group__title {
+  font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--text-3);
+}
+.cred-grid { display: grid; gap: .9rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); }
+.cred {
+  display: flex; align-items: center; gap: 1rem; padding: .85rem; background: var(--surface);
+  border: 1px solid var(--border); border-radius: var(--r-lg); box-shadow: var(--shadow-sm);
+}
+.cred__body { display: grid; gap: .2rem; min-width: 0; }
+.cred__title { font-weight: 650; color: var(--text); line-height: 1.35; }
+.cred__org { font-size: .86rem; color: var(--text-3); line-height: 1.4; }
+
+.affil { display: grid; gap: .7rem; padding-top: .25rem; }
+.affil__label { font-size: .76rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--text-3); }
+.affil__list { display: flex; flex-wrap: wrap; gap: .55rem; }
+.affil__more { font-size: .9rem; font-weight: 600; color: var(--brand); justify-self: start; }
+.affil__more:hover { text-decoration: underline; }
+@media (max-width: 480px) {
+  .org-plate--md { width: 112px; height: 72px; padding: .45rem .5rem; }
+  .cred { gap: .8rem; padding: .7rem; }
+}
+
 .chips { display: flex; flex-wrap: wrap; gap: .55rem; }
 .chip {
   display: inline-flex; align-items: center; gap: .5rem; padding: .55rem .95rem; border-radius: 999px;

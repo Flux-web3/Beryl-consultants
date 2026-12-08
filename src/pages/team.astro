@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import Icon from '../components/Icon.astro';
 import CtaBand from '../components/CtaBand.astro';
+import CredentialsSection from '../components/CredentialsSection.astro';
 import { team } from '../data/site';
 const [founder, ...rest] = team;
 ---
@@ -24,9 +25,6 @@ const [founder, ...rest] = team;
           <span class="eyebrow">{founder.title ?? 'Meet the founder'}</span>
           <h2 class="h2">{founder.name}{founder.postNominals && <span class="post-nominals">, {founder.postNominals}</span>}</h2>
           <p class="member__role">{founder.role}</p>
-          <ul class="credential-list" role="list">
-            {founder.credentials?.map((c) => <li><Icon name="award" size={15} />{c}</li>)}
-          </ul>
           <div class="stack muted">{founder.bio.map((p) => <p>{p}</p>)}</div>
           {founder.quote && <blockquote class="pull-quote">“{founder.quote}”</blockquote>}
           {founder.linkedin && <div><a href={founder.linkedin} class="btn" target="_blank" rel="noopener noreferrer"><Icon name="linkedin" size={17} /> Connect on LinkedIn</a></div>}
@@ -35,7 +33,9 @@ const [founder, ...rest] = team;
     </div>
   </section>
 
-  <section class="section section--alt">
+  <CredentialsSection />
+
+  <section class="section">
     <div class="container">
       <div class="grid grid--3">
         {rest.map((m) => (

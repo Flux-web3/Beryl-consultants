@@ -1,0 +1,15 @@
+---
+/** Compact row of the founder's institutional logos, linking to the full credentials list. */
+import OrgPlate from './OrgPlate.astro';
+import { affiliationLogos } from '../data/credentials';
+
+interface Props { href?: string }
+const { href = '/team/#credentials' } = Astro.props;
+---
+<div class="affil">
+  <p class="affil__label">Credentials and affiliations</p>
+  <ul class="affil__list" role="list">
+    {affiliationLogos.map((org) => <li><OrgPlate org={org} size="sm" decorative={false} /></li>)}
+  </ul>
+  <a class="affil__more" href={href}>See all credentials</a>
+</div>

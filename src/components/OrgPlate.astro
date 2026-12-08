@@ -1,0 +1,24 @@
+---
+/**
+ * White plate holding an organisation's official logo. Plates stay white in dark mode so
+ * every brand keeps its own colours. Without an official file, the short name is lettered.
+ */
+import type { Org } from '../data/credentials';
+
+interface Props {
+  org: Org;
+  size?: 'md' | 'sm';
+  /** Logos next to visible text are decorative; standalone logos need alt text. */
+  decorative?: boolean;
+}
+const { org, size = 'md', decorative = true } = Astro.props;
+const alt = decorative ? '' : `${org.name} logo`;
+const letters = ['org-plate__letters', { 'org-plate__letters--long': org.short.length > 6 }];
+---
+<span class:list={['org-plate', `org-plate--${size}`, `org-plate--${org.shape ?? 'wide'}`, { 'org-plate--text': !org.logo }]} aria-hidden={decorative && !org.logo ? 'true' : undefined}>
+  {org.logo
+    ? <img src={org.logo} alt={alt} loading="lazy" decoding="async" />
+    : decorative
+      ? <span class:list={letters}>{org.short}</span>
+      : <span class:list={letters} role="img" aria-label={org.name}>{org.short}</span>}
+</span>
