@@ -1,10 +1,10 @@
-# Beryl Consults — website
+# Beryl Consults website
 
 A from-scratch rebuild of [beryl-consults.com](https://beryl-consults.com) (previously WordPress.com): a fast, accessible static
 site with a side menu and light/dark mode, built with [Astro](https://astro.build). The output is plain HTML/CSS with a few KB of
 JavaScript and can be hosted anywhere (Netlify, Vercel, Cloudflare Pages, GitHub Pages or shared hosting).
 
-All content — copy, services, team, testimonials, clients, contact details, 30 blog posts and 30 gallery images — was migrated
+All content (copy, services, team, testimonials, clients, contact details, 30 blog posts and 30 gallery images) was migrated
 from the previous site in December 2026.
 
 ## Quick start
@@ -62,7 +62,18 @@ to their new equivalents.
 | Blog posts (images in `public/blog/<slug>/`) | `src/content/blog/*.md` |
 | Colours, fonts, spacing | top of `src/styles/global.css` |
 
-### Adding a blog post
+### Adding a blog post with Pages CMS (no code)
+
+The repository includes a `.pages.yml` for [Pages CMS](https://pagescms.org), a free, browser-based editor.
+
+1. Go to <https://app.pagescms.org> and sign in with the GitHub account that has access to this repository.
+2. Open **flux-web3/beryl-consultants** (branch `main`) and choose **Insights (blog)**.
+3. Click **Add an entry**, fill in the title, summary, publish date (YYYY-MM-DD), web address
+   (`/YYYY/MM/DD/short-title/`), optional cover image and the article, then **Save**.
+4. Saving commits to `main`; Vercel rebuilds and publishes the site in about a minute.
+   Tick **Draft** to save a post without publishing it.
+
+### Adding a blog post by hand
 
 Create `src/content/blog/my-post.md`:
 

@@ -25,7 +25,7 @@ Join the IABC WAIG Webinar where Panelists will explore ways to utilize Employee
 Thursday 20th October 2022   
 03:00 PM (WAT)
 
-Click to register – [https://lnkd.in/dwDTW5tg](https://lnkd.in/dwDTW5tg)
+Click to register: [https://lnkd.in/dwDTW5tg](https://lnkd.in/dwDTW5tg)
 
 The IABC webinar is open to every professional, business leader & executive on LinkedIn and it is FREE!   
 See you there!

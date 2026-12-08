@@ -229,7 +229,7 @@ if (form) {
       if (!res.ok) throw new Error(String(res.status));
       form.reset();
       form.classList.remove('was-validated');
-      setStatus('Thank you — your message has been sent. We will be in touch shortly.', 'ok');
+      setStatus('Thank you; your message has been sent. We will be in touch shortly.', 'ok');
     } catch {
       setStatus(`Sorry, something went wrong. Please email us directly at ${fallbackEmail}.`, 'error');
     } finally {

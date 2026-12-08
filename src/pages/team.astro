@@ -6,11 +6,11 @@ import CtaBand from '../components/CtaBand.astro';
 import { team } from '../data/site';
 const [founder, ...rest] = team;
 ---
-<BaseLayout title="Our team" description="Meet the Beryl Consults team — strategic communication, finance, project management and operations professionals led by Dr. Beryl A. Ehondor.">
+<BaseLayout title="Our team" description="Meet the Beryl Consults team: strategic communication, finance, project management and operations professionals led by Dr. Beryl A. Ehondor.">
   <PageHeader
     eyebrow="Meet our dynamic team"
     title="Experienced professionals. One shared purpose."
-    lead="Our team brings together strategic communication, finance, project management and operations expertise — so every engagement gets the right people."
+    lead="Our team brings together strategic communication, finance, project management and operations expertise, so every engagement gets the right people."
     crumbs={[{ label: 'Our team' }]}
   />
 
@@ -21,8 +21,8 @@ const [founder, ...rest] = team;
           <img src={founder.photo} alt={`Portrait of ${founder.name}`} loading="eager" />
         </div>
         <div class="stack stack--lg">
-          <span class="eyebrow">Meet the founder</span>
-          <h2 class="h2">{founder.name}</h2>
+          <span class="eyebrow">{founder.title ?? 'Meet the founder'}</span>
+          <h2 class="h2">{founder.name}{founder.postNominals && <span class="post-nominals">, {founder.postNominals}</span>}</h2>
           <p class="member__role">{founder.role}</p>
           <ul class="credential-list" role="list">
             {founder.credentials?.map((c) => <li><Icon name="award" size={15} />{c}</li>)}

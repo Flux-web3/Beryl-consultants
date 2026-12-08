@@ -1,6 +1,6 @@
 ---
 title: "Your Story Won’t Tell Itself"
-description: "Every great leader has a story worth telling — but not everyone gets around to writing it. Discover why your legacy matters and how Beryl Consults supports…"
+description: "Every great leader has a story worth telling, but not everyone gets around to writing it. Discover why your legacy matters and how Beryl Consults supports…"
 date: 2025-06-16T13:41:13+00:00
 updated: 2025-06-16T13:41:14+00:00
 permalink: "/2025/06/16/your-story-wont-tell-itself/"
@@ -8,20 +8,20 @@ image: "/blog/your-story-wont-tell-itself/collage-of-book-covers-from-authors-li
 categories: ["Professional Updates"]
 source: "https://beryl-consults.com/2025/06/16/your-story-wont-tell-itself/"
 ---
-Every great leader has a story worth telling — but not everyone gets around to writing it. Discover why your legacy matters and how Beryl Consults supports business icons across the globe in turning their life’s work into a published legacy book.
+Every great leader has a story worth telling, but not everyone gets around to writing it. Discover why your legacy matters and how Beryl Consults supports business icons across the globe in turning their life’s work into a published legacy book.
 
-*For the visionary leader who knows they’ve lived a story worth sharing — but hasn’t written a word-* we understand and are here for YOU.
+*For the visionary leader who knows they’ve lived a story worth sharing, but hasn’t written a word-* we understand and are here for YOU.
 
 Across boardrooms, industries, and continents, there’s a silent tension many great leaders carry:
 
 > *“I’ve built something incredible. But I haven’t written it down.”*
 
-The truth? Most world-shapers don’t get around to shaping their story. Not because they don’t want to — but because it feels overwhelming, vulnerable, or simply… not urgent. Until it is.
+The truth? Most world-shapers don’t get around to shaping their story. Not because they don’t want to, but because it feels overwhelming, vulnerable, or simply… not urgent. Until it is.
 
-And by then, memory fades. Impact gets diluted. The chance to shape your legacy — on your terms — starts slipping away.
+And by then, memory fades. Impact gets diluted. The chance to shape your legacy, on your terms, starts slipping away.
 
 ## But here’s what you need to know:
-**Your story won’t tell itself. But it can be told — beautifully, powerfully, and globally.**
+**Your story won’t tell itself. But it can be told: beautifully, powerfully, and globally.**
 
 And that’s where we come in.
 
@@ -34,16 +34,16 @@ A well-crafted legacy book:
 
 -   Documents your journey with clarity and elegance
 -   Preserves your insights for the next generation of leaders
--   Positions you as a thought leader — not just a doer
+-   Positions you as a thought leader, not just a doer
 -   Bridges continents and cultures with your influence
 -   Unlocks speaking, teaching, and advisory opportunities globally
 
 * * *
 
 ## Who’s Already Doing It?
--   **Barack Obama’s** *Dreams from My Father* didn’t just tell a story — it shaped public perception and legacy.
+-   **Barack Obama’s** *Dreams from My Father* didn’t just tell a story; it shaped public perception and legacy.
 -   **Ngozi Okonjo-Iweala’s** *Fighting Corruption Is Dangerous* pulled back the curtain on power and reform.
--   **Howard Schultz**, **Indra Nooyi**, **Richard Branson**, **Michelle Obama** — all chose the written word to outlive their work.
+-   **Howard Schultz**, **Indra Nooyi**, **Richard Branson**, **Michelle Obama**: all chose the written word to outlive their work.
 
 **The secret? They didn’t do it alone.** They had *professional support*; teams to help them shape raw thoughts into timeless works.
 
@@ -72,13 +72,13 @@ Call us or send an **email to berylconsultng@gmail.com** to start your legacy pr
 ## 👑 A Word From the Storyteller
 ![“We don’t just write. We build legacy.”\]](/blog/your-story-wont-tell-itself/4c2d1e41-c988-4fde-a6cf-d269a6024593.webp)
 
-> Some of us don’t just write — we *build.*
+> Some of us don’t just write; we *build.*
 
 > We shape stories that matter, craft clarity out of chaos, and bridge the gap between ideas and impact.
 
 > **Legacy. Culture. Business. Boldness.**
 
-> That’s the lane we’re in — and we’re just getting started. ✨
+> That’s the lane we’re in, and we’re just getting started. ✨
 
 * * *
 

@@ -13,7 +13,7 @@ When most people think of leadership, two images surface. One is the polished CE
 
 So, what do a mafia boss and a corporate executive really have in common? More than you might think.
 
-**1\. Power Isn’t Given — It’s Taken and Maintained**
+**1\. Power Isn’t Given; It’s Taken and Maintained**
 
 Don Corleone didn’t inherit his position by chance. He rose through vision, calculated risks, and an iron grasp of influence. Likewise, no CEO stumbles into the top seat. It takes relentless drive and an understanding of the unspoken rules.
 
@@ -21,7 +21,7 @@ Don Corleone didn’t inherit his position by chance. He rose through vision, ca
 
 **2\. Loyalty Is Currency**
 
-In the underworld, loyalty decides survival. In the corporate world, it determines culture. Betrayal has consequences in both, but loyalty — nurtured and rewarded — fuels growth.
+In the underworld, loyalty decides survival. In the corporate world, it determines culture. Betrayal has consequences in both, but loyalty, nurtured and rewarded, fuels growth.
 
 **CEO Insight:** Loyalty grows when employees feel valued and protected. Leaders who listen, keep promises, and defend their teams create loyalty that no salary alone can buy.
 
@@ -29,7 +29,7 @@ In the underworld, loyalty decides survival. In the corporate world, it determin
 
 The Godfather’s most famous line is also one of leadership’s hardest truths. Emotion-driven decisions often end in regret.
 
-**CEO Insight:** Leaders must make hard calls — from layoffs to strategic pivots. The best ones do so with empathy, clarity, and focus on the bigger picture, not personal bias.
+**CEO Insight:** Leaders must make hard calls, from layoffs to strategic pivots. The best ones do so with empathy, clarity, and focus on the bigger picture, not personal bias.
 
 **4\. Strategic Silence Speaks Volumes**
 
@@ -41,7 +41,7 @@ Don Corleone rarely raises his voice. His power lies in restraint, composure, an
 
 Mafia bosses are chess players, never checkers players. CEOs should be, too.
 
-**CEO Insight:** Whether anticipating disruption, spotting new opportunities, or preparing for downturns, foresight separates survivors from legends. The best leaders don’t just react — they set the game board.
+**CEO Insight:** Whether anticipating disruption, spotting new opportunities, or preparing for downturns, foresight separates survivors from legends. The best leaders don’t just react; they set the game board.
 
 ![](/blog/godfather-or-ceo-7-leadership-lessons-from-the-underworld/image.webp)
 
@@ -53,7 +53,7 @@ No leader wins alone. Don Corleone’s strength came from his family and trusted
 
 **7\. Reputation is the Ultimate Asset**
 
-Reputation precedes influence. One favor owed, one promise kept — that’s how the Godfather built unshakable leverage.
+Reputation precedes influence. One favor owed, one promise kept: that’s how the Godfather built unshakable leverage.
 
 **CEO Insight:** In business, your personal and corporate brand is your calling card. Guard it fiercely. Deliver results, keep your word, and build a name people respect.
 

@@ -16,7 +16,7 @@ But even with the best customer service, a business is bound to see its reputati
 
 By actively managing your reputation, you can minimize negative customer feedback and keep your online presence as positive as possible.
 
-To help you get started, we’re walking through the what, why, and how of online reputation management—including strategies you can use for your business.
+To help you get started, we’re walking through the what, why, and how of online reputation management, including strategies you can use for your business.
 
 Let’s dive in!
 
@@ -40,13 +40,13 @@ Most of the work that goes into ORM is handled internally by brands rather than 
 
 ****Why Do You Need to Manage Your Online Reputation?****
 
-The hits a brand takes online can be numerous, but they’re often small attacks—a negative comment here, a low star rating there.
+The hits a brand takes online can be numerous, but they’re often small attacks: a negative comment here, a low star rating there.
 
 None of these blows is worth a full-scale PR campaign, but they add up quickly.
 
 You need online reputation management to take care of each of these little fires before they amount to serious damage.
 
-ORM is also important for maintaining transparency—a vital ingredient of brand loyalty in 2020.
+ORM is also important for maintaining transparency, a vital ingredient of brand loyalty in 2020.
 
 While there is certainly still a place for orchestrated PR campaigns, consumers today are also looking for organic interactions with companies. They want to hear directly from businesses in personalized conversations, such as a direct message or an Instagram comment.
 
