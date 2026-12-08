@@ -156,16 +156,7 @@ export const team: TeamMember[] = [
       'Strategic communications adviser, academic, registered Estate Surveyor and Valuer, author and leadership development consultant with over 16 years of experience across communication, leadership, business development and the built environment.',
     photo: '/images/team/beryl-ehondor.webp',
     linkedin: 'https://www.linkedin.com/in/beryl-ehondor/',
-    credentials: [
-      'PhD, Media & Communication',
-      'SCMP, IABC certified',
-      'Registered Estate Surveyor & Valuer',
-      'Academy Director, Knight Frank Nigeria Academy',
-      'IABC Africa Region Board',
-      'Adjunct Faculty, Pan-Atlantic University',
-      'Member, NIESV & NIPR',
-      '18+ peer-reviewed publications',
-    ],
+    // Founder credentials, with logos, live in src/data/credentials.ts.
     bio: [
       'Dr. Beryl A. Ehondor is a strategic communications adviser, academic, registered Estate Surveyor and Valuer, author and leadership development consultant with over 16 years of experience at the intersection of strategic communication, organisational leadership, business development and the built environment. As Founder and Principal Consultant of Beryl Consults, she advises organisations and senior executives on strategic communication, corporate positioning, reputation management, leadership development and institutional capacity building.',
       'She holds a PhD in Media and Communication from Pan-Atlantic University, where she is Adjunct Faculty, and is a Strategic Communication Management Professional (SCMP) certified by the International Association of Business Communicators (IABC). She also holds a Postgraduate Diploma in Teacher Education, a Mini-MBA from Tekedia Institute and a Research Leadership Certificate from Birmingham City University, and is a member of the Nigerian Institution of Estate Surveyors and Valuers (NIESV) and the Nigerian Institute of Public Relations (NIPR). She serves on the IABC Africa Region Board as Senior Coordinator, Membership; as Nigeria Country Lead for Africa 2100, supporting mentorship and cross-border collaboration among emerging business leaders; as consultant and Academy Director for Knight Frank Nigeria Academy; and as pioneer Director of Academics for the proposed NIESV College of Estate Management.',

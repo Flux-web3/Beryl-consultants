@@ -56,6 +56,7 @@ to their new equivalents.
 | What | Where |
 |------|-------|
 | Company details, contact, socials, online bookstore link, stats, testimonials, team, clients, navigation | `src/data/site.ts` |
+| Founder's credentials and affiliation logos (Team page section, Home and About logo strip) | `src/data/credentials.ts`, logos in `public/images/affiliations/` |
 | Services, packages, “what sets us apart” | `src/data/services.ts` |
 | Approach, sectors, FAQs | `src/data/content.ts` |
 | Gallery images (files in `public/images/gallery/`) | `src/data/gallery.ts` |

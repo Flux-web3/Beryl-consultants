@@ -7,7 +7,7 @@ description: >-
   business value, win clients and make your expertise impossible to ignore.
 date: 2026-12-08
 permalink: /2026/12/08/why-clients-ignore-proposals/
-image: /blog/Thoughtful Collaboration Over Coffee.png
+image: /blog/thoughtful-collaboration-over-coffee.webp
 draft: false
 ---
 
