@@ -67,4 +67,4 @@ Stay **consistent** with strategic intent (#ExecutionMatters); Package and push 
 
 Big results are built through small, disciplined decisions repeated daily. 2026 is still young. Build wisely. Lead deliberately.
 
-— **Beryl Ehondor**
+**Beryl Ehondor**

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Beryl Consults — design system
+   Beryl Consults: design system
    1. Tokens          5. Buttons & controls   9.  Page sections
    2. Base            6. Layout primitives    10. Pages (services, team,
    3. App shell       7. Typography helpers       gallery, blog, article,
@@ -449,6 +449,7 @@ main { flex: 1; }
 }
 .chip .icon { color: var(--brand); }
 
+.post-nominals { font-size: .55em; font-family: var(--font-sans); font-weight: 600; letter-spacing: .02em; color: var(--text-2); white-space: nowrap; }
 .pull-quote {
   margin: 0; padding: .3rem 0 .3rem 1.25rem; border-left: 3px solid var(--accent);
   font-family: var(--font-display); font-size: 1.18rem; line-height: 1.45; color: var(--text);

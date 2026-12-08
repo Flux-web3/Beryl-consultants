@@ -1,5 +1,5 @@
 ---
-title: "Why Partnerships Work — and Why They Fail"
+title: "Why Partnerships Work and Why They Fail"
 description: "This article focuses on How to Choose, Assess, and Fix Business Partnerships Before They Break You.  The Promise of Partnerships Business is tough to do…"
 date: 2025-09-10T01:05:40+00:00
 permalink: "/2025/09/10/why-partnerships-work-and-why-they-fail/"
@@ -13,7 +13,7 @@ source: "https://beryl-consults.com/2025/09/10/why-partnerships-work-and-why-the
 
 Business is tough to do alone. Partnerships can accelerate growth by pooling resources, splitting risks, and combining strengths. Steve Jobs and Steve Wozniak built Apple in a garage because one had vision and the other had the technical brilliance to execute it. In many cases, one plus one really does equal three.
 
-But for every Apple, there’s a story like Facebook’s early days, where Mark Zuckerberg and Eduardo Saverin clashed over equity, trust, and vision — and ended up in court. Partnerships can be rocket fuel, but they can also be the spark that burns a business down.
+But for every Apple, there’s a story like Facebook’s early days, where Mark Zuckerberg and Eduardo Saverin clashed over equity, trust, and vision, and ended up in court. Partnerships can be rocket fuel, but they can also be the spark that burns a business down.
 
 *So, how do you know which way yours will go?*
 
@@ -35,13 +35,13 @@ Trust is the invisible contract holding everything together. Without it, even le
 
 • **When it works:** Ben Cohen and Jerry Greenfield (Ben & Jerry’s) built not only an ice cream empire but a culture of honesty and shared values.
 
-• **When it fails:** In WeWork’s early days, Adam Neumann’s lack of transparency with investors — and even close partners — eroded confidence and destroyed billions in value.
+• **When it fails:** In WeWork’s early days, Adam Neumann’s lack of transparency with investors, and even close partners, eroded confidence and destroyed billions in value.
 
 *Transparency builds resilience. Schedule regular “open book” sessions to discuss finances, expectations, and decisions.*
 
 **3\. Complementary Strengths vs. Overlap**
 
-Partnerships thrive when each partner brings something the other lacks. They fail when skills overlap too much — or when one partner doesn’t carry their weight.
+Partnerships thrive when each partner brings something the other lacks. They fail when skills overlap too much, or when one partner doesn’t carry their weight.
 
 • **When it works:** Bill Gates (strategy and business) and Paul Allen (technical genius) were the perfect blend for Microsoft’s rise.
 
@@ -93,6 +93,6 @@ A great partnership can double your speed and impact. A bad one can cost you eve
 
 • Do we have clear roles, boundaries, and exit options?
 
-If you already have a partner, use these questions as a health check. Weaknesses identified early can be fixed — but ignored, they’ll break you.
+If you already have a partner, use these questions as a health check. Weaknesses identified early can be fixed, but ignored, they’ll break you.
 
 At the end of the day, partnerships aren’t just about contracts. They’re about people. And people make or break the business.

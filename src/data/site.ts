@@ -1,6 +1,6 @@
 /**
  * ---------------------------------------------------------------------------
- *  SITE CONFIGURATION — the single place to edit company facts.
+ *  SITE CONFIGURATION: the single place to edit company facts.
  * ---------------------------------------------------------------------------
  *  Content below was migrated from the previous beryl-consults.com website
  *  (December 2026). Optional fields left empty ('' or []) are hidden
@@ -23,9 +23,9 @@ export const site = {
     phone: '+234 803 350 6767',
     whatsapp: '2348033506767', // digits only, with country code
     address: ['Lagos 105151', 'Nigeria'],
-    hours: 'Monday – Friday, 9:00\u00a0am – 5:00\u00a0pm',
+    hours: 'Monday to Friday, 9:00\u00a0am to 5:00\u00a0pm',
     hoursNote: 'Closed Saturday & Sunday',
-    responseTime: 'WhatsApp or email — your choice. We respond within one business day.',
+    responseTime: 'WhatsApp or email, your choice. We respond within one business day.',
   },
 
   social: {
@@ -55,7 +55,7 @@ export const stats: { value: string; label: string }[] = [
   { value: '150+', label: 'Clients served' },
   { value: '10+', label: 'Years of experience' },
   { value: '98%', label: 'Success rate' },
-  { value: '5+', label: 'Countries — Nigeria, UK, China, Ghana, Canada' },
+  { value: '5+', label: 'Countries: Nigeria, UK, China, Ghana, Canada' },
 ];
 
 export type Testimonial = { quote: string; name: string; role: string; image?: string; services?: string[] };
@@ -115,14 +115,14 @@ export const testimonials: Testimonial[] = [
   },
   {
     quote:
-      'Academic writing and research were not exactly my strengths. Beryl advised me against taking the easy route — the PhD route may have its rigours, but it’s worth it in the end. Beryl helps from the heart. Thanks to her, I am 70% done.',
+      'Academic writing and research were not exactly my strengths. Beryl advised me against taking the easy route; the PhD route may have its rigours, but it’s worth it in the end. Beryl helps from the heart. Thanks to her, I am 70% done.',
     name: 'Nnamdi Otuonye',
     role: 'Creative & Marketing Communications Director, Prolific VFX',
     services: ['coaching-advisory'],
   },
   {
     quote:
-      'I consulted Dr. Beryl at a critical point in my academic journey. I was at a crossroad and needed feedback on my ideas from a professional point of view. Consulting her was the best decision I made — it resolved my dilemma promptly.',
+      'I consulted Dr. Beryl at a critical point in my academic journey. I was at a crossroad and needed feedback on my ideas from a professional point of view. Consulting her was the best decision I made; it resolved my dilemma promptly.',
     name: 'Deborah M.',
     role: 'Media professional',
     services: ['coaching-advisory'],
@@ -131,6 +131,10 @@ export const testimonials: Testimonial[] = [
 
 export type TeamMember = {
   name: string;
+  /** Letters shown after the name on the team page, e.g. 'PhD, SCMP'. */
+  postNominals?: string;
+  /** Position line shown above the name on the team page. */
+  title?: string;
   role: string;
   photo?: string;
   linkedin?: string;
@@ -143,16 +147,25 @@ export type TeamMember = {
 export const team: TeamMember[] = [
   {
     name: 'Dr. Beryl A. Ehondor',
-    role: 'Founder & Principal Consultant · Strategic Communications Consultant · Legacy Book Curator · Educator',
+    postNominals: 'PhD, SCMP',
+    title: 'Founder & Principal Consultant, Beryl Consults',
+    role: 'Strategic Communications Adviser · Thought Leader · Academic · Leadership Development Consultant',
     photo: '/images/team/beryl-ehondor.webp',
     linkedin: 'https://www.linkedin.com/in/beryl-ehondor/',
-    credentials: ['PhD, Media & Communication', 'Associate member — NIPR, NIESV, IABC', 'Mini-MBA, Tekedia Institute', '18+ peer-reviewed papers'],
-    bio: [
-      'Dr. Beryl A. Ehondor is a strategic communications expert, educator and legacy book curator with 16+ years of experience across real estate, tech, hospitality, academia and consulting. She holds a PhD in Media & Communication, a PGD in Teacher Education, a Mini-MBA from Tekedia Institute and a Research Leadership Certification from Birmingham City University. Her first degree is in Estate Management.',
-      'She is an associate member of NIPR, NIESV and IABC, and a certified Strategic Communications Professional. Beryl has authored multiple books, published over 18 peer-reviewed journal papers and serves as a reviewer for several academic journals. She has trained and consulted for top executives, government bodies, NGOs, law firms and multi-sector entrepreneurs. Her signature approach blends storytelling, strategy and systems — her work speaks boardroom, spotlight and street, seamlessly.',
-      'As founder of Beryl Consults, she curates meaningful communication, preserves legacy and shapes culture — writing with clarity, purpose and flair for audiences that span the boardroom, classroom and global stage. Beryl is in the business of meaning-making.',
+    credentials: [
+      'PhD, Media & Communication',
+      'SCMP, IABC certified',
+      'IABC Africa Region Board',
+      'Nigeria Country Lead, Africa 2100',
+      'Adjunct Faculty, Pan-Atlantic University',
+      '18+ peer-reviewed publications',
     ],
-    quote: 'At Beryl Consults, we’re not just writing; we’re curating culture, business, and legacy with flair.',
+    bio: [
+      'Dr. Beryl A. Ehondor is a strategic communications adviser, academic, author and leadership development consultant with over 16 years of experience across business, professional institutions, academia and the built environment. She helps leaders and organisations navigate complex communication challenges, strengthen their reputation, articulate strategic direction and build cultures that sustain performance.',
+      'Beryl holds a PhD in Media and Communication from Pan-Atlantic University, where she is Adjunct Faculty, and is a Strategic Communication Management Professional (SCMP) certified by IABC. She also holds a Postgraduate Diploma in Teacher Education, a Mini-MBA from Tekedia Institute and a Research Leadership Certificate from Birmingham City University. She serves on the IABC Africa Region Board as Senior Coordinator, Membership, and is Nigeria Country Lead for Africa 2100, supporting entrepreneurship and cross-border collaboration among emerging African business leaders.',
+      'A published author with over 18 peer-reviewed publications and a reviewer for scholarly journals, she researches AI and strategic communication, communication ethics and governance, organisational change, digital communication and the built environment. Through Beryl Consults, she provides strategic advisory, executive communication, leadership and team development, corporate training, academy design, professional writing and legacy documentation, bringing strategy, scholarship and storytelling together.',
+    ],
+    quote: 'Communication is not merely about what organisations say. It is about how they lead, build trust, shape culture and create lasting value.',
   },
   {
     name: 'Ikenna Nduaguibe, CPA, CA',
@@ -181,7 +194,7 @@ export const team: TeamMember[] = [
     credentials: ['13+ years’ experience', 'Law graduate', 'Certified in Virtual Assistance & Customer Service'],
     bio: [
       'Chinenye Abuka Nwachukwu is a seasoned Executive Virtual Assistant with over 13 years of experience streamlining operations and elevating client experiences. Known for bringing structure and calm to fast-paced environments, she blends meticulous attention to detail with warm, empathetic communication.',
-      'A Law graduate with certifications in Virtual Assistance, Customer Service, Data Entry and Tech Support, Chinenye excels at supporting founders and teams behind the scenes — the “calm in chaos” that delivers clarity, consistency and excellence.',
+      'A Law graduate with certifications in Virtual Assistance, Customer Service, Data Entry and Tech Support, Chinenye excels at supporting founders and teams behind the scenes: the “calm in chaos” that delivers clarity, consistency and excellence.',
     ],
   },
 ];

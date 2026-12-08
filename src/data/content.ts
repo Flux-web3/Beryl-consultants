@@ -6,7 +6,7 @@
 /** Dr. Beryl’s signature approach: storytelling, strategy and systems. */
 export const approach = [
   { step: '01', title: 'Storytelling', text: 'Every organisation and leader has a story worth telling. We find it, shape it and give it a voice people remember.' },
-  { step: '02', title: 'Strategy', text: 'Communication with a purpose — tied to your goals, your audiences and the results you need.' },
+  { step: '02', title: 'Strategy', text: 'Communication with a purpose, tied to your goals, your audiences and the results you need.' },
   { step: '03', title: 'Systems', text: 'Structures, academies and processes that keep good communication going long after we leave.' },
 ];
 

@@ -17,7 +17,7 @@ const [first, ...rest] = page.data;
 const pageHref = (n: number) => (n === 1 ? '/blog/' : `/blog/${n}/`);
 ---
 <BaseLayout
-  title={isFirst ? 'Insights' : `Insights — page ${page.currentPage}`}
+  title={isFirst ? 'Insights' : `Insights, page ${page.currentPage}`}
   description="Articles on communication, leadership, workplace culture, personal branding and career growth from Beryl Consults."
 >
   <PageHeader

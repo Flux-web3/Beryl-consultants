@@ -14,7 +14,7 @@ Yesterday, 30/12/23, we had a virtual  & practical session on GOAL SETTING & STR
 
 We took stock of 2023 by listing our wins during the year and what didn’t quite work out. Turns out, everyone had more wins than down moments, plus lessons learned. We pondered on definitions and quotes on goal setting e.g., 
 
-***‘Setting goals is the first step in turning the invisible into the visible.’ – Tony Robbins***
+***‘Setting goals is the first step in turning the invisible into the visible.’ (Tony Robbins)***
 
 ***‘If the plan doesn’t work, change the plan but never the goal.’*** 
 

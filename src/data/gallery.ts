@@ -1,5 +1,5 @@
 /**
- * Gallery — migrated from the previous website’s Gallery page (original order).
+ * Gallery: migrated from the previous website’s Gallery page (original order).
  * Add images to public/images/gallery/ and list them here.
  */
 export const galleryCategories = {

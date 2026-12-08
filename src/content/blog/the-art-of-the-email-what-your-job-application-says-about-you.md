@@ -8,7 +8,7 @@ image: "/blog/the-art-of-the-email-what-your-job-application-says-about-you/6ad0
 categories: ["Professional Updates"]
 source: "https://beryl-consults.com/2024/10/30/the-art-of-the-email-what-your-job-application-says-about-you/"
 ---
-There is an Email Application Crisis and you may already be affected. Recently, I posted an advert for a Facilities Manager and directed applicants to send their CVs to our email. What followed was a series of emails that left me both puzzled and concerned. Many applicants sent emails with just a subject line and a CV attachment—no body text, no cover letter, no introduction. This experience made me wonder: Are applicants simply lazy, forced to apply, settled into this minimalist approach, or is this simply a reflection of the messaging trends prevalent on platforms like WhatsApp and social media? 
+There is an Email Application Crisis and you may already be affected. Recently, I posted an advert for a Facilities Manager and directed applicants to send their CVs to our email. What followed was a series of emails that left me both puzzled and concerned. Many applicants sent emails with just a subject line and a CV attachment: no body text, no cover letter, no introduction. This experience made me wonder: Are applicants simply lazy, forced to apply, settled into this minimalist approach, or is this simply a reflection of the messaging trends prevalent on platforms like WhatsApp and social media? 
 
 **The Shift from Formal to Informal**
 

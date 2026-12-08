@@ -11,7 +11,7 @@ source: "https://beryl-consults.com/2026/02/19/workplace-toxicity-or-workplace-p
 
 I receive calls like this frequently, especially from young professionals navigating early **career growth**, workplace stress, and questions about purpose.
 
-As an organisational communication consultant, corporate trainer, and life coach, I advise both employees and employers. I see workplace tension from both perspectives — and often, what appears to be workplace toxicity may sometimes be unmanaged workplace pressure.
+As an organisational communication consultant, corporate trainer, and life coach, I advise both employees and employers. I see workplace tension from both perspectives, and often, what appears to be workplace toxicity may sometimes be unmanaged workplace pressure.
 
 The distinction matters.
 
@@ -106,7 +106,7 @@ Strong workplace culture reduces burnout, improves employee engagement, and stre
 
 ### As I reflected on these conversations, this passage came to mind, and it’s for both parties:
 
-**2 Peter 1:5–7 (KJV)**  
+**2 Peter 1:5-7 (KJV)**  
 “Giving all diligence, add to your faith virtue; and to virtue knowledge;  
 And to knowledge temperance; and to temperance patience; and to patience godliness;  
 And to godliness brotherly kindness; and to brotherly kindness charity.”

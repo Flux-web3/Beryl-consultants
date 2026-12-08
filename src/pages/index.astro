@@ -22,7 +22,7 @@ const featured = [testimonials[0], testimonials[2], testimonials[1]];
         <h1 class="h1">Elevate your business with <span class="grad-text">strategic communication</span> & bespoke training.</h1>
         <p class="lead">
           We help business leaders and organisations communicate clearly, lead confidently and build internal cultures
-          that thrive. Whether you’re transforming your workforce or telling your story — we partner with you to make it count.
+          that thrive. Whether you’re transforming your workforce or telling your story, we partner with you to make it count.
         </p>
         <div class="hero__actions">
           <a href={whatsappUrl()} class="btn btn--primary" target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={18} /> Book a discovery call</a>
@@ -103,9 +103,9 @@ const featured = [testimonials[0], testimonials[2], testimonials[1]];
       <div class="stack stack--lg">
         <span class="eyebrow">Meet the founder</span>
         <h2 id="founder-title" class="h2">{founder.name}</h2>
-        <p class="lead">Strategic communications expert, educator and legacy book curator with 16+ years of experience across real estate, tech, hospitality, academia and consulting.</p>
+        <p class="lead">Strategic communications adviser, academic, author and leadership development consultant with over 16 years of experience across business, professional institutions, academia and the built environment.</p>
         <ul class="credential-list" role="list">
-          {founder.credentials?.map((c) => <li><Icon name="check" size={15} />{c}</li>)}
+          {founder.credentials?.slice(0, 4).map((c) => <li><Icon name="check" size={15} />{c}</li>)}
         </ul>
         <blockquote class="pull-quote">“{founder.quote}”</blockquote>
         <div class="row">

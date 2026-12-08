@@ -17,7 +17,7 @@ interface Props {
 }
 const { title, description = site.description, image = '/images/brand/og-image.jpg', type = 'website' } = Astro.props;
 const ogImage = new URL(image, Astro.site ?? site.url).href;
-const fullTitle = title ? `${title} | ${site.name}` : `${site.name} — Strategic Communication, Training & Legacy Writing`;
+const fullTitle = title ? `${title} | ${site.name}` : `${site.name} | Strategic Communication, Training & Legacy Writing`;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? site.url).href;
 ---
 <!doctype html>
@@ -28,7 +28,10 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? site.url).href;
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="sitemap" href="/sitemap.xml" />
     <meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#090c16" media="(prefers-color-scheme: dark)" />
@@ -39,7 +42,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? site.url).href;
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="alternate" type="application/rss+xml" title={`${site.name} — Insights`} href="/rss.xml" />
+    <link rel="alternate" type="application/rss+xml" title={`${site.name} Insights`} href="/rss.xml" />
     <!-- Apply saved theme + sidebar state before first paint (prevents flash). -->
     <script is:inline>
       (function () {

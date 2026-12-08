@@ -24,18 +24,18 @@ Have you ever been rejected after sending your CV? Did you blame unseen enemies 
 -   Using “one-size-fits-all” CVs for every application.
 -   Using casual email addresses (e.g., babe4lyf@gmail.com).
 -   Including outdated or irrelevant skills.
--   Poor formatting — inconsistent spacing, misaligned text, too many colors.
+-   Poor formatting: inconsistent spacing, misaligned text, too many colors.
 
 **Before Writing Your CV**
 
--   Identify your target role – Tailor your CV to the specific job or industry.
--   Research keywords – Many companies use ATS (Applicant Tracking Systems). Using keywords from the job description boosts your chances of being shortlisted.
--   Gather all relevant information – Dates, achievements, references, and portfolio links should be ready before you start writing.
+-   Identify your target role: Tailor your CV to the specific job or industry.
+-   Research keywords: Many companies use ATS (Applicant Tracking Systems). Using keywords from the job description boosts your chances of being shortlisted.
+-   Gather all relevant information: Dates, achievements, references, and portfolio links should be ready before you start writing.
 
 **While Writing Your CV**
 
--   Use a clear, professional font (Calibri, Arial, Times New Roman, 10–12pt).
--   Keep your CV to 1–2 pages for recent graduates; 2–3 pages for experienced professionals.
+-   Use a clear, professional font (Calibri, Arial, Times New Roman, 10 to 12pt).
+-   Keep your CV to 1 to 2 pages for recent graduates; 2 to 3 pages for experienced professionals.
 -   Begin with a brief professional summary, not an autobiography.
 -   List experience in reverse chronological order.
 -   Include measurable achievements (e.g., “Increased social media engagement by 45%” vs. “Managed social media”).
@@ -43,11 +43,11 @@ Have you ever been rejected after sending your CV? Did you blame unseen enemies 
 
 **Before Submitting Your CV**
 
--   File format – PDF is safest to maintain formatting unless otherwise specified.
--   File name – Use “Name\_Position” (e.g., BerylEhondor\_CommunicationsDirector.pdf), not “CV latest final (2).pdf.”
--   Cover letter – Customize for each role; never send just a CV unless the job post requests it.
--   Attachment check – Confirm you’ve attached the CV before sending. Double-check.
--   Subject line – Be clear and professional: Application – CommunicationsDirector– Beryl Ehondor.
+-   File format: PDF is safest to maintain formatting unless otherwise specified.
+-   File name: Use “Name\_Position” (e.g., BerylEhondor\_CommunicationsDirector.pdf), not “CV latest final (2).pdf.”
+-   Cover letter: Customize for each role; never send just a CV unless the job post requests it.
+-   Attachment check: Confirm you’ve attached the CV before sending. Double-check.
+-   Subject line: Be clear and professional, e.g. “Application | Communications Director | Beryl Ehondor”.
 
 **Best Practices for Sending CVs**
 
@@ -62,7 +62,7 @@ Have you ever been rejected after sending your CV? Did you blame unseen enemies 
 -   Ignoring the application email format requested.
 -   Sending from unprofessional email addresses.
 -   Failing to include contact details on the CV itself.
--   Sending oversized files (over 2–5 MB).
+-   Sending oversized files (over 2 to 5 MB).
 
 A great CV doesn’t guarantee a job, but it guarantees you’re in the race. Employers shortlist from what they see on paper first, so make sure that the paper shows excellence. Treat every CV you send as if it’s your only chance to speak for yourself.
 
