@@ -1,13 +1,12 @@
 ---
 title: "ONLINE REPUTATION MANAGEMENT : What It Is and Why You Need It"
-description: "Online Reputation Management: What It Is and Why You Need It Your business works hard to keep your customers happy. You connect with customers one-on-one and tirelessly develop new products and fea…"
+description: "Online Reputation Management: What It Is and Why You Need It Your business works hard to keep your customers happy. You connect with customers one-on-one…"
 date: 2022-10-17T15:52:07+00:00
 permalink: "/2022/10/17/online-reputation-management-what-it-is-and-why-you-need-it/"
 image: "/blog/online-reputation-management-what-it-is-and-why-you-need-it/pexels-photo-840996.webp"
 categories: []
 source: "https://beryl-consults.com/2022/10/17/online-reputation-management-what-it-is-and-why-you-need-it/"
 ---
-![](/blog/online-reputation-management-what-it-is-and-why-you-need-it/pexels-photo-840996.webp)
 
 ****Online Reputation Management: What It Is and Why You Need It****
 

@@ -1,6 +1,6 @@
 ---
 title: "Find your success rhythm"
-description: "‘Daddy they finished the food’, I cried😭😭😭 A funny video made the rounds on social media featuring 3 friends eating hot noodles. One guy had only taken one scoop but sadly found the pot empty when…"
+description: "‘Daddy they finished the food’, I cried😭😭😭 A funny video made the rounds on social media featuring 3 friends eating hot noodles. One guy had only taken one…"
 date: 2022-10-19T18:15:37+00:00
 updated: 2022-10-20T13:05:32+00:00
 permalink: "/2022/10/19/find-your-success-rhythm/"

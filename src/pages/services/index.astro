@@ -4,8 +4,7 @@ import PageHeader from '../../components/PageHeader.astro';
 import ServiceCard from '../../components/ServiceCard.astro';
 import Icon from '../../components/Icon.astro';
 import CtaBand from '../../components/CtaBand.astro';
-import { services, benefits, packages, differentiators } from '../../data/services';
-import { whatsappUrl } from '../../data/site';
+import { services, packages } from '../../data/services';
 ---
 <BaseLayout title="Services" description="Strategic communication advisory, corporate academy design and team training, legacy books and executive writing, coaching and advisory.">
   <PageHeader
@@ -15,7 +14,8 @@ import { whatsappUrl } from '../../data/site';
     crumbs={[{ label: 'Services' }]}
   />
 
-  <section class="section">
+  <section class="section" aria-labelledby="services-list">
+    <h2 id="services-list" class="sr-only">Our services</h2>
     <div class="container grid grid--services">
       {services.map((s, i) => <ServiceCard service={s} index={i} />)}
     </div>
@@ -26,7 +26,7 @@ import { whatsappUrl } from '../../data/site';
       <div class="section-head">
         <span class="eyebrow">Packages</span>
         <h2 class="h2">Basic and premium plans</h2>
-        <p class="lead">Our basic and premium packages depend on your needs and delivery timeline. Tell us what you want to achieve and we will recommend the right fit.</p>
+        <p class="lead">Our basic and premium packages depend on your needs and delivery timeline. Tell us what you want to achieve and we will recommend the right fit on a short discovery call.</p>
       </div>
       <div class="grid grid--2">
         {packages.map((p) => (
@@ -36,30 +36,6 @@ import { whatsappUrl } from '../../data/site';
             <p class="card__text">{p.text}</p>
           </div>
         ))}
-      </div>
-      <div class="row" style="margin-top:1.75rem">
-        <a href={whatsappUrl('Hello Beryl Consults, I would like to discuss your service packages.')} class="btn btn--primary" target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={18} /> Chat with us now</a>
-        <a href="/contact/" class="btn">Send an enquiry</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container split split--top">
-      <div class="stack stack--lg">
-        <span class="eyebrow">What you’ll benefit</span>
-        <h2 class="h2">Great content. Memorable events. Real results.</h2>
-        <div class="grid" style="gap:.9rem">
-          {benefits.map((b) => (
-            <div class="benefit"><div class="card__icon"><Icon name={b.icon} size={20} /></div><div><h3>{b.title}</h3><p>{b.text}</p></div></div>
-          ))}
-        </div>
-      </div>
-      <div class="feature-panel">
-        <h3 class="h3" style="margin-bottom:1rem">What sets us apart</h3>
-        <ul class="checklist" role="list">
-          {differentiators.map((d) => <li><span class="tick"><Icon name="check" size={15} /></span><span>{d}</span></li>)}
-        </ul>
       </div>
     </div>
   </section>

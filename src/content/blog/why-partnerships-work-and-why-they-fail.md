@@ -1,6 +1,6 @@
 ---
 title: "Why Partnerships Work — and Why They Fail"
-description: "This article focuses on How to Choose, Assess, and Fix Business Partnerships Before They Break You.  The Promise of Partnerships Business is tough to do alone. Partnerships can accelerate grow…"
+description: "This article focuses on How to Choose, Assess, and Fix Business Partnerships Before They Break You.  The Promise of Partnerships Business is tough to do…"
 date: 2025-09-10T01:05:40+00:00
 permalink: "/2025/09/10/why-partnerships-work-and-why-they-fail/"
 image: "/blog/why-partnerships-work-and-why-they-fail/collage-of-popular-social-media-logos-ensure-facebook-twitter.webp"
@@ -16,8 +16,6 @@ Business is tough to do alone. Partnerships can accelerate growth by pooling res
 But for every Apple, there’s a story like Facebook’s early days, where Mark Zuckerberg and Eduardo Saverin clashed over equity, trust, and vision — and ended up in court. Partnerships can be rocket fuel, but they can also be the spark that burns a business down.
 
 *So, how do you know which way yours will go?*
-
-![](/blog/why-partnerships-work-and-why-they-fail/collage-of-popular-social-media-logos-ensure-facebook-twitter.webp)
 
 **1\. Shared Vision vs. Separate Agendas**
 

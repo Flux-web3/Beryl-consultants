@@ -1,6 +1,6 @@
 ---
 title: "The Art of the Email: What Your Job Application Says About You"
-description: "There is an Email Application Crisis and you may already be affected. Recently, I posted an advert for a Facilities Manager and directed applicants to send their CVs to our email. What followed was…"
+description: "There is an Email Application Crisis and you may already be affected. Recently, I posted an advert for a Facilities Manager and directed applicants to send…"
 date: 2024-10-30T01:00:14+00:00
 updated: 2024-10-30T01:18:49+00:00
 permalink: "/2024/10/30/the-art-of-the-email-what-your-job-application-says-about-you/"
@@ -13,8 +13,6 @@ There is an Email Application Crisis and you may already be affected. Recently, 
 **The Shift from Formal to Informal**
 
 In our fast-paced digital world, messaging apps have shaped how we communicate. Quick, concise messages have become the norm, leading some to believe that the same approach applies to emails. However, when it comes to job applications, this shift can be detrimental. An email application is not just a means to send your CV; it’s an opportunity to convey professionalism, context, and personality.
-
-![](/blog/the-art-of-the-email-what-your-job-application-says-about-you/6ad012de-3e2e-4749-b315-a0e8a26a2e90-5583-000005228e62b21d_file.webp)
 
 Sending a poorly writing email or job application equates shabby dressing to a job interview.
 

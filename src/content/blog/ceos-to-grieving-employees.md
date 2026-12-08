@@ -22,8 +22,6 @@ When an employee loses a parent or loved one, it is important for a CEO to respo
 
 5\. Being flexible with the employee’s workload and responsibilities as they navigate their grief
 
-![](/blog/ceos-to-grieving-employees/img_0183.webp)
-
 “Empathy is the medicine the world needs “
 
 It is important for a CEO to acknowledge the loss and offer support, while also respecting the employee’s privacy and allowing them to grieve in their own way.

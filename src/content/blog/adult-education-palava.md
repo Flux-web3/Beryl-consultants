@@ -1,6 +1,6 @@
 ---
 title: "Adult education palava"
-description: "Post-graduate studies is ‘adult education’ for some of us and it is not easy, especially when combined with a regular job and other ‘adult’ responsibilities. My MSc and PhD years were probably the…"
+description: "Post-graduate studies is ‘adult education’ for some of us and it is not easy, especially when combined with a regular job and other ‘adult’…"
 date: 2023-05-02T04:28:38+00:00
 permalink: "/2023/05/02/adult-education-palava/"
 image: "/blog/adult-education-palava/img_0652.webp"
@@ -10,8 +10,6 @@ source: "https://beryl-consults.com/2023/05/02/adult-education-palava/"
 Post-graduate studies is ‘adult education’ for some of us and it is not easy, especially when combined with a regular job and other ‘adult’ responsibilities. My MSc and PhD years were probably the most stressful part of my existence. The good news is that despite overwhelming challenges, I finished the program on schedule and first from my class. I get a lot of inquiries how to cope with post graduate programs , so I want to share one my potent strategies 😌, having a personal workplan/calendar.
 
 Preparing a personal calendar is an essential component of success in postgraduate research. A well-planned schedule can help you stay on track, meet deadlines, and make progress towards your research goals. In this post, I will outline the steps for creating a personal calendar for your postgraduate research and share mine too.
-
-![](/blog/adult-education-palava/img_0652.webp)
 
 Post graduate research can be daunting but you have what it takes to finish well and you’re closer to the finish line than you think.
 

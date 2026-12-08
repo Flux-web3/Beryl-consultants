@@ -1,6 +1,6 @@
 ---
 title: "Resignation Letters"
-description: "My dad helped me write my first resignation letter. Do you want to hear the back story? Then Read till the end. I will also share a template for resigning properly. 😏Why do people resign from jobs…"
+description: "My dad helped me write my first resignation letter. Do you want to hear the back story? Then Read till the end. I will also share a template for resigning…"
 date: 2023-04-25T22:57:57+00:00
 permalink: "/2023/04/25/resignation-letters/"
 image: "/blog/resignation-letters/quitting-my.webp"
@@ -28,8 +28,6 @@ People resign from jobs for a variety of reasons, including:
 Overall, people resign from their jobs for a variety of reasons, and it’s important for employers to understand and address these reasons to retain their employees.
 
 **However, the focus of this post is how to write a good resignation letter. You really don’t need to burn bridges when exiting an organization.**
-
-![](/blog/resignation-letters/quitting-my.webp)
 
 Resign without burning bridges. Do it right.
 

@@ -14,6 +14,7 @@ npm install
 npm run dev      # http://localhost:4321
 npm run build    # static site → dist/
 npm run preview  # serve the built site locally
+npm run check    # type-check Astro and TypeScript files
 ```
 
 Requires Node 20+.
@@ -22,12 +23,12 @@ Requires Node 20+.
 
 | Page | Path | Notes |
 |------|------|-------|
-| Home | `/` | Hero, We Train/Write/Coach/Transform, services, stats, approach, clients, testimonials, founder, latest insights |
-| About | `/about/` | Who we are, stats, what sets us apart, approach, sectors, clients, all testimonials |
-| Services | `/services/` | 4 service lines, basic/premium packages, benefits |
+| Home | `/` | Hero, track record (stats + clients), services, testimonials, founder, latest insights |
+| About | `/about/` | Who we are (with stats), approach, what sets us apart, sectors and clients, all testimonials |
+| Services | `/services/` | 4 service lines, basic/premium packages |
 | Service detail ×4 | `/services/<slug>/` | Overview, offerings, outcomes, related testimonials |
 | Our team | `/team/` | Founder profile + team |
-| Insights | `/blog/` | All articles |
+| Insights | `/blog/`, `/blog/2/`, … | Articles, 12 per page (newest first, latest featured) |
 | Article ×30 | `/YYYY/MM/DD/<slug>/` | **Same URLs as the old WordPress posts** |
 | Gallery | `/gallery/` | Filterable gallery with lightbox |
 | Contact | `/contact/` | WhatsApp / email form, details, FAQ |
@@ -54,9 +55,9 @@ to their new equivalents.
 
 | What | Where |
 |------|-------|
-| Company details, contact, socials, stats, testimonials, team, clients, navigation | `src/data/site.ts` |
-| Services, packages, benefits, “what sets us apart” | `src/data/services.ts` |
-| Pillars, approach, sectors, FAQs | `src/data/content.ts` |
+| Company details, contact, socials, online bookstore link, stats, testimonials, team, clients, navigation | `src/data/site.ts` |
+| Services, packages, “what sets us apart” | `src/data/services.ts` |
+| Approach, sectors, FAQs | `src/data/content.ts` |
 | Gallery images (files in `public/images/gallery/`) | `src/data/gallery.ts` |
 | Blog posts (images in `public/blog/<slug>/`) | `src/content/blog/*.md` |
 | Colours, fonts, spacing | top of `src/styles/global.css` |
@@ -68,7 +69,7 @@ Create `src/content/blog/my-post.md`:
 ```md
 ---
 title: "Post title"
-description: "One or two sentences used in listings and search results."
+description: "One or two sentences (max ~160 characters) used in listings and search results."
 date: 2027-01-15
 permalink: "/2027/01/15/my-post/"
 image: "/blog/my-post/cover.webp"   # optional
@@ -92,4 +93,5 @@ Write the article in Markdown here.
 
 ## Deployment
 
-Build command `npm run build`, output directory `dist/`. For shared hosting, upload the contents of `dist/`.
+Build command `npm run build`, output directory `dist/`. The repository is connected to Vercel, which builds every push and
+pull request automatically (production from `main`). For shared hosting instead, upload the contents of `dist/`.

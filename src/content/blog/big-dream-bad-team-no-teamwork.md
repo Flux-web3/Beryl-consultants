@@ -1,6 +1,6 @@
 ---
 title: "Big Dream+ Bad Team= No Teamwork"
-description: "What can organisations do without their teams? Are all teams good?You’ve probably seen the quote by John C. Maxwell- “Teamwork makes the dream work!’ BUT it doesn’t end there. “Te…"
+description: "What can organisations do without their teams? Are all teams good?You’ve probably seen the quote by John C. Maxwell- “Teamwork makes the dream work!’ BUT it…"
 date: 2023-07-29T17:38:54+00:00
 permalink: "/2023/07/29/big-dream-bad-team-no-teamwork/"
 image: "/blog/big-dream-bad-team-no-teamwork/img_1086.webp"
@@ -11,8 +11,6 @@ What can organisations do without their teams? Are all teams good?
 You’ve probably seen the quote by John C. Maxwell- “Teamwork makes the dream work!’ BUT it doesn’t end there.
 
 “Teamwork makes the dream work, but a vision becomes a nightmare when the leader has a big dream and a bad team.” It’s spot on! Only #good #teams can make the #dream #work well. #Bonded teams do even better, #accepting, #activating & #actualising the dream beyond limits.
-
-![](/blog/big-dream-bad-team-no-teamwork/img_1086.webp)
 
 Good teamwork makes the dream work.
 

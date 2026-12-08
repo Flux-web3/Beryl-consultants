@@ -7,7 +7,7 @@ import { services } from '../data/services';
 import { faqs } from '../data/content';
 const c = site.contact;
 ---
-<BaseLayout title="Contact" description="Contact Beryl Consults in Lagos — WhatsApp +234 803 350 6767 or email berylconsultng@gmail.com. Book a discovery call today.">
+<BaseLayout title="Contact" description={`Contact Beryl Consults in Lagos — WhatsApp ${c.phone} or email ${c.email}. Book a discovery call today.`}>
   <PageHeader
     eyebrow="Contact"
     title="Let’s talk. Let’s do magic together."
@@ -25,8 +25,8 @@ const c = site.contact;
       <form class="form" data-contact-form data-endpoint={site.formEndpoint} data-email={c.email} data-whatsapp={c.whatsapp}
         action={site.formEndpoint || `mailto:${c.email}`} method="post" novalidate>
         <div>
-          <h2 class="h3" style="font-family:var(--font-sans);font-size:1.3rem">Send us a message</h2>
-          <p class="muted" style="font-size:.92rem;margin-top:.25rem">Fields marked * are required.</p>
+          <h2 class="form__title">Send us a message</h2>
+          <p class="form__note">Fields marked * are required.</p>
         </div>
         <div class="form__row">
           <div class="field">
@@ -74,7 +74,7 @@ const c = site.contact;
         </div>
       </form>
 
-      <aside style="display:grid;gap:1.25rem">
+      <aside class="contact-aside" aria-label="Contact details">
         <div class="aside-card">
           <h2>Contact details</h2>
           <div class="contact-list">
@@ -110,7 +110,7 @@ const c = site.contact;
         </div>
         <div class="aside-card aside-card--brand">
           <h2>What happens next?</h2>
-          <ol style="margin:0;padding-left:1.1rem;display:grid;gap:.45rem;color:var(--text-2);font-size:.93rem">
+          <ol class="steps" role="list">
             <li>We reply within one business day.</li>
             <li>We book a discovery call to understand your goals.</li>
             <li>We recommend the right package — basic or premium — for your needs and timeline.</li>

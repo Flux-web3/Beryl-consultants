@@ -1,6 +1,6 @@
 ---
 title: "CV Submission Checklist: Your Guide to Getting Your CV Noticed for the Right Reasons"
-description: "Have you been rejected after sending your CV? Did you blame unseen enemies and bad luck, or is your CV submission process simply at fault? This checklist helps you avoid common mistakes and send ou…"
+description: "Have you been rejected after sending your CV? Did you blame unseen enemies and bad luck, or is your CV submission process simply at fault? This checklist…"
 date: 2025-08-15T01:39:48+00:00
 updated: 2025-08-15T01:52:20+00:00
 permalink: "/2025/08/15/cv-submission-checklist-your-guide-to-getting-your-cv-noticed-for-the-right-reasons/"
@@ -56,7 +56,7 @@ Have you ever been rejected after sending your CV? Did you blame unseen enemies 
 -   Send during business hours if possible, because applications sent at 3 a.m. might get buried.
 -   Keep a record of where and when you sent each CV for follow-up.
 
-**Common CV Submission Mistakes****🚫**
+**Common CV Submission Mistakes 🚫**
 
 -   Wrong file type (sending .pages or .odt instead of PDF/Word).
 -   Ignoring the application email format requested.

@@ -1,6 +1,6 @@
 ---
 title: "Mastering the 3Cs for Entrepreneurial Success in 2026"
-description: "Last week, I had the privilege of sharing some candid insights with the A2100 community of African entrepreneurs. We discussed how to intentionally dominate #2026. This approach focuses not on nois…"
+description: "Last week, I had the privilege of sharing some candid insights with the A2100 community of African entrepreneurs. We discussed how to intentionally…"
 date: 2026-01-23T13:12:16+00:00
 permalink: "/2026/01/23/mastering-the-3cs-for-entrepreneurial-success-in-2026/"
 image: "/blog/mastering-the-3cs-for-entrepreneurial-success-in-2026/view-recent-photos.webp"
@@ -19,9 +19,9 @@ I won’t define consistency; you already know it. The real question for **#Prof
 
 Have you clearly defined your **#2026Goals**? What systems are already running in the background? How are you communicating direction to colleagues, clients (current and potential), and even competitors? What keeps you showing up when motivation disappears?
 
-The truth many don’t say online is that you do not know *the day o**f the Lord’s* *visitation*; the moment your **#BigBreak**, premium deal, or strategic opportunity arrives.
+The truth many don’t say online is that you do not know *the day of the Lord’s visitation*; the moment your **#BigBreak**, premium deal, or strategic opportunity arrives.
 
-I recently started a **100-day consistency project**. I’m sharing insights from my latest book. At the same time, I’m deliberately growing my digital footprint (**#**PersonalBranding that’s #purposedriven). For weeks, progress felt slow, until one seemingly ordinary video crossed **100,000 views overnight**. See [THE LINK HERE](https://www.tiktok.com/@profberyl/video/7593116914361158930).
+I recently started a **100-day consistency project**. I’m sharing insights from my latest book. At the same time, I’m deliberately growing my digital footprint (**#PersonalBranding** that’s #purposedriven). For weeks, progress felt slow, until one seemingly ordinary video crossed **100,000 views overnight**. See [THE LINK HERE](https://www.tiktok.com/@profberyl/video/7593116914361158930).
 
 That is how **#Consistency** works. Quiet. Unimpressive. Then undeniable.
 
@@ -68,5 +68,3 @@ Stay **consistent** with strategic intent (#ExecutionMatters); Package and push 
 Big results are built through small, disciplined decisions repeated daily. 2026 is still young. Build wisely. Lead deliberately.
 
 — **Beryl Ehondor**
-
-![](/blog/mastering-the-3cs-for-entrepreneurial-success-in-2026/view-recent-photos.webp)
