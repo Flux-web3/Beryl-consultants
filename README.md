@@ -87,9 +87,9 @@ Write the article in Markdown here.
       you can stand behind.
 - [ ] **Gallery**: two outreach flyers (2022/2023) show donation bank details; remove them if those appeals have ended.
 - [ ] **Privacy policy**: have it reviewed (e.g. against the Nigeria Data Protection Act 2023).
-- [ ] **Hosting and DNS**: deploy `dist/` to the new host, then point the `beryl-consults.com` domain at it (currently served
-      by WordPress.com). Keep the old site until the new one is verified live.
-- [ ] **Search Console**: after launch, submit `https://beryl-consults.com/sitemap.xml`.
+- [x] **Hosting and DNS**: live on Vercel. `www.beryl-consults.com` is the primary domain; the bare domain redirects to it
+      (308). The site URL in `astro.config.mjs` and `src/data/site.ts` must stay on the `www` address to match.
+- [ ] **Search Console**: submit `https://www.beryl-consults.com/sitemap.xml`.
 
 ## Deployment
 
