@@ -8,6 +8,7 @@ description: >-
   your value.
 date: 2026-12-08
 permalink: /2026/12/08/the-interview-is-not-free-consultation/
+image: /blog/interview room.jpeg
 draft: false
 ---
 # The Interview Is Not a Free Consultancy Session: How to Protect Your Ideas and Position Your Value
