@@ -32,7 +32,7 @@ const shareUrl = new URL(post.data.permalink, site.url).href;
         <nav aria-label="Breadcrumb">
           <ol class="breadcrumb" role="list">
             <li><a href="/">Home</a></li>
-            <li><Icon name="chevron-right" size={14} /><a href="/blog/">Insights</a></li>
+            <li><Icon name="chevron-right" size={14} /><a href="/blog/">Blog</a></li>
           </ol>
         </nav>
         {categories.length > 0 && <p class="row">{categories.map((c) => <span class="tag">{c}</span>)}</p>}

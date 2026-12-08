@@ -17,14 +17,14 @@ const [first, ...rest] = page.data;
 const pageHref = (n: number) => (n === 1 ? '/blog/' : `/blog/${n}/`);
 ---
 <BaseLayout
-  title={isFirst ? 'Insights' : `Insights, page ${page.currentPage}`}
+  title={isFirst ? 'Blog' : `Blog, page ${page.currentPage}`}
   description="Articles on communication, leadership, workplace culture, personal branding and career growth from Beryl Consults."
 >
   <PageHeader
-    eyebrow="Insights"
+    eyebrow="Blog"
     title="Great content lives here"
     lead="Practical thinking on communication, leadership, workplace culture, personal branding and career growth."
-    crumbs={isFirst ? [{ label: 'Insights' }] : [{ label: 'Insights', href: '/blog/' }, { label: `Page ${page.currentPage}` }]}
+    crumbs={isFirst ? [{ label: 'Blog' }] : [{ label: 'Blog', href: '/blog/' }, { label: `Page ${page.currentPage}` }]}
   >
     <a href="/rss.xml" class="text-link"><Icon name="rss" size={16} /> Subscribe via RSS</a>
   </PageHeader>

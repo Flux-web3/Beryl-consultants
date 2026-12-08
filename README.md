@@ -28,7 +28,7 @@ Requires Node 20+.
 | Services | `/services/` | 4 service lines, basic/premium packages |
 | Service detail ×4 | `/services/<slug>/` | Overview, offerings, outcomes, related testimonials |
 | Our team | `/team/` | Founder profile + team |
-| Insights | `/blog/`, `/blog/2/`, … | Articles, 12 per page (newest first, latest featured) |
+| Blog | `/blog/`, `/blog/2/`, … | Articles, 12 per page (newest first, latest featured) |
 | Article ×30 | `/YYYY/MM/DD/<slug>/` | **Same URLs as the old WordPress posts** |
 | Gallery | `/gallery/` | Filterable gallery with lightbox |
 | Contact | `/contact/` | WhatsApp / email form, details, FAQ |
@@ -67,7 +67,7 @@ to their new equivalents.
 The repository includes a `.pages.yml` for [Pages CMS](https://pagescms.org), a free, browser-based editor.
 
 1. Go to <https://app.pagescms.org> and sign in with the GitHub account that has access to this repository.
-2. Open **Flux-web3/Beryl-consults** (branch `main`) and choose **Insights (blog)**.
+2. Open **Flux-web3/Beryl-consults** (branch `main`) and choose **Blog posts**.
 3. Click **Add an entry**, fill in the title, summary, publish date (YYYY-MM-DD), web address
    (`/YYYY/MM/DD/short-title/`), optional cover image and the article, then **Save**.
 4. Saving commits to `main`; Vercel rebuilds and publishes the site in about a minute.

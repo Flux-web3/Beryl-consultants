@@ -8,7 +8,7 @@ media:
 
 content:
   - name: blog
-    label: Insights (blog)
+    label: Blog posts
     type: collection
     path: src/content/blog
     filename: "{primary}.md"
@@ -49,7 +49,7 @@ content:
       - name: image
         label: Cover image
         type: image
-        description: Optional. Landscape images around 1200 px wide work best.
+        description: Optional. Shown at the top of the post and on the blog page. Landscape images around 1200 px wide work best.
       - name: categories
         label: Categories
         type: select
@@ -71,3 +71,4 @@ content:
       - name: body
         label: Article
         type: rich-text
+        description: Start with the first paragraph; the title is shown automatically. Use Heading 2 and Heading 3 for sections. To add a picture, put the cursor on an empty line and use the image button; it is shown full width with an optional caption.

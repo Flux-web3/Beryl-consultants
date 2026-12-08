@@ -15,7 +15,8 @@ const blog = defineCollection({
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
     permalink: z.string().regex(/^\/\d{4}\/\d{2}\/\d{2}\/[^/]+\/$/),
-    image: z.string().optional(),
+    // Pages CMS keeps uploaded file names as-is, so encode spaces once here.
+    image: z.string().optional().transform((v) => v?.trim().replace(/ /g, '%20')),
     categories: z.array(z.string()).default([]),
     source: z.string().optional(),
     draft: z.boolean().default(false),

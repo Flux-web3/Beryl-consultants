@@ -21,7 +21,7 @@ export const GET: APIRoute = async () => {
   const body = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>${esc(site.name)} Insights</title>
+    <title>${esc(site.name)} Blog</title>
     <link>${site.url}/blog/</link>
     <description>${esc(site.description)}</description>
     <language>en</language>

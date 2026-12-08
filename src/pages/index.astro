@@ -97,16 +97,16 @@ const featured = [testimonials[0], testimonials[2], testimonials[1]];
   <!-- Founder -->
   <FounderSpotlight />
 
-  <!-- Latest insights -->
+  <!-- Latest blog posts -->
   {latest.length > 0 && (
     <section class="section section--alt" aria-labelledby="blog-title">
       <div class="container">
         <div class="section-head section-head--split">
           <div class="stack">
-            <span class="eyebrow">Insights</span>
+            <span class="eyebrow">From the blog</span>
             <h2 id="blog-title" class="h2">Great content lives here</h2>
           </div>
-          <a href="/blog/" class="btn btn--ghost">All articles <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
+          <a href="/blog/" class="btn btn--ghost">All blog posts <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
         </div>
         <div class="grid grid--3">
           {latest.map((p) => <PostCard post={p} />)}

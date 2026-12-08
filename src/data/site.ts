@@ -131,7 +131,7 @@ export const testimonials: Testimonial[] = [
 
 export type TeamMember = {
   name: string;
-  /** Letters shown after the name on the team page and founder blocks, e.g. 'PhD, SCMP'. */
+  /** Letters shown after the name on the team page, e.g. 'PhD, SCMP'. */
   postNominals?: string;
   /** Position line shown above the name on the team page. */
   title?: string;
@@ -222,7 +222,7 @@ export const primaryNav: NavItem[] = [
   { label: 'About', href: '/about/', icon: 'info' },
   { label: 'Services', href: '/services/', icon: 'layers' },
   { label: 'Our team', href: '/team/', icon: 'users' },
-  { label: 'Insights', href: '/blog/', icon: 'pen' },
+  { label: 'Blog', href: '/blog/', icon: 'pen' },
   { label: 'Gallery', href: '/gallery/', icon: 'image' },
   { label: 'Contact', href: '/contact/', icon: 'mail' },
 ];
