@@ -15,7 +15,7 @@ export const site = {
   closingLine: 'Let’s Build Culture. Shape Communication. Capture Legacy.',
   description:
     'Beryl Consults helps leaders communicate clearly, lead confidently and build thriving cultures through strategic communication, training and legacy writing.',
-  url: 'https://beryl-consults.com',
+  url: 'https://www.beryl-consults.com',
   credentials: ['Registered with CAC', 'Member of IABC'],
 
   contact: {

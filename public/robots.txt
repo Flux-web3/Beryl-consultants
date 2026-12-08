@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://beryl-consults.com/sitemap.xml
+Sitemap: https://www.beryl-consults.com/sitemap.xml
