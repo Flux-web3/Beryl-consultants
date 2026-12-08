@@ -14,7 +14,7 @@ export const site = {
   motto: 'We Train. We Write. We Coach. We Transform.',
   closingLine: 'Let’s Build Culture. Shape Communication. Capture Legacy.',
   description:
-    'Beryl Consults helps business leaders and organisations communicate clearly, lead confidently and build internal cultures that thrive — through strategic communication, bespoke training and legacy writing.',
+    'Beryl Consults helps leaders communicate clearly, lead confidently and build thriving cultures through strategic communication, training and legacy writing.',
   url: 'https://beryl-consults.com',
   credentials: ['Registered with CAC', 'Member of IABC'],
 
@@ -23,7 +23,7 @@ export const site = {
     phone: '+234 803 350 6767',
     whatsapp: '2348033506767', // digits only, with country code
     address: ['Lagos 105151', 'Nigeria'],
-    hours: 'Monday – Friday, 9:00 am – 5:00 pm',
+    hours: 'Monday – Friday, 9:00\u00a0am – 5:00\u00a0pm',
     hoursNote: 'Closed Saturday & Sunday',
     responseTime: 'WhatsApp or email — your choice. We respond within one business day.',
   },
@@ -35,7 +35,7 @@ export const site = {
     facebook: '',
   },
 
-  /** Online store for Beryl Consults branded tees. Hidden when empty. */
+  /** Online bookstore (Selar) for Beryl Consults books. Hidden when empty. */
   shopUrl: 'https://selar.com/m/berylconsults',
 
   /**

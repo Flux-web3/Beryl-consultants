@@ -1,6 +1,6 @@
 ---
 title: "Teammate Troubles: What to do when your team mate drops the ball"
-description: "I’m project managing a real estate academy for a premium client. As part of the curriculum, the graduate interns were split into groups for a property valuation task, which had a deadline. One grou…"
+description: "I’m project managing a real estate academy for a premium client. As part of the curriculum, the graduate interns were split into groups for a property…"
 date: 2023-10-21T18:47:42+00:00
 updated: 2023-10-21T19:11:14+00:00
 permalink: "/2023/10/21/teammate-troubles-what-to-do-when-your-team-mate-drops-the-ball/"
@@ -9,8 +9,6 @@ categories: ["Professional Updates"]
 source: "https://beryl-consults.com/2023/10/21/teammate-troubles-what-to-do-when-your-team-mate-drops-the-ball/"
 ---
 I’m project managing a real estate academy for a premium client. As part of the curriculum, the graduate interns were split into groups for a property valuation task, which had a deadline. One group missed the deadline because their team mate did not submit. They had done the task, their team lead was to collate and submit…but that didn’t happen. While I empathize, this outcome has implications for the entire team. Someone dropped the ball, and the whole team will take the hit.
-
-![](/blog/teammate-troubles-what-to-do-when-your-team-mate-drops-the-ball/pexels-photo-6632531.webp)
 
 Problem solving starts with effective communication- intrapersonal and interpersonal
 
@@ -24,9 +22,9 @@ When a #teammate drops the ball or fails to deliver on their responsibilities, i
 
 4\. **Offer support and solutions:** Instead of dwelling on the mistake, focus on finding solutions. Ask your teammate if they need any support or assistance to rectify the situation. Brainstorm together to develop a plan to address the issue and get back on track.
 
-5**. Hold them accountable:** While it’s important to offer support, it’s also essential to hold your teammate accountable for their actions. Clearly communicate the expectations moving forward and the consequences of not meeting them. Encourage them to take ownership of their mistake and work towards resolving it.
+5\. **Hold them accountable:** While it’s important to offer support, it’s also essential to hold your teammate accountable for their actions. Clearly communicate the expectations moving forward and the consequences of not meeting them. Encourage them to take ownership of their mistake and work towards resolving it.
 
-6**. Evaluate and learn:** After the immediate issue has been resolved, take time as a team to evaluate what happened and identify any lessons that can be learned from the experience. Use it as an opportunity for growth and improvement, both individually and collectively.
+6\. **Evaluate and learn:** After the immediate issue has been resolved, take time as a team to evaluate what happened and identify any lessons that can be learned from the experience. Use it as an opportunity for growth and improvement, both individually and collectively.
 
 7\. **Foster a culture of learning**: Encourage a culture of open communication, continuous improvement, and learning from mistakes within your team. By creating an environment where team members feel safe to admit their mistakes, ask for help, and learn from each other, you can minimize the chances of similar issues occurring in the future.
 

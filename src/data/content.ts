@@ -1,15 +1,7 @@
 /**
- * Shared copy: pillars, approach, sectors, FAQs.
+ * Shared copy: approach, sectors, FAQs.
  * Derived from the previous beryl-consults.com website.
  */
-
-/** “We Train. We Write. We Coach. We Transform.” */
-export const pillars = [
-  { title: 'We Train', icon: 'graduation', text: 'Corporate academies, workshops and team training that build lasting capability.' },
-  { title: 'We Write', icon: 'pen', text: 'Speeches, thought leadership, legacy books and content with clarity and flair.' },
-  { title: 'We Coach', icon: 'compass', text: 'Guidance for leaders, entrepreneurs and scholars at critical moments.' },
-  { title: 'We Transform', icon: 'sparkles', text: 'Communication cultures where people align, engage and thrive.' },
-];
 
 /** Dr. Beryl’s signature approach: storytelling, strategy and systems. */
 export const approach = [

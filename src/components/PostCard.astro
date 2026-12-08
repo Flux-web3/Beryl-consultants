@@ -7,17 +7,19 @@ const { title, description, date, image, categories } = post.data;
 ---
 <article class:list={['post-card', { 'post-card--featured': featured }]} data-reveal>
   <div class="post-card__media">
-    {image ? <img src={image} alt="" loading="lazy" decoding="async" /> : <div class="post-card__placeholder" aria-hidden="true"><Icon name="pen" size={32} /></div>}
+    {image
+      ? <img src={image} alt="" loading={featured ? 'eager' : 'lazy'} decoding="async" />
+      : <div class="post-card__placeholder" aria-hidden="true"><span class="logo__img"></span></div>}
   </div>
   <div class="post-card__body">
+    {categories[0] && <span class="tag">{categories[0]}</span>}
+    <h3 class="post-card__title"><a href={post.data.permalink}>{title}</a></h3>
+    {featured && <p class="post-card__excerpt">{description}</p>}
     <p class="post-card__meta">
-      {categories[0] && <span class="tag">{categories[0]}</span>}
       <time datetime={date.toISOString()}>{formatDate(date)}</time>
       <span aria-hidden="true">·</span>
       <span>{readingTime(post.body)} min read</span>
+      <Icon name="arrow-right" size={16} class="post-card__arrow" />
     </p>
-    <h3 class="post-card__title"><a href={post.data.permalink}>{title}</a></h3>
-    {featured && <p class="post-card__excerpt">{description}</p>}
-    <span class="card__more" aria-hidden="true">Read article <Icon name="arrow-right" size={16} /></span>
   </div>
 </article>

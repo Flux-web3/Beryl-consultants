@@ -1,6 +1,6 @@
 ---
 title: "Overcome Writers Block with Easy Steps"
-description: "Writers block is normal & only a temporary phase Writer’s block is a phenomenon where a writer experiences a temporary inability to produce new work. It’s a condition where a #write…"
+description: "Writers block is normal & only a temporary phase Writer’s block is a phenomenon where a writer experiences a temporary inability to produce new work. It’s a…"
 date: 2023-03-16T10:36:53+00:00
 updated: 2023-03-18T13:39:53+00:00
 permalink: "/2023/03/16/overcome-writers-block-with-easy-steps/"
@@ -8,7 +8,6 @@ image: "/blog/overcome-writers-block-with-easy-steps/pexels-photo-7877111.webp"
 categories: ["Professional Updates"]
 source: "https://beryl-consults.com/2023/03/16/overcome-writers-block-with-easy-steps/"
 ---
-![](/blog/overcome-writers-block-with-easy-steps/pexels-photo-7877111.webp)
 
 Writers block is normal & only a temporary phase
 

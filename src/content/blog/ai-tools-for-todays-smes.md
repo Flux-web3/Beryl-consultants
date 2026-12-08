@@ -1,6 +1,6 @@
 ---
 title: "AI Tools for today’s SME’s"
-description: "In today’s fast-paced business environment, small and medium-sized enterprises (#SMEs) are finding it increasingly difficult to keep up with the competition. One of the ways they can level th…"
+description: "In today’s fast-paced business environment, small and medium-sized enterprises (#SMEs) are finding it increasingly difficult to keep up with the…"
 date: 2023-03-24T01:25:42+00:00
 updated: 2023-03-24T01:28:34+00:00
 permalink: "/2023/03/24/ai-tools-for-todays-smes/"
@@ -9,8 +9,6 @@ categories: ["Professional Updates"]
 source: "https://beryl-consults.com/2023/03/24/ai-tools-for-todays-smes/"
 ---
 In today’s fast-paced business environment, small and medium-sized enterprises (#SMEs) are finding it increasingly difficult to keep up with the competition. One of the ways they can level the playing field is by leveraging artificial intelligence (AI) tools to streamline their operations, improve decision-making, and enhance customer engagement.
-
-![](/blog/ai-tools-for-todays-smes/pexels-photo-8439085.webp)
 
 AI can be your partner in progress, projects & profit.
 

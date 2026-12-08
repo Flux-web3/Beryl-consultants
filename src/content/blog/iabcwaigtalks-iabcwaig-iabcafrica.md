@@ -1,13 +1,13 @@
 ---
 title: "#IABCWAIGtalks #IABCWAIG #IABCAfrica"
-description: "Professional #associations can change your life, have you experienced a good one? In 2012, after 5 years of active real estate practice, I made a #CareerTransition, from being an estate surveyor an…"
+description: "Professional #associations can change your life, have you experienced a good one? In 2012, after 5 years of active real estate practice, I made a…"
 date: 2022-10-19T12:03:29+00:00
 updated: 2022-10-19T13:33:43+00:00
 permalink: "/2022/10/19/iabcwaigtalks-iabcwaig-iabcafrica/"
 categories: ["Professional Updates"]
 source: "https://beryl-consults.com/2022/10/19/iabcwaigtalks-iabcwaig-iabcafrica/"
 ---
-# Professional #associations can change your life, have you experienced a good one?
+## Professional #associations can change your life, have you experienced a good one?
 
 In 2012, after 5 years of active real estate practice, I made a #CareerTransition, from being an estate surveyor and valuer, to a teacher and communications guru. Real estate was promising, but I simply loved to teach people and write a lot. #Teaching and #writing gave me deep joy, so I went all out to get trained. The journey to fulfilment has been long and arduous but fulfilling. 
 
@@ -30,6 +30,6 @@ Click to register – [https://lnkd.in/dwDTW5tg](https://lnkd.in/dwDTW5tg)
 The IABC webinar is open to every professional, business leader & executive on LinkedIn and it is FREE!   
 See you there!
 
-# webinar #business #community #career #growth #people #realestate #health #networking #networking #webinar #communication #change #collaboration #linkedin #event #strategy #leaders #economy #power #leader #writing #africa #communications #careeropportunities #nigeria #berylconsults #beryl-consults
+\#webinar #business #community #career #growth #people #realestate #health #networking #networking #webinar #communication #change #collaboration #linkedin #event #strategy #leaders #economy #power #leader #writing #africa #communications #careeropportunities #nigeria #berylconsults #beryl-consults
 
-# publicrelations #media
+\#publicrelations #media

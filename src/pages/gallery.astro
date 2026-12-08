@@ -28,8 +28,8 @@ import { gallery, galleryCategories } from '../data/gallery';
         {gallery.map((g, i) => (
           <li class="gallery__item" data-category={g.category}>
             <button type="button" class="gallery__btn" data-index={i} aria-label={`View larger: ${g.alt}`}>
-              <img src={g.src} alt={g.alt} width={g.width} height={g.height} loading={i < 6 ? 'eager' : 'lazy'} decoding="async" />
-              <span class="gallery__cap">{g.alt}</span>
+              <img src={g.src} alt="" data-alt={g.alt} width={g.width} height={g.height} loading={i < 6 ? 'eager' : 'lazy'} decoding="async" />
+              <span class="gallery__cap" aria-hidden="true">{g.alt}</span>
             </button>
           </li>
         ))}
@@ -70,8 +70,8 @@ import { gallery, galleryCategories } from '../data/gallery';
       current = (i + vis.length) % vis.length;
       const source = vis[current].querySelector('img')!;
       img.src = source.src;
-      img.alt = source.alt;
-      cap.textContent = `${source.alt} (${current + 1} / ${vis.length})`;
+      img.alt = source.dataset.alt ?? '';
+      cap.textContent = `${source.dataset.alt ?? ''} (${current + 1} / ${vis.length})`;
     };
     items.forEach((it) =>
       it.querySelector('button')!.addEventListener('click', () => {

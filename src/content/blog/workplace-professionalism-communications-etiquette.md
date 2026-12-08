@@ -1,6 +1,6 @@
 ---
 title: "Workplace Professionalism & Communications Etiquette"
-description: "What #etiquettes do you think every organisation should enforce? I just finished conducting a Lunch & Learn training on #Workplace #professionalism and #communication #etiquette with an oil and…"
+description: "What #etiquettes do you think every organisation should enforce? I just finished conducting a Lunch & Learn training on #Workplace #professionalism and…"
 date: 2023-07-21T14:09:16+00:00
 permalink: "/2023/07/21/workplace-professionalism-communications-etiquette/"
 image: "/blog/workplace-professionalism-communications-etiquette/worst-workplace-communication-mistakes.webp"
@@ -10,8 +10,6 @@ source: "https://beryl-consults.com/2023/07/21/workplace-professionalism-communi
 What **#etiquettes** do you think every organisation should enforce?
 
 I just finished conducting a Lunch & Learn training on **#Workplace** **#professionalism** and **#communication** **#etiquette** with an oil and gas firm. Interestingly, the MD and all staff logged on, almost 100 persons. That’s the sign of an organization that wants to grow. I have not sought permission to mention their brand, so I won’t. However, i can share some nuggets here so you too can benefit. 
-
-![](/blog/workplace-professionalism-communications-etiquette/worst-workplace-communication-mistakes.webp)
 
 Even though **#Globalisation**, **#Mobility**, **#Millenials** , **#Changing** **#Demographics**, **#New** **#Behaviours**, and  **#Technology** are constantly reshaping the workplace, adapting **#good** **#ETIQUETTE** can be the glue that keeps it all together.
 

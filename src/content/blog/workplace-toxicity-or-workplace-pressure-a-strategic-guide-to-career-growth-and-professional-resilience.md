@@ -1,13 +1,13 @@
 ---
 title: "Workplace Toxicity or Workplace Pressure? A Strategic Guide to Career Growth and Professional Resilience"
-description: "“Ma, I am tired. This place is toxic. I haven’t felt happy going to the office in months. I don’t want to work there anymore. The pressure is too much… and for what?” I receive calls like this freq…"
+description: "“Ma, I am tired. This place is toxic. I haven’t felt happy going to the office in months. I don’t want to work there anymore. The pressure is too much… and…"
 date: 2026-02-19T13:37:11+00:00
 updated: 2026-02-19T13:38:49+00:00
 permalink: "/2026/02/19/workplace-toxicity-or-workplace-pressure-a-strategic-guide-to-career-growth-and-professional-resilience/"
 categories: ["Professional Updates"]
 source: "https://beryl-consults.com/2026/02/19/workplace-toxicity-or-workplace-pressure-a-strategic-guide-to-career-growth-and-professional-resilience/"
 ---
-##### “Ma, I am tired. This place is toxic. I haven’t felt happy going to the office in months. I don’t want to work there anymore. The pressure is too much… and for what?”
+> “Ma, I am tired. This place is toxic. I haven’t felt happy going to the office in months. I don’t want to work there anymore. The pressure is too much… and for what?”
 
 I receive calls like this frequently, especially from young professionals navigating early **career growth**, workplace stress, and questions about purpose.
 
@@ -104,7 +104,7 @@ Today’s workforce prioritises psychological safety, transparency, and meaningf
 
 Strong workplace culture reduces burnout, improves employee engagement, and strengthens long-term performance outcomes.
 
-#### As I reflected on these conversations, this passage came to mind, and it’s for both parties:
+### As I reflected on these conversations, this passage came to mind, and it’s for both parties:
 
 **2 Peter 1:5–7 (KJV)**  
 “Giving all diligence, add to your faith virtue; and to virtue knowledge;  

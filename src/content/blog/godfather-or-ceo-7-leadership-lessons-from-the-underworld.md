@@ -1,6 +1,6 @@
 ---
 title: "Godfather or CEO? 7 Leadership Lessons from the Underworld"
-description: "I’ve always been drawn to leaders, not just the titles they hold, but the psychology behind their actions. Why do people follow some leaders and resist others? Why do individuals behave differently…"
+description: "I’ve always been drawn to leaders, not just the titles they hold, but the psychology behind their actions. Why do people follow some leaders and resist…"
 date: 2025-10-09T15:58:29+00:00
 permalink: "/2025/10/09/godfather-or-ceo-7-leadership-lessons-from-the-underworld/"
 image: "/blog/godfather-or-ceo-7-leadership-lessons-from-the-underworld/godfather.webp"
@@ -8,8 +8,6 @@ categories: ["Professional Updates"]
 source: "https://beryl-consults.com/2025/10/09/godfather-or-ceo-7-leadership-lessons-from-the-underworld/"
 ---
 I’ve always been drawn to leaders, not just the titles they hold, but the psychology behind their actions. Why do people follow some leaders and resist others? Why do individuals behave differently when placed in positions of power? These questions fascinate me. This article is a peek into my musings on leadership. It explores the behaviors, the dynamics, and the surprising parallels between worlds you might not expect.
-
-![](/blog/godfather-or-ceo-7-leadership-lessons-from-the-underworld/godfather.webp)
 
 When most people think of leadership, two images surface. One is the polished CEO in a glass corner office. The other is Don Vito Corleone, sitting quietly in a dimly lit room. He whispers decisions that shape empires. One operates within the law, the other far outside it. But strip away the legality and morality, and you’ll find lessons every modern executive could learn from the Godfather.
 

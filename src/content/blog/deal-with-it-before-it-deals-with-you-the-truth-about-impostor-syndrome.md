@@ -1,6 +1,6 @@
 ---
 title: "Deal With It Before It Deals With You: The Truth About Impostor Syndrome"
-description: "You’ve landed the role. Closed the deal. Got the invite. Everyone says you’re doing great — but deep down, a small voice whispers, “You don’t belong here.” That’s impostor syndrome talking, an…"
+description: "You’ve landed the role. Closed the deal. Got the invite. Everyone says you’re doing great — but deep down, a small voice whispers, “You don’t belong here.”…"
 date: 2025-10-09T21:17:16+00:00
 updated: 2025-10-09T21:26:25+00:00
 permalink: "/2025/10/09/deal-with-it-before-it-deals-with-you-the-truth-about-impostor-syndrome/"
@@ -20,16 +20,14 @@ I will tell you the hard truth: **if you don’t deal with impostor syndrome, it
 
 It will drain your confidence before big opportunities. It will make you overthink every decision, rewrite every email, and shrink from rooms you *deserve* to be in. It will make you chase perfection instead of progress — and eventually, it will rob you of joy.
 
-![Dealing with Impostor Syndrome](/blog/deal-with-it-before-it-deals-with-you-the-truth-about-impostor-syndrome/impostor-syndrome.webp)
-
 But here’s the good news: impostor syndrome thrives in silence. The moment you name it, you weaken it.
 
 So start here:
 
-1.  **Acknowledge the voice — but don’t obey it.**Self-doubt is a feeling, not a fact. You can feel unqualified and still be called to lead.
-2.  **Track your wins.**Keep a “proof file” — screenshots, compliments, results — anything that reminds you you’re not lucky, you’re *growing.*
-3.  **Surround yourself with truth-tellers.**Community keeps you grounded. Find mentors, peers, and friends who remind you who you are when your confidence wavers.
-4.  **Keep learning.**Confidence doesn’t come from knowing everything — it comes from knowing you can learn *anything.*
+1.  **Acknowledge the voice — but don’t obey it.** Self-doubt is a feeling, not a fact. You can feel unqualified and still be called to lead.
+2.  **Track your wins.** Keep a “proof file” — screenshots, compliments, results — anything that reminds you you’re not lucky, you’re *growing.*
+3.  **Surround yourself with truth-tellers.** Community keeps you grounded. Find mentors, peers, and friends who remind you who you are when your confidence wavers.
+4.  **Keep learning.** Confidence doesn’t come from knowing everything — it comes from knowing you can learn *anything.*
 
 Remember: even the most successful people feel like impostors sometimes. The difference is, they show up anyway. You belong in the rooms your purpose leads you to. You’ve worked for it, prayed for it, prepared for it.
 

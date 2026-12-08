@@ -64,7 +64,7 @@ const proof = testimonials.filter((t) => t.services?.includes(service.slug)).sli
         </div>
         <div class="aside-card aside-card--brand">
           <h2>Discuss your project</h2>
-          <p class="muted" style="font-size:.92rem">A short discovery call is the fastest way to see how we can help.</p>
+          <p class="aside-card__text">A short discovery call is the fastest way to see how we can help.</p>
           <a href={whatsappUrl(`Hello Beryl Consults, I would like to discuss ${service.title}.`)} class="btn btn--primary btn--block" target="_blank" rel="noopener noreferrer"><Icon name="whatsapp" size={17} /> Chat on WhatsApp</a>
           <a href={`/contact/?service=${service.slug}`} class="btn btn--block">Send an enquiry</a>
         </div>

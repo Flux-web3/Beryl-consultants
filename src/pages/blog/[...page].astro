@@ -1,0 +1,61 @@
+---
+import type { GetStaticPaths, Page } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import PostCard from '../../components/PostCard.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import Icon from '../../components/Icon.astro';
+import { getPosts, POSTS_PER_PAGE, type Post } from '../../lib/posts';
+
+export const getStaticPaths = (async ({ paginate }) => {
+  return paginate(await getPosts(), { pageSize: POSTS_PER_PAGE });
+}) satisfies GetStaticPaths;
+
+const { page } = Astro.props as { page: Page<Post> };
+const isFirst = page.currentPage === 1;
+const [first, ...rest] = page.data;
+const pageHref = (n: number) => (n === 1 ? '/blog/' : `/blog/${n}/`);
+---
+<BaseLayout
+  title={isFirst ? 'Insights' : `Insights — page ${page.currentPage}`}
+  description="Articles on communication, leadership, workplace culture, personal branding and career growth from Beryl Consults."
+>
+  <PageHeader
+    eyebrow="Insights"
+    title="Great content lives here"
+    lead="Practical thinking on communication, leadership, workplace culture, personal branding and career growth."
+    crumbs={isFirst ? [{ label: 'Insights' }] : [{ label: 'Insights', href: '/blog/' }, { label: `Page ${page.currentPage}` }]}
+  >
+    <a href="/rss.xml" class="text-link"><Icon name="rss" size={16} /> Subscribe via RSS</a>
+  </PageHeader>
+
+  <section class="section" aria-labelledby="articles-title">
+    <h2 id="articles-title" class="sr-only">Articles</h2>
+    <div class="container stack stack--xl">
+      {isFirst && first && <PostCard post={first} featured />}
+      <div class="grid grid--3">
+        {(isFirst ? rest : page.data).map((p) => <PostCard post={p} />)}
+      </div>
+
+      {page.lastPage > 1 && (
+        <nav class="pager" aria-label="Article pages">
+          {page.url.prev
+            ? <a class="btn btn--sm" href={pageHref(page.currentPage - 1)} rel="prev"><Icon name="arrow-left" size={16} /> Newer</a>
+            : <span class="btn btn--sm" aria-disabled="true"><Icon name="arrow-left" size={16} /> Newer</span>}
+          <ol class="pager__pages" role="list">
+            {Array.from({ length: page.lastPage }, (_, i) => i + 1).map((n) => (
+              <li>
+                <a href={pageHref(n)} class:list={['pager__num', { 'is-active': n === page.currentPage }]} aria-current={n === page.currentPage ? 'page' : undefined} aria-label={`Page ${n}`}>{n}</a>
+              </li>
+            ))}
+          </ol>
+          {page.url.next
+            ? <a class="btn btn--sm" href={pageHref(page.currentPage + 1)} rel="next">Older <Icon name="arrow-right" size={16} /></a>
+            : <span class="btn btn--sm" aria-disabled="true">Older <Icon name="arrow-right" size={16} /></span>}
+        </nav>
+      )}
+    </div>
+  </section>
+
+  <CtaBand title="Need help telling your story?" text="From thought leadership to legacy books, we help leaders communicate with clarity, purpose and flair." />
+</BaseLayout>

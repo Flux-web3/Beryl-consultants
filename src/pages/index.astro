@@ -2,13 +2,11 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Icon from '../components/Icon.astro';
 import ServiceCard from '../components/ServiceCard.astro';
-import Process from '../components/Process.astro';
 import TestimonialCard from '../components/TestimonialCard.astro';
 import PostCard from '../components/PostCard.astro';
 import CtaBand from '../components/CtaBand.astro';
 import { site, stats, testimonials, clients, team, whatsappUrl } from '../data/site';
 import { services } from '../data/services';
-import { pillars } from '../data/content';
 import { getPosts } from '../lib/posts';
 
 const latest = (await getPosts()).slice(0, 3);
@@ -40,9 +38,6 @@ const featured = [testimonials[0], testimonials[2], testimonials[1]];
         <figure class="hero-media__frame">
           <img src="/images/team/beryl-ehondor.webp" alt="Dr. Beryl Ehondor speaking at a corporate training session" width="712" height="712" fetchpriority="high" />
         </figure>
-        <div class="hero-media__chip hero-media__chip--stat" aria-hidden="true">
-          <strong>150+</strong><span>clients served</span>
-        </div>
         <div class="hero-media__chip hero-media__chip--quote" aria-hidden="true">
           <Icon name="sparkles" size={18} />
           <span>Strategic Communication.<br />Purposeful Leadership.<br />Enduring Legacy.</span>
@@ -51,19 +46,19 @@ const featured = [testimonials[0], testimonials[2], testimonials[1]];
     </div>
   </section>
 
-  <!-- We Train. We Write. We Coach. We Transform. -->
-  <section class="section--tight" aria-labelledby="pillars-title">
+  <!-- Proof: headline figures + clients -->
+  <section class="section--tight" aria-labelledby="proof-title">
     <div class="container">
-      <h2 id="pillars-title" class="sr-only">{site.motto}</h2>
-      <div class="principles" data-reveal>
-        {pillars.map((p) => (
-          <div class="principle">
-            <Icon name={p.icon} size={22} />
-            <h3>{p.title}</h3>
-            <p>{p.text}</p>
-          </div>
+      <h2 id="proof-title" class="sr-only">Our track record</h2>
+      <div class="stats-band" data-reveal>
+        {stats.map((s) => (
+          <div class="stat"><div class="stat__value">{s.value}</div><div class="stat__label">{s.label}</div></div>
         ))}
       </div>
+      <p class="logos__title">Trusted by leaders and institutions including</p>
+      <ul class="logos" role="list">
+        {clients.map((c) => <li>{c.name}</li>)}
+      </ul>
     </div>
   </section>
 
@@ -72,7 +67,7 @@ const featured = [testimonials[0], testimonials[2], testimonials[1]];
     <div class="container">
       <div class="section-head section-head--split">
         <div class="stack">
-          <span class="eyebrow">What we do</span>
+          <span class="eyebrow">{site.motto}</span>
           <h2 id="services-title" class="h2">Communication that builds culture, confidence and legacy</h2>
         </div>
         <a href="/services/" class="btn btn--ghost">All services <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
@@ -80,39 +75,6 @@ const featured = [testimonials[0], testimonials[2], testimonials[1]];
       <div class="grid grid--services">
         {services.map((s, i) => <ServiceCard service={s} index={i} />)}
       </div>
-    </div>
-  </section>
-
-  <!-- Stats -->
-  <section class="section--tight">
-    <div class="container">
-      <div class="stats-band" data-reveal>
-        {stats.map((s) => (
-          <div class="stat"><div class="stat__value">{s.value}</div><div class="stat__label">{s.label}</div></div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <!-- Approach -->
-  <section class="section" aria-labelledby="approach-title">
-    <div class="container">
-      <div class="section-head">
-        <span class="eyebrow">Our approach</span>
-        <h2 id="approach-title" class="h2">Storytelling, strategy and systems</h2>
-        <p class="lead">Our signature approach blends three disciplines — so your communication is memorable, purposeful and built to last. It speaks boardroom, spotlight and street, seamlessly.</p>
-      </div>
-      <Process />
-    </div>
-  </section>
-
-  <!-- Clients -->
-  <section class="section--tight" aria-labelledby="clients-title">
-    <div class="container">
-      <p id="clients-title" class="logos__title">Trusted by leaders and institutions including</p>
-      <ul class="logos" role="list">
-        {clients.map((c) => <li>{c.name}</li>)}
-      </ul>
     </div>
   </section>
 

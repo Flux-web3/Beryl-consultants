@@ -1,6 +1,6 @@
 ---
 title: "Spirituality & Workplaces"
-description: "As we enjoy Easter & even Ramadan, a thought hit me, what is the place of spirituality in workplace and worklife? Is it necessary? Should it be included or excluded from corporate governance an…"
+description: "As we enjoy Easter & even Ramadan, a thought hit me, what is the place of spirituality in workplace and worklife? Is it necessary? Should it be included or…"
 date: 2023-04-10T11:05:45+00:00
 updated: 2023-04-10T19:31:43+00:00
 permalink: "/2023/04/10/spirituality-workplaces/"
@@ -9,8 +9,6 @@ categories: ["Professional Updates"]
 source: "https://beryl-consults.com/2023/04/10/spirituality-workplaces/"
 ---
 As we enjoy Easter & even Ramadan, a thought hit me, what is the place of spirituality in workplace and worklife? Is it necessary? Should it be included or excluded from corporate governance and workplaces? Do we need God at work?
-
-![](/blog/spirituality-workplaces/pexels-photo-3184418.webp)
 
 Without God , man is nothing.
 

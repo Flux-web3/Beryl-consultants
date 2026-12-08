@@ -1,6 +1,6 @@
 ---
 title: "7 Strategic Tips for Those Just Starting Out in Real Estate Practice"
-description: "Starting your journey in real estate can be both exciting and intimidating. The terrain is vast — valuation, agency, investment advisory, facility management, and more. But with the right mindset a…"
+description: "Starting your journey in real estate can be both exciting and intimidating. The terrain is vast — valuation, agency, investment advisory, facility…"
 date: 2025-07-15T14:09:19+00:00
 permalink: "/2025/07/15/7-strategic-tips-for-those-just-starting-out-in-real-estate-practice/"
 image: "/blog/7-strategic-tips-for-those-just-starting-out-in-real-estate-practice/429e3eb6-9522-451f-a082-670597b0a7dd-edited.webp"
@@ -13,24 +13,21 @@ Whether you’re a fresh graduate, intern, or pivoting professional, here are **
 
 * * *
 
-### **1\. Identify and Develop Strong Mentorship Connections**
-
+## 1\. Identify and Develop Strong Mentorship Connections
 Mentorship is one of the fastest ways to bridge the knowledge gap in any profession — and real estate is no exception. Don’t just admire from afar — **identify experienced professionals whose values and competence align with your goals**. Learn how they think, the questions they ask, and the standards they uphold. A good mentor can accelerate your learning curve and save you from costly mistakes.
 
 > 📝 *Tip: Think of mentorship as a long-term partnership, not a one-off favor.*
 
 * * *
 
-### **2\. Learn by Observation: Watch. Listen. Reflect.**
-
+## 2\. Learn by Observation: Watch. Listen. Reflect.
 Before asking for a seat at the table, **spend time observing**. Watch how your mentors move, how they dress, how they present proposals, how they navigate conflicts. Real estate is both science and art — and some lessons can’t be taught in classrooms. They are picked up through **pictures, moving pictures, and lived moments.**
 
 > 🎥 *Record industry events. Watch real estate-related documentaries. Study case studies. Every detail is a clue.*
 
 * * *
 
-### **3\. Don’t Cold-Call — Strategize Your Access**
-
+## 3\. Don’t Cold-Call — Strategize Your Access
 This part takes finesse: don’t just wake up and call someone successful in real estate. That’s often a turnoff. Instead:
 
 -   **Do your research**.
@@ -45,8 +42,7 @@ This part takes finesse: don’t just wake up and call someone successful in rea
 
 * * *
 
-### **4\. Educate Yourself — Always**
-
+## 4\. Educate Yourself — Always
 Real estate is a knowledge-intensive field. You need technical competence, communication skill, legal awareness, ethical insight, and more. That’s why you must **commit to formal and informal education**:
 
 -   Take **Continuing Professional Development (CPD)** courses.
@@ -58,8 +54,7 @@ Real estate is a knowledge-intensive field. You need technical competence, commu
 
 * * *
 
-### **5\. Start as a Generalist — Get Your Hands Dirty**
-
+## 5\. Start as a Generalist — Get Your Hands Dirty
 Many beginners want to dive into luxury sales or big-ticket investments, but don’t skip the process. **Start as a generalist.** Learn:
 
 -   How to measure a property accurately.
@@ -73,24 +68,21 @@ This is the **technical core** of the business. Once you master it, you earn cre
 
 * * *
 
-### **6\. Transition into Specialisation**
-
+## 6\. Transition into Specialisation
 After some years of exploration, begin to **narrow your focus**. Specialisation increases your value in the market. Whether it’s property valuation, industrial agency, proptech, retail leasing, or investment analysis — **build expertise**. The specialist earns more and is in higher demand.
 
 > 🎯 *Generalists explore. Specialists dominate.*
 
 * * *
 
-### **7\. Integrity is the Ultimate Strategy**
-
+## 7\. Integrity is the Ultimate Strategy
 This isn’t talked about enough: **reputation is everything**. The real estate industry thrives on trust, referrals, and long-term relationships. Be honest. Show up when you say you will. Deliver on your promises. Keep learning. Be humble enough to ask questions. Do good work — and let your character be your calling card.
 
 > 💡 *The best brand is a good name.*
 
 * * *
 
-### **Final Thoughts**
-
+## Final Thoughts
 Real estate is a dynamic, rewarding profession — but it’s also one that requires grit, patience, and constant development. If you’re just starting out, remember this: **your growth won’t be accidental**. It will be the result of **intentional exposure**, **disciplined learning**, and **strategic relationships**.
 
 And as you rise, don’t forget to **reach back and lift others**. That’s how we build a legacy that lasts.
@@ -104,5 +96,3 @@ Follow me here or reach out via **Beryl Consults** — we’re here to guide, me
 #RealEstate #Mentorship #CareerDevelopment #BerylConsults #RealEstateTips #CPD #ProfessionalGrowth #YoungSurveyors #EstateManagement #RealEstateNigeria #PhDLife #IntegrityInPractice
 
 * * *
-
-![](/blog/7-strategic-tips-for-those-just-starting-out-in-real-estate-practice/429e3eb6-9522-451f-a082-670597b0a7dd-edited.webp)

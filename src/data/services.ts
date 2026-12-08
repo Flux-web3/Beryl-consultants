@@ -108,13 +108,6 @@ export const differentiators = [
   'Personalised, executive-level service backed by systems thinking',
 ];
 
-/** “What You’ll Benefit” — from the previous website. */
-export const benefits = [
-  { title: 'Quality service & content', icon: 'sparkles', text: 'Thoughtful, polished work delivered by experienced professionals.' },
-  { title: 'Value for time & money', icon: 'clock', text: 'Focused engagements scoped to your needs and timeline.' },
-  { title: 'Fulfilled goals & objectives', icon: 'target', text: 'Work measured by the outcomes you set out to achieve.' },
-];
-
 export const packages = [
   {
     title: 'Basic',
