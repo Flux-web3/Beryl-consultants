@@ -42,7 +42,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? site.url).href;
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="alternate" type="application/rss+xml" title={`${site.name} Insights`} href="/rss.xml" />
+    <link rel="alternate" type="application/rss+xml" title={`${site.name} Blog`} href="/rss.xml" />
     <!-- Apply saved theme + sidebar state before first paint (prevents flash). -->
     <script is:inline>
       (function () {

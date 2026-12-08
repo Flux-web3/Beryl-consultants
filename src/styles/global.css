@@ -726,6 +726,9 @@ main { flex: 1; }
 .article-body h2 { font-size: 1.7rem; }
 .article-body h3 { font-size: 1.35rem; }
 .article-body img { border-radius: var(--r-lg); margin: .5rem auto; height: auto; }
+.article-figure { display: grid; gap: .6rem; margin: .75rem 0; }
+.article-figure img { width: 100%; margin: 0; background: var(--surface-2); }
+.article-figure figcaption { font-size: .88rem; line-height: 1.5; color: var(--text-3); text-align: center; }
 .article-body ul, .article-body ol { padding-left: 1.3rem; display: grid; gap: .5rem; }
 .article-body li > p { margin: 0; }
 .article-body blockquote { margin: 0; padding: .3rem 0 .3rem 1.25rem; border-left: 3px solid var(--accent); font-style: italic; color: var(--text-2); }

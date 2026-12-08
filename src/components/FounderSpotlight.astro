@@ -19,7 +19,7 @@ const founder = team[0];
     </div>
     <div class="stack stack--lg">
       <span class="eyebrow">Meet the founder</span>
-      <h2 id="founder-title" class="h2">{founder.name}{founder.postNominals && <span class="post-nominals">, {founder.postNominals}</span>}</h2>
+      <h2 id="founder-title" class="h2">{founder.name}</h2>
       {founder.summary && <p class="lead">{founder.summary}</p>}
       <ul class="credential-list" role="list">
         {founder.credentials?.slice(0, 4).map((c) => <li><Icon name="check" size={15} />{c}</li>)}
