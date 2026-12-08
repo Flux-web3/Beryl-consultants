@@ -1,0 +1,34 @@
+---
+/** Founder summary block, shared by the home and About pages. Full profile lives on /team/. */
+import Icon from './Icon.astro';
+import { team } from '../data/site';
+
+interface Props {
+  /** Classes for the wrapping section, e.g. 'section section--alt'. */
+  sectionClass?: string;
+  ctaHref?: string;
+  ctaLabel?: string;
+}
+const { sectionClass = 'section', ctaHref = '/team/', ctaLabel = 'Meet our team' } = Astro.props;
+const founder = team[0];
+---
+<section class={sectionClass} aria-labelledby="founder-title">
+  <div class="container split">
+    <div class="founder-photo" data-reveal>
+      <img src="/images/team/beryl-ehondor-portrait.webp" alt={`Portrait of ${founder.name}`} loading="lazy" />
+    </div>
+    <div class="stack stack--lg">
+      <span class="eyebrow">Meet the founder</span>
+      <h2 id="founder-title" class="h2">{founder.name}{founder.postNominals && <span class="post-nominals">, {founder.postNominals}</span>}</h2>
+      {founder.summary && <p class="lead">{founder.summary}</p>}
+      <ul class="credential-list" role="list">
+        {founder.credentials?.slice(0, 4).map((c) => <li><Icon name="check" size={15} />{c}</li>)}
+      </ul>
+      {founder.quote && <blockquote class="pull-quote">“{founder.quote}”</blockquote>}
+      <div class="row">
+        <a href={ctaHref} class="btn btn--primary">{ctaLabel} <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
+        {founder.linkedin && <a href={founder.linkedin} class="btn" target="_blank" rel="noopener noreferrer"><Icon name="linkedin" size={17} /> LinkedIn</a>}
+      </div>
+    </div>
+  </div>
+</section>

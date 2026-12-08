@@ -5,6 +5,7 @@ import Icon from '../components/Icon.astro';
 import Process from '../components/Process.astro';
 import TestimonialCard from '../components/TestimonialCard.astro';
 import CtaBand from '../components/CtaBand.astro';
+import FounderSpotlight from '../components/FounderSpotlight.astro';
 import { site, stats, testimonials, clients } from '../data/site';
 import { differentiators } from '../data/services';
 import { sectors } from '../data/content';
@@ -46,8 +47,11 @@ import { sectors } from '../data/content';
     </div>
   </section>
 
+  <!-- Founder -->
+  <FounderSpotlight sectionClass="section section--alt" ctaLabel="Read her full profile" />
+
   <!-- Approach -->
-  <section class="section section--alt" aria-labelledby="approach-title">
+  <section class="section" aria-labelledby="approach-title">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Our approach</span>
@@ -59,7 +63,7 @@ import { sectors } from '../data/content';
   </section>
 
   <!-- Why us + who we work with -->
-  <section class="section" aria-labelledby="why-title">
+  <section class="section section--alt" aria-labelledby="why-title">
     <div class="container split split--top">
       <div class="stack stack--lg">
         <span class="eyebrow">Why Beryl Consults</span>
@@ -84,7 +88,7 @@ import { sectors } from '../data/content';
   </section>
 
   <!-- Testimonials -->
-  <section class="section section--alt" id="testimonials" aria-labelledby="t-title">
+  <section class="section" id="testimonials" aria-labelledby="t-title">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">Success stories</span>
