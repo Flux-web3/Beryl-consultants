@@ -131,11 +131,13 @@ export const testimonials: Testimonial[] = [
 
 export type TeamMember = {
   name: string;
-  /** Letters shown after the name on the team page, e.g. 'PhD, SCMP'. */
+  /** Letters shown after the name on the team page and founder blocks, e.g. 'PhD, SCMP'. */
   postNominals?: string;
   /** Position line shown above the name on the team page. */
   title?: string;
   role: string;
+  /** One-sentence introduction used in the founder blocks on the home and About pages. */
+  summary?: string;
   photo?: string;
   linkedin?: string;
   credentials?: string[];
@@ -147,23 +149,27 @@ export type TeamMember = {
 export const team: TeamMember[] = [
   {
     name: 'Dr. Beryl A. Ehondor',
-    postNominals: 'PhD, SCMP',
+    postNominals: 'PhD, SCMP, RSV',
     title: 'Founder & Principal Consultant, Beryl Consults',
-    role: 'Strategic Communications Adviser · Thought Leader · Academic · Leadership Development Consultant',
+    role: 'Strategic Communications Adviser · Registered Estate Surveyor & Valuer · Academic · Leadership Development Consultant',
+    summary:
+      'Strategic communications adviser, academic, registered Estate Surveyor and Valuer, author and leadership development consultant with over 16 years of experience across communication, leadership, business development and the built environment.',
     photo: '/images/team/beryl-ehondor.webp',
     linkedin: 'https://www.linkedin.com/in/beryl-ehondor/',
     credentials: [
       'PhD, Media & Communication',
       'SCMP, IABC certified',
+      'Registered Estate Surveyor & Valuer',
+      'Academy Director, Knight Frank Nigeria Academy',
       'IABC Africa Region Board',
-      'Nigeria Country Lead, Africa 2100',
       'Adjunct Faculty, Pan-Atlantic University',
+      'Member, NIESV & NIPR',
       '18+ peer-reviewed publications',
     ],
     bio: [
-      'Dr. Beryl A. Ehondor is a strategic communications adviser, academic, author and leadership development consultant with over 16 years of experience across business, professional institutions, academia and the built environment. She helps leaders and organisations navigate complex communication challenges, strengthen their reputation, articulate strategic direction and build cultures that sustain performance.',
-      'Beryl holds a PhD in Media and Communication from Pan-Atlantic University, where she is Adjunct Faculty, and is a Strategic Communication Management Professional (SCMP) certified by IABC. She also holds a Postgraduate Diploma in Teacher Education, a Mini-MBA from Tekedia Institute and a Research Leadership Certificate from Birmingham City University. She serves on the IABC Africa Region Board as Senior Coordinator, Membership, and is Nigeria Country Lead for Africa 2100, supporting entrepreneurship and cross-border collaboration among emerging African business leaders.',
-      'A published author with over 18 peer-reviewed publications and a reviewer for scholarly journals, she researches AI and strategic communication, communication ethics and governance, organisational change, digital communication and the built environment. Through Beryl Consults, she provides strategic advisory, executive communication, leadership and team development, corporate training, academy design, professional writing and legacy documentation, bringing strategy, scholarship and storytelling together.',
+      'Dr. Beryl A. Ehondor is a strategic communications adviser, academic, registered Estate Surveyor and Valuer, author and leadership development consultant with over 16 years of experience at the intersection of strategic communication, organisational leadership, business development and the built environment. As Founder and Principal Consultant of Beryl Consults, she advises organisations and senior executives on strategic communication, corporate positioning, reputation management, leadership development and institutional capacity building.',
+      'She holds a PhD in Media and Communication from Pan-Atlantic University, where she is Adjunct Faculty, and is a Strategic Communication Management Professional (SCMP) certified by the International Association of Business Communicators (IABC). She is a member of the Nigerian Institution of Estate Surveyors and Valuers (NIESV) and the Nigerian Institute of Public Relations (NIPR). She serves on the IABC Africa Region Board as Senior Coordinator, Membership; as Nigeria Country Lead for Africa 2100, supporting mentorship and cross-border collaboration among emerging business leaders; as consultant and Academy Director for Knight Frank Nigeria Academy; and as pioneer Director of Academics for the proposed NIESV College of Estate Management.',
+      'A published researcher with over 18 peer-reviewed publications, she works on AI and strategic communication, communication ethics and governance, organisational change, digital communication and the built environment, turning scholarship into practical insight for executives and industry. She combines a researcher’s analysis, an estate surveyor’s professional grounding and a communications adviser’s strategic insight, driven by the conviction that effective communication is fundamental to leadership, institutional trust and sustainable organisational value.',
     ],
     quote: 'Communication is not merely about what organisations say. It is about how they lead, build trust, shape culture and create lasting value.',
   },

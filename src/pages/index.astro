@@ -5,12 +5,12 @@ import ServiceCard from '../components/ServiceCard.astro';
 import TestimonialCard from '../components/TestimonialCard.astro';
 import PostCard from '../components/PostCard.astro';
 import CtaBand from '../components/CtaBand.astro';
-import { site, stats, testimonials, clients, team, whatsappUrl } from '../data/site';
+import FounderSpotlight from '../components/FounderSpotlight.astro';
+import { site, stats, testimonials, clients, whatsappUrl } from '../data/site';
 import { services } from '../data/services';
 import { getPosts } from '../lib/posts';
 
 const latest = (await getPosts()).slice(0, 3);
-const founder = team[0];
 const featured = [testimonials[0], testimonials[2], testimonials[1]];
 ---
 <BaseLayout>
@@ -95,26 +95,7 @@ const featured = [testimonials[0], testimonials[2], testimonials[1]];
   </section>
 
   <!-- Founder -->
-  <section class="section" aria-labelledby="founder-title">
-    <div class="container split">
-      <div class="founder-photo" data-reveal>
-        <img src="/images/team/beryl-ehondor-portrait.webp" alt={`Portrait of ${founder.name}`} loading="lazy" />
-      </div>
-      <div class="stack stack--lg">
-        <span class="eyebrow">Meet the founder</span>
-        <h2 id="founder-title" class="h2">{founder.name}</h2>
-        <p class="lead">Strategic communications adviser, academic, author and leadership development consultant with over 16 years of experience across business, professional institutions, academia and the built environment.</p>
-        <ul class="credential-list" role="list">
-          {founder.credentials?.slice(0, 4).map((c) => <li><Icon name="check" size={15} />{c}</li>)}
-        </ul>
-        <blockquote class="pull-quote">“{founder.quote}”</blockquote>
-        <div class="row">
-          <a href="/team/" class="btn btn--primary">Meet our team <Icon name="arrow-right" size={18} class="icon-arrow" /></a>
-          {founder.linkedin && <a href={founder.linkedin} class="btn" target="_blank" rel="noopener noreferrer"><Icon name="linkedin" size={17} /> LinkedIn</a>}
-        </div>
-      </div>
-    </div>
-  </section>
+  <FounderSpotlight />
 
   <!-- Latest insights -->
   {latest.length > 0 && (
